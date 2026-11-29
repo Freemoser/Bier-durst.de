@@ -25,7 +25,9 @@ Schinkelstraße 15<br>
 80805 München<br>
 Deutschland
 
+<!--email_off-->
 **E-Mail: [kontakt@freimoser.de](mailto:kontakt@freimoser.de)**
+<!--/email_off-->
 
 ## 2. Bereitstellung der Website und Hosting
 

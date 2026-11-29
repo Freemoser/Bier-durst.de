@@ -25,7 +25,9 @@ Deutschland
 
 ## Kontakt
 
+<!--email_off-->
 **E-Mail: [kontakt@freimoser.de](mailto:kontakt@freimoser.de)**
+<!--/email_off-->
 
 ## Redaktionell verantwortlich
 

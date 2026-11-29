@@ -3,7 +3,7 @@
     "src": "/grafik/biersorten-pils.db5ca7b5.png",
     "width": 1100,
     "height": 1614,
-    "alt": "Steckbrief-Grafik zu Pils: ein Bierglas in der Farbe hellgelb bis goldgelb, daneben Balken für Alkoholgehalt 4,4 bis 5,2 Prozent, Bitterkeit deutlich und Trinktemperatur 5 bis 8 Grad.",
+    "alt": "Pils im Steckbrief: Farbe hellgelb bis goldgelb, Alkoholgehalt 4,4 bis 5,2 Prozent, Bitterkeit deutlich, Trinktemperatur 5 bis 8 Grad.",
     "caption": "Pils auf einen Blick: Farbe, Alkoholgehalt, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.",
     "template": "steckbrief"
   },
@@ -11,7 +11,7 @@
     "src": "/grafik/biersorten-helles.adc05298.png",
     "width": 1100,
     "height": 1666,
-    "alt": "Steckbrief-Grafik zu Helles Bier: ein Bierglas in der Farbe strohgelb bis goldgelb, daneben Balken für Alkoholgehalt 4,7 bis 5,4 Prozent, Bitterkeit mild bis moderat und Trinktemperatur 6 bis 8 Grad.",
+    "alt": "Helles Bier im Steckbrief: Farbe strohgelb bis goldgelb, Alkoholgehalt 4,7 bis 5,4 Prozent, Bitterkeit mild bis moderat, Trinktemperatur 6 bis 8 Grad.",
     "caption": "Helles Bier auf einen Blick: Farbe, Alkoholgehalt, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.",
     "template": "steckbrief"
   },
@@ -19,7 +19,7 @@
     "src": "/grafik/biersorten-weizenbier.aa3d791a.png",
     "width": 1100,
     "height": 1666,
-    "alt": "Steckbrief-Grafik zu Weizenbier: ein Bierglas in der Farbe hellgold bis dunkelbraun, daneben Balken für Alkoholgehalt 4,8 bis 5,6 Prozent, Bitterkeit mild und Trinktemperatur 7 bis 9 Grad.",
+    "alt": "Weizenbier im Steckbrief: Farbe hellgold bis dunkelbraun, Alkoholgehalt 4,8 bis 5,6 Prozent, Bitterkeit mild, Trinktemperatur 7 bis 9 Grad.",
     "caption": "Weizenbier auf einen Blick: Farbe, Alkoholgehalt, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.",
     "template": "steckbrief"
   },
@@ -27,7 +27,7 @@
     "src": "/grafik/biersorten-dunkelbier.3edf8114.png",
     "width": 1100,
     "height": 1666,
-    "alt": "Steckbrief-Grafik zu Dunkelbier: ein Bierglas in der Farbe bernsteinfarben bis dunkelbraun, daneben Balken für Alkoholgehalt 4,5 bis 5,6 Prozent, Bitterkeit mild bis moderat und Trinktemperatur 8 bis 10 Grad.",
+    "alt": "Dunkelbier im Steckbrief: Farbe bernsteinfarben bis dunkelbraun, Alkoholgehalt 4,5 bis 5,6 Prozent, Bitterkeit mild bis moderat, Trinktemperatur 8 bis 10 Grad.",
     "caption": "Dunkelbier auf einen Blick: Farbe, Alkoholgehalt, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.",
     "template": "steckbrief"
   },
@@ -35,7 +35,7 @@
     "src": "/grafik/biersorten-schwarzbier.ffa3ad74.png",
     "width": 1100,
     "height": 1666,
-    "alt": "Steckbrief-Grafik zu Schwarzbier: ein Bierglas in der Farbe dunkelbraun bis nahezu schwarz, daneben Balken für Alkoholgehalt 4,4 bis 5,4 Prozent, Bitterkeit mild bis moderat und Trinktemperatur 7 bis 10 Grad.",
+    "alt": "Schwarzbier im Steckbrief: Farbe dunkelbraun bis nahezu schwarz, Alkoholgehalt 4,4 bis 5,4 Prozent, Bitterkeit mild bis moderat, Trinktemperatur 7 bis 10 Grad.",
     "caption": "Schwarzbier auf einen Blick: Farbe, Alkoholgehalt, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.",
     "template": "steckbrief"
   },
@@ -43,7 +43,7 @@
     "src": "/grafik/biersorten-koelsch.f4a81c27.png",
     "width": 1100,
     "height": 1666,
-    "alt": "Steckbrief-Grafik zu Kölsch: ein Bierglas in der Farbe sehr hell bis goldgelb und klar, daneben Balken für Alkoholgehalt 4,4 bis 5,2 Prozent, Bitterkeit moderat und Trinktemperatur 6 bis 8 Grad.",
+    "alt": "Kölsch im Steckbrief: Farbe sehr hell bis goldgelb und klar, Alkoholgehalt 4,4 bis 5,2 Prozent, Bitterkeit moderat, Trinktemperatur 6 bis 8 Grad.",
     "caption": "Kölsch auf einen Blick: Farbe, Alkoholgehalt, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.",
     "template": "steckbrief"
   },
@@ -51,7 +51,7 @@
     "src": "/grafik/biersorten-altbier.9b6a1f2d.png",
     "width": 1100,
     "height": 1666,
-    "alt": "Steckbrief-Grafik zu Altbier: ein Bierglas in der Farbe kupferrot bis dunkelbraun, daneben Balken für Alkoholgehalt 4,3 bis 5,5 Prozent, Bitterkeit moderat bis deutlich und Trinktemperatur 7 bis 9 Grad.",
+    "alt": "Altbier im Steckbrief: Farbe kupferrot bis dunkelbraun, Alkoholgehalt 4,3 bis 5,5 Prozent, Bitterkeit moderat bis deutlich, Trinktemperatur 7 bis 9 Grad.",
     "caption": "Altbier auf einen Blick: Farbe, Alkoholgehalt, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.",
     "template": "steckbrief"
   },
@@ -59,7 +59,7 @@
     "src": "/grafik/biersorten-lagerbier.48efa476.png",
     "width": 1100,
     "height": 1718,
-    "alt": "Steckbrief-Grafik zu Lagerbier: ein Bierglas in der Farbe von sehr hell bis dunkel, daneben Balken für Alkoholgehalt 4,5 bis 5,5 Prozent, Bitterkeit mild bis deutlich und Trinktemperatur 5 bis 9 Grad.",
+    "alt": "Lagerbier im Steckbrief: Farbe von sehr hell bis dunkel, Alkoholgehalt 4,5 bis 5,5 Prozent, Bitterkeit mild bis deutlich, Trinktemperatur 5 bis 9 Grad.",
     "caption": "Lagerbier auf einen Blick: Farbe, Alkoholgehalt, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.",
     "template": "steckbrief"
   },
@@ -67,7 +67,7 @@
     "src": "/grafik/biersorten-kellerbier-zwickelbier.a52ec2f6.png",
     "width": 1100,
     "height": 1685,
-    "alt": "Steckbrief-Grafik zu Kellerbier und Zwickelbier: ein Bierglas in der Farbe hellgold bis bernsteinfarben und naturtrüb, daneben Balken für Alkoholgehalt 4,5 bis 5,6 Prozent, Bitterkeit mild bis deutlich und Trinktemperatur 7 bis 10 Grad.",
+    "alt": "Kellerbier und Zwickelbier im Steckbrief: Farbe hellgold bis bernsteinfarben und naturtrüb, Alkoholgehalt 4,5 bis 5,6 Prozent, Bitterkeit mild bis deutlich, Trinktemperatur 7 bis 10 Grad.",
     "caption": "Kellerbier und Zwickelbier auf einen Blick: Farbe, Alkoholgehalt, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.",
     "template": "steckbrief"
   },
@@ -75,7 +75,7 @@
     "src": "/grafik/biersorten-festbier-oktoberfestbier.8ede7c78.png",
     "width": 1100,
     "height": 1614,
-    "alt": "Steckbrief-Grafik zu Festbier: ein Bierglas in der Farbe meist goldgelb bis bernsteinfarben, daneben Balken für Alkoholgehalt 5,8 bis 6,3 Prozent, Bitterkeit mild bis moderat und Trinktemperatur 7 bis 9 Grad.",
+    "alt": "Festbier im Steckbrief: Farbe meist goldgelb bis bernsteinfarben, Alkoholgehalt 5,8 bis 6,3 Prozent, Bitterkeit mild bis moderat, Trinktemperatur 7 bis 9 Grad.",
     "caption": "Festbier auf einen Blick: Farbe, Alkoholgehalt, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.",
     "template": "steckbrief"
   },
@@ -83,7 +83,7 @@
     "src": "/grafik/biersorten-alkoholfreies-bier.5cdc8f06.png",
     "width": 1100,
     "height": 1738,
-    "alt": "Steckbrief-Grafik zu Alkoholfreies Bier: ein Bierglas in der Farbe abhängig vom Ausgangsstil, daneben Balken für Alkoholgehalt 0,0 bis 0,5 Prozent, Bitterkeit ohne Angabe und Trinktemperatur 4 bis 7 Grad.",
+    "alt": "Alkoholfreies Bier im Steckbrief: Farbe abhängig vom Ausgangsstil, Alkoholgehalt 0,0 bis 0,5 Prozent, Bitterkeit ohne Angabe, Trinktemperatur 4 bis 7 Grad.",
     "caption": "Alkoholfreies Bier auf einen Blick: Farbe, Restalkohol, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.",
     "template": "steckbrief"
   },
@@ -91,7 +91,7 @@
     "src": "/grafik/biervergleich-pils-oder-helles.07724001.png",
     "width": 1100,
     "height": 2010,
-    "alt": "Vergleichsgrafik Pils gegen Helles: zwei Biergläser in ihrer typischen Farbe, darunter Balken für Alkoholgehalt, Bitterkeit und Trinktemperatur. Pils liegt bei 4,4 bis 5,2 Prozent Alkohol, Helles bei 4,7 bis 5,4 Prozent.",
+    "alt": "Pils und Helles im Vergleich. Pils: 4,4 bis 5,2 Prozent, Bitterkeit deutlich, 5 bis 8 Grad. Helles: 4,7 bis 5,4 Prozent, Bitterkeit mild bis moderat, 6 bis 8 Grad.",
     "caption": "Pils und Helles auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
     "template": "duell"
   },
@@ -99,7 +99,7 @@
     "src": "/grafik/biervergleich-pils-oder-lager.94f3248f.png",
     "width": 1100,
     "height": 2010,
-    "alt": "Vergleichsgrafik Pils gegen Lagerbier: zwei Biergläser in ihrer typischen Farbe, darunter Balken für Alkoholgehalt, Bitterkeit und Trinktemperatur. Pils liegt bei 4,4 bis 5,2 Prozent Alkohol, Lagerbier bei 4,5 bis 5,5 Prozent.",
+    "alt": "Pils und Lagerbier im Vergleich. Pils: 4,4 bis 5,2 Prozent, Bitterkeit deutlich, 5 bis 8 Grad. Lagerbier: 4,5 bis 5,5 Prozent, Bitterkeit mild bis deutlich, 5 bis 9 Grad.",
     "caption": "Pils und Lagerbier auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
     "template": "duell"
   },
@@ -107,7 +107,7 @@
     "src": "/grafik/biervergleich-lager-oder-helles.cae1cdbd.png",
     "width": 1100,
     "height": 2010,
-    "alt": "Vergleichsgrafik Lagerbier gegen Helles: zwei Biergläser in ihrer typischen Farbe, darunter Balken für Alkoholgehalt, Bitterkeit und Trinktemperatur. Lagerbier liegt bei 4,5 bis 5,5 Prozent Alkohol, Helles bei 4,7 bis 5,4 Prozent.",
+    "alt": "Lagerbier und Helles im Vergleich. Lagerbier: 4,5 bis 5,5 Prozent, Bitterkeit mild bis deutlich, 5 bis 9 Grad. Helles: 4,7 bis 5,4 Prozent, Bitterkeit mild bis moderat, 6 bis 8 Grad.",
     "caption": "Lagerbier und Helles auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
     "template": "duell"
   },
@@ -115,7 +115,7 @@
     "src": "/grafik/biervergleich-koelsch-oder-altbier.7adddd20.png",
     "width": 1100,
     "height": 2010,
-    "alt": "Vergleichsgrafik Kölsch gegen Altbier: zwei Biergläser in ihrer typischen Farbe, darunter Balken für Alkoholgehalt, Bitterkeit und Trinktemperatur. Kölsch liegt bei 4,4 bis 5,2 Prozent Alkohol, Altbier bei 4,3 bis 5,5 Prozent.",
+    "alt": "Kölsch und Altbier im Vergleich. Kölsch: 4,4 bis 5,2 Prozent, Bitterkeit moderat, 6 bis 8 Grad. Altbier: 4,3 bis 5,5 Prozent, Bitterkeit moderat bis deutlich, 7 bis 9 Grad.",
     "caption": "Kölsch und Altbier auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
     "template": "duell"
   },
@@ -123,7 +123,7 @@
     "src": "/grafik/biervergleich-dunkelbier-oder-schwarzbier.016e4fcb.png",
     "width": 1100,
     "height": 2010,
-    "alt": "Vergleichsgrafik Dunkelbier gegen Schwarzbier: zwei Biergläser in ihrer typischen Farbe, darunter Balken für Alkoholgehalt, Bitterkeit und Trinktemperatur. Dunkelbier liegt bei 4,5 bis 5,6 Prozent Alkohol, Schwarzbier bei 4,4 bis 5,4 Prozent.",
+    "alt": "Dunkelbier und Schwarzbier im Vergleich. Dunkelbier: 4,5 bis 5,6 Prozent, Bitterkeit mild bis moderat, 8 bis 10 Grad. Schwarzbier: 4,4 bis 5,4 Prozent, Bitterkeit mild bis moderat, 7 bis 10 Grad.",
     "caption": "Dunkelbier und Schwarzbier auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
     "template": "duell"
   },
@@ -163,7 +163,7 @@
     "src": "/grafik/bierwissen-gaerung.3f258ed1.png",
     "width": 1100,
     "height": 2635,
-    "alt": "Gegenüberstellung von obergäriger und untergäriger Gärung: links Hefe bei höheren Temperaturen mit fruchtigen Estern und Beispielen wie Weizenbier und Kölsch, rechts kühler arbeitende Hefe mit klaren, sauberen Aromen und Beispielen wie Pils und Helles.",
+    "alt": "Gegenüberstellung der beiden Gärungsarten. Obergärig: Hefe bei höheren Temperaturen, fruchtige Ester, Beispiele Weizenbier und Kölsch. Untergärig: kühler arbeitende Hefe, klare, saubere Aromen, Beispiele Pils und Helles.",
     "caption": "Hefe, Arbeitstemperatur und Reifedauer trennen die beiden Familien. Farbe und Stärke gehören nicht dazu.",
     "template": "zweiwege"
   },
@@ -363,7 +363,7 @@
     "src": "/grafik/start-stile-karte.91a56aef.png",
     "width": 1100,
     "height": 2128,
-    "alt": "Die elf deutschen Bierstile, sortiert von hell nach dunkel: je Stil links die Farbspanne von strohgelb bis schwarz, rechts die Bitterkeit von sehr mild bis kräftig. Helles und Weizenbier liegen hell und mild, Pils hell und deutlich bitter, Schwarzbier und Dunkelbier dunkel und moderat.",
+    "alt": "Die elf deutschen Bierstile mit Farbspanne und Bitterkeit, sortiert von hell nach dunkel. Helles und Weizenbier liegen hell und mild, Pils hell und deutlich bitter, Schwarzbier und Dunkelbier dunkel und moderat.",
     "caption": "Farbe und Bitterkeit hängen nicht zusammen: Pils ist hell und herb, Dunkelbier dunkel und mild. Die Balken zeigen, wie weit jeder Stil reicht.",
     "template": "stilkarte"
   },

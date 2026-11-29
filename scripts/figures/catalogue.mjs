@@ -77,7 +77,10 @@ function styleFigures() {
         eyebrow: 'Biersorte',
         source: OWN
       },
-      alt: `Steckbrief-Grafik zu ${profile.name}: ein Bierglas in der Farbe ${profile.colorWords.split(',')[0]}, daneben Balken für ${alcoholPhrase}, Bitterkeit ${bitterLabel(profile.bitterness)} und Trinktemperatur ${profile.temperature ? `${dec(profile.temperature[0])} bis ${dec(profile.temperature[1])} Grad` : 'ohne Angabe'}.`,
+      // Der Alt-Text nennt die Werte, nicht das Bildmöbel. Wer die Grafik
+      // nicht sieht, hat nichts davon zu erfahren, dass links ein Glas steht
+      // und rechts Balken stehen -- er braucht die Zahlen.
+      alt: `${profile.name} im Steckbrief: Farbe ${profile.colorWords.split(',')[0]}, ${alcoholPhrase}, Bitterkeit ${bitterLabel(profile.bitterness)}, Trinktemperatur ${profile.temperature ? `${dec(profile.temperature[0])} bis ${dec(profile.temperature[1])} Grad` : 'ohne Angabe'}.`,
       caption: `${profile.name} auf einen Blick: Farbe, ${alcoholFree ? 'Restalkohol' : 'Alkoholgehalt'}, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.`
     });
   }
@@ -123,7 +126,10 @@ function duelFigures() {
         note: `${left.name}: ${left.classification}. ${right.name}: ${right.classification}.`,
         source: OWN
       },
-      alt: `Vergleichsgrafik ${left.name} gegen ${right.name}: zwei Biergläser in ihrer typischen Farbe, darunter Balken für Alkoholgehalt, Bitterkeit und Trinktemperatur. ${left.name} liegt bei ${left.alcohol ? pct(left.alcohol[0], left.alcohol[1]).replace(' %', ' Prozent') : 'ohne Angabe'} Alkohol, ${right.name} bei ${right.alcohol ? pct(right.alcohol[0], right.alcohol[1]).replace(' %', ' Prozent') : 'ohne Angabe'}.`,
+      // Statt der Bildbeschreibung je Seite die drei Werte, die verglichen
+      // werden. Das ist kuerzer als vorher und nennt zwei Groessen mehr:
+      // Bitterkeit und Trinktemperatur standen im alten Alt-Text gar nicht.
+      alt: `${left.name} und ${right.name} im Vergleich. ${[left, right].map((side) => `${side.name}: ${side.alcohol ? pct(side.alcohol[0], side.alcohol[1]).replace(' %', ' Prozent') : 'Alkohol ohne Angabe'}, Bitterkeit ${bitterLabel(side.bitterness)}, ${side.temperature ? `${dec(side.temperature[0])} bis ${dec(side.temperature[1])} Grad` : 'Temperatur ohne Angabe'}`).join('. ')}.`,
       caption: `${left.name} und ${right.name} auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.`
     });
   }
@@ -249,7 +255,7 @@ function manualFigures() {
         note: 'Obergärig bedeutet nicht automatisch fruchtig und untergärig nicht automatisch mild. Malz, Hopfen, Wasser, Temperatur und Reifung beeinflussen das Ergebnis ebenfalls.',
         source: 'Einordnung aus dem Text dieser Seite. Konkrete Gärtemperaturen nennt die Seite bewusst nicht.'
       },
-      alt: 'Gegenüberstellung von obergäriger und untergäriger Gärung: links Hefe bei höheren Temperaturen mit fruchtigen Estern und Beispielen wie Weizenbier und Kölsch, rechts kühler arbeitende Hefe mit klaren, sauberen Aromen und Beispielen wie Pils und Helles.',
+      alt: 'Gegenüberstellung der beiden Gärungsarten. Obergärig: Hefe bei höheren Temperaturen, fruchtige Ester, Beispiele Weizenbier und Kölsch. Untergärig: kühler arbeitende Hefe, klare, saubere Aromen, Beispiele Pils und Helles.',
       caption: 'Hefe, Arbeitstemperatur und Reifedauer trennen die beiden Familien. Farbe und Stärke gehören nicht dazu.'
     },
     {
@@ -828,7 +834,7 @@ function waveTwoFigures() {
         note: 'Alkoholfreies Bier fehlt bewusst: Es gibt den Stil in fast jeder Farbe und jeder Bitterkeit, eine einzelne Spanne wäre irreführend.',
         source: 'Farb- und Bitterkeitsangaben aus den Steckbriefen der elf Sortenseiten. Einzelne Marken können außerhalb ihrer Stilspanne liegen.'
       },
-      alt: 'Die elf deutschen Bierstile, sortiert von hell nach dunkel: je Stil links die Farbspanne von strohgelb bis schwarz, rechts die Bitterkeit von sehr mild bis kräftig. Helles und Weizenbier liegen hell und mild, Pils hell und deutlich bitter, Schwarzbier und Dunkelbier dunkel und moderat.',
+      alt: 'Die elf deutschen Bierstile mit Farbspanne und Bitterkeit, sortiert von hell nach dunkel. Helles und Weizenbier liegen hell und mild, Pils hell und deutlich bitter, Schwarzbier und Dunkelbier dunkel und moderat.',
       caption: 'Farbe und Bitterkeit hängen nicht zusammen: Pils ist hell und herb, Dunkelbier dunkel und mild. Die Balken zeigen, wie weit jeder Stil reicht.'
     },
     {
