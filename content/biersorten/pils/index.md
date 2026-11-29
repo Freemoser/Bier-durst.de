@@ -81,21 +81,21 @@ Pils verträgt die kühlste Ausschanktemperatur der deutschen Klassiker: Bei 5 b
 
 ## Häufige Fragen
 
-### Ist Pils immer gleich stark?
+### Wie viel Alkohol hat ein Pils?
 
-Nein, aber die Spanne ist eng: 4,4 bis 5,2 % vol. Weil die Stammwürze beim Pils kaum variiert, liegen die meisten Produkte nah beieinander. Entscheidend bleibt die Angabe auf dem Etikett.
+Zwischen 4,4 und 5,2 % vol, und die Spanne ist eng: Weil die Stammwürze beim Pils kaum variiert, liegen die meisten Produkte nah beieinander. Entscheidend bleibt die Angabe auf dem Etikett.
 
-### Ist Pils eher bitter oder süß?
+### Warum ist norddeutsches Pils herber?
 
-Deutlich bis kräftig hopfenherb, gemessen 25 bis 45 IBU. Die obere Hälfte dieser Spanne besetzen meist norddeutsche Pilsbiere; süddeutsche fallen in der Regel milder aus.
+Weil die Brauereien dort die obere Hälfte der Stilspanne besetzen. Für den Stil insgesamt gelten 25 bis 45 IBU; süddeutsche Pilsbiere fallen in der Regel milder aus.
 
-### Muss Pils aus einer bestimmten Region kommen?
+### Muss Pils aus Pilsen kommen?
 
-Nein. Die Bezeichnung ist nicht geschützt, Pils wird bundesweit gebraut. Historisch ist der Stil in Nord- und Westdeutschland am stärksten verankert — dort liegen auch die herberen Auslegungen.
+Nein. Der Stil geht zwar auf das 1842 in Pilsen gebraute Bier zurück, die Bezeichnung ist aber nicht geschützt — gebraut wird Pils bundesweit.
 
-### Welches Glas passt?
+### Warum trinkt man Pils aus der Tulpe?
 
-Die schlanke Pilstulpe. Ihre enge Öffnung stabilisiert den Schaum, der die Kohlensäure im Bier hält und die Bittere gleichmäßiger verteilt.
+Weil ihre enge Öffnung den Schaum stabilisiert, der die Kohlensäure im Bier hält und die Bittere gleichmäßiger verteilt.
 
 ## Passende Artikel
 

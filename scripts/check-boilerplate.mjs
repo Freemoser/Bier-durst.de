@@ -107,7 +107,21 @@ for (const slug of ordner) {
     .sort((a, b) => b.length - a.length);
 
   const liste = saetze(koerper(raw));
-  seiten.push({ slug, saetze: liste, norm: liste.map((s) => normalisieren(s, kennungen)) });
+  // Die vier Fragen unter "Haeufige Fragen". Sie sind Ueberschriften und
+  // damit von der Satzpruefung ausgenommen -- aber anders als eine
+  // Abschnittsueberschrift wandern sie ins FAQPage-Schema und erscheinen in
+  // der Suche. 116 gleich gebaute Fragen waeren dort dasselbe Problem wie
+  // 209 gleiche Woerter im Text.
+  const faqTeil = raw.split('## Häufige Fragen')[1]?.split('\n## ')[0] ?? '';
+  const fragen = [...faqTeil.matchAll(/^### (.+)$/gm)].map((m) => m[1].trim());
+
+  seiten.push({
+    slug,
+    saetze: liste,
+    norm: liste.map((s) => normalisieren(s, kennungen)),
+    fragen,
+    fragenNorm: fragen.map((f) => normalisieren(f, kennungen))
+  });
 }
 
 // Je Satzgeruest: auf welchen Seiten steht es?
@@ -126,6 +140,27 @@ const vorlagen = [...vorkommen.entries()]
 const beispiel = (norm) => {
   const s = seiten.find((p) => p.norm.includes(norm));
   return s.saetze[s.norm.indexOf(norm)];
+};
+
+// Dieselbe Rechnung fuer die FAQ-Fragen. Die Grenze liegt hoeher als beim
+// Fliesstext: "Ist X bitter?" ist die Frage, die zu mehreren Stilen wirklich
+// gestellt wird, und eine erzwungene Umformulierung waere schlechter als die
+// Wiederholung. Ab der fuenften gleichen Frage ist es wieder eine Vorlage.
+const FRAGEN_GRENZE = 4;
+const fragenVorkommen = new Map();
+for (const seite of seiten) {
+  for (const n of new Set(seite.fragenNorm)) {
+    if (!fragenVorkommen.has(n)) fragenVorkommen.set(n, []);
+    fragenVorkommen.get(n).push(seite.slug);
+  }
+}
+const fragenVorlagen = [...fragenVorkommen.entries()]
+  .filter(([, s]) => s.length > FRAGEN_GRENZE)
+  .sort((a, b) => b[1].length - a[1].length);
+
+const frageBeispiel = (norm) => {
+  const s = seiten.find((p) => p.fragenNorm.includes(norm));
+  return s.fragen[s.fragenNorm.indexOf(norm)];
 };
 
 if (report) {
@@ -148,20 +183,43 @@ if (report) {
   console.log();
 }
 
-if (!vorlagen.length) {
+const fragenGesamt = seiten.reduce((n, s) => n + s.fragen.length, 0);
+const fragenGerueste = new Set(seiten.flatMap((s) => s.fragenNorm)).size;
+
+if (!vorlagen.length && !fragenVorlagen.length) {
   console.log(
     `Textbausteine: keine. Kein Satz steht auf mehr als ${GRENZE} der ${seiten.length} Sortenseiten.`
+  );
+  console.log(
+    `FAQ-Fragen: ${fragenGesamt} auf ${seiten.length} Seiten, ${fragenGerueste} verschieden formuliert.`
   );
   process.exit(0);
 }
 
-console.error(
-  `\nTextbausteine auf den Sortenseiten: ${vorlagen.length} Satz/Saetze stehen auf mehr als ${GRENZE} von ${seiten.length} Seiten.\n`
-);
-for (const [norm, slugs] of vorlagen) {
-  console.error(`  ${String(slugs.length).padStart(2)} Seiten: "${beispiel(norm).slice(0, 120)}"`);
-  console.error(`            ${slugs.join(', ')}\n`);
+if (vorlagen.length) {
+  console.error(
+    `\nTextbausteine auf den Sortenseiten: ${vorlagen.length} Satz/Saetze stehen auf mehr als ${GRENZE} von ${seiten.length} Seiten.\n`
+  );
+  for (const [norm, slugs] of vorlagen) {
+    console.error(`  ${String(slugs.length).padStart(2)} Seiten: "${beispiel(norm).slice(0, 120)}"`);
+    console.error(`            ${slugs.join(', ')}\n`);
+  }
 }
+
+if (fragenVorlagen.length) {
+  console.error(
+    `\nGleich gebaute FAQ-Fragen: ${fragenVorlagen.length} stehen auf mehr als ${FRAGEN_GRENZE} von ${seiten.length} Seiten.\n`
+  );
+  for (const [norm, slugs] of fragenVorlagen) {
+    console.error(`  ${String(slugs.length).padStart(2)} Seiten: "${frageBeispiel(norm)}"`);
+    console.error(`            ${slugs.join(', ')}\n`);
+  }
+  console.error(
+    'Diese Fragen landen im FAQPage-Schema und erscheinen in der Suche.\n' +
+      'Eine Frage, die fuer jeden Stil dieselbe ist, sagt ueber den Stil nichts.\n'
+  );
+}
+
 console.error(
   'Ein Satz, der auf vielen Sortenseiten gleich steht, gehoert auf eine eigene Seite,\n' +
     'die von den Sortenseiten verlinkt wird -- nicht als Kopie auf jede davon.\n'

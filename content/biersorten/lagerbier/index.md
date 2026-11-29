@@ -80,21 +80,21 @@ Fünf bis neun Grad, je nach Unterstil: helle und hopfenbetonte Lagerbiere am un
 
 ## Häufige Fragen
 
-### Ist Lagerbier immer gleich stark?
+### Sind alle Lagerbiere gleich stark?
 
 Nein. Die meisten Lagerbiere liegen bei 4,5 bis 5,5 % vol, doch die Familie reicht vom Schankbier bis zum Eisbock mit 14 % vol. Der Unterstil sagt mehr als die Familie.
 
-### Ist Lagerbier eher bitter oder süß?
+### Wie bitter ist Lagerbier?
 
 Von mild bis deutlich. Die Spanne reicht von 16 IBU beim Hellen bis 45 IBU beim norddeutschen Pils — ein größerer Unterschied, als ihn viele zwischen zwei Bierfamilien vermuten.
 
-### Muss Lagerbier aus einer bestimmten Region kommen?
+### Wo wird Lagerbier gebraut?
 
-Nein. Untergärige Biere werden weltweit gebraut und stellen heute den größten Teil der globalen Bierproduktion.
+Weltweit. Untergärige Biere stellen heute den größten Teil der globalen Bierproduktion; in Deutschland gehören Helles, Pils, Export und Dunkel dazu.
 
-### Welches Glas passt?
+### Gibt es ein typisches Lagerbierglas?
 
-Richtet sich nach dem Unterstil: Pilstulpe für hopfenbetonte, Willi-Becher oder Seidel für malzbetonte Lagerbiere.
+Nein, es richtet sich nach dem Unterstil: Pilstulpe für hopfenbetonte, Willi-Becher oder Seidel für malzbetonte Lagerbiere.
 
 ## Passende Artikel
 

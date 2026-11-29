@@ -81,21 +81,21 @@ Sechs bis acht Grad, im Kelch oder schlanken Degustationsglas. Historisch wurde 
 
 ## Häufige Fragen
 
-### Ist Gose immer gleich stark?
+### Ist Gose ein leichtes Bier?
 
-Nein. Mit 4,2 bis 4,8 % vol liegt Gose leicht unter einem normalen Vollbier.
+Eher ja: Mit 4,2 bis 4,8 % vol liegt Gose etwas unter einem normalen Vollbier.
 
-### Ist Gose eher bitter oder süß?
+### Warum braucht Gose kaum Hopfen?
 
-Sehr niedrig, 5 bis 12 IBU. Die Erfrischung kommt bei diesem Stil aus Säure und Salz, nicht aus dem Hopfen.
+Weil Säure und Salz die Erfrischung übernehmen, die sonst der Hopfen liefert. Gemessen sind es sehr niedrige 5 bis 12 IBU.
 
-### Muss Gose aus einer bestimmten Region kommen?
+### Woher hat Gose ihren Namen?
 
-Nein. Der Name stammt vom Flüsschen Gose bei Goslar; zur Blüte kam der Stil später in Leipzig.
+Vom Flüsschen Gose bei Goslar, wo der Stil entstand; zur Blüte kam er später in Leipzig. Gebraut werden darf er überall.
 
-### Welches Glas passt?
+### Warum wird Gose im Kelch serviert?
 
-Kelch oder schlankes Degustationsglas. Beide lassen die feine Koriander- und Salznote zur Geltung kommen, die in einem Seidel untergehen würde.
+Weil Kelch und schlankes Degustationsglas die feine Koriander- und Salznote zur Geltung kommen lassen, die in einem Seidel untergehen würde.
 
 ## Passende Artikel
 

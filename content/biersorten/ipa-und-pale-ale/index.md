@@ -82,21 +82,21 @@ Sieben bis zehn Grad. Zu kalt bleiben genau die Aromen verschlossen, für die de
 
 ## Häufige Fragen
 
-### Ist IPA und Pale Ale immer gleich stark?
+### Wie stark sind IPA und Pale Ale?
 
-Nein, und die Spanne ist weit: Pale Ale liegt bei 4,5 bis 6,2 % vol, IPA bei 5,5 bis 7,5 % vol oder darüber.
+Unterschiedlich: Pale Ale liegt bei 4,5 bis 6,2 % vol, IPA bei 5,5 bis 7,5 % vol oder darüber.
 
-### Ist IPA und Pale Ale eher bitter oder süß?
+### Ist jedes IPA extrem bitter?
 
-Moderat bis sehr kräftig, 25 bis 70 IBU je nach Variante. Kaltgehopfte Biere riechen oft intensiver, als sie schmecken — Aroma und Bittere sind getrennt steuerbar.
+Nein. Die Spanne reicht von 25 bis 70 IBU, und kaltgehopfte Biere riechen oft intensiver, als sie schmecken — Aroma und Bittere sind getrennt steuerbar.
 
-### Muss IPA und Pale Ale aus einer bestimmten Region kommen?
+### Kommt IPA aus England oder den USA?
 
-Nein. Der Stil stammt aus Großbritannien, wurde in den USA neu geprägt und wird heute weltweit gebraut, auch von deutschen Brauereien.
+Aus beiden. Der Stil entstand in Großbritannien und wurde in den USA neu geprägt; heute brauen ihn Brauereien weltweit, auch in Deutschland.
 
-### Welches Glas passt?
+### Warum verengt sich das IPA-Glas nach oben?
 
-IPA-Glas, Teku oder kleiner Pokal. Die Verengung konzentriert die flüchtigen Hopfenöle, die bei einem geraden Glas schnell verfliegen.
+Weil die Verengung die flüchtigen Hopfenöle sammelt, die bei einem geraden Glas rasch verfliegen. Teku und kleiner Pokal leisten dasselbe.
 
 ## Passende Artikel
 

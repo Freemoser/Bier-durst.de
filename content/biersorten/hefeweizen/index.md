@@ -81,21 +81,21 @@ Sieben bis neun Grad. Den letzten Rest in der Flasche vor dem Einschenken aufsch
 
 ## Häufige Fragen
 
-### Ist Hefeweizen immer gleich stark?
+### Wie viel Alkohol hat Hefeweizen?
 
-Nein. Typisch sind 4,3 bis 5,6 % vol. Die Vollmundigkeit kommt vom Weizenmalz und der Hefe, nicht vom Alkohol.
+Typisch sind 4,3 bis 5,6 % vol. Die Vollmundigkeit kommt vom Weizenmalz und der Hefe, nicht vom Alkohol.
 
-### Ist Hefeweizen eher bitter oder süß?
+### Warum schmeckt Hefeweizen kaum bitter?
 
-Niedrig, 8 bis 15 IBU. Hopfenbittere und die Bananenester der Hefe vertragen sich schlecht, weshalb die Hopfung bewusst klein gehalten wird.
+Weil Hopfenbittere und die Bananenester der Hefe sich schlecht vertragen; die Hopfung bleibt deshalb mit 8 bis 15 IBU bewusst klein.
 
-### Muss Hefeweizen aus einer bestimmten Region kommen?
+### Muss Hefeweizen aus Bayern kommen?
 
 Nein. Bayern ist die Heimat des Stils; heute brauen Weizenbier Brauereien bundesweit.
 
-### Welches Glas passt?
+### Warum ist das Weizenglas so hoch?
 
-Das hohe Weizenbierglas. Es hat Platz für den hohen Schaum, und seine Form hält die Trübung sichtbar — bei einem Bier, dessen Trübung zum Stil gehört, ist das mehr als Optik.
+Weil der Schaum bei diesem Stil ungewöhnlich hoch ausfällt und Platz braucht. Die Form hält außerdem die Trübung sichtbar — bei einem Bier, dessen Trübung zum Stil gehört, ist das mehr als Optik.
 
 ## Passende Artikel
 

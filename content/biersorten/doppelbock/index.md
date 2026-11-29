@@ -81,21 +81,21 @@ Zehn bis 13 Grad. Das ist mehr als die meisten Kühlschränke hergeben — Doppe
 
 ## Häufige Fragen
 
-### Ist Doppelbock immer gleich stark?
+### Ist Doppelbock doppelt so stark wie Bockbier?
 
-Nein, und die Spanne ist weit: 7 bis 10 % vol, teils darüber. Das entspricht dem Doppelten eines Alltagsbiers bei gleichem Volumen.
+Nein, der Name meint die Stärke des Malzkörpers, nicht das Doppelte des Alkohols. Üblich sind 7 bis 10 % vol, teils darüber — gegenüber 6,3 bis 7,5 % beim einfachen Bockbier.
 
-### Ist Doppelbock eher bitter oder süß?
+### Warum ist Doppelbock weniger bitter als Bockbier?
 
 Mit 16 bis 26 IBU niedriger als beim einfachen Bock, obwohl das Bier kräftiger ist. Weniger als beim einfachen Bock, weil kräftige Bittere neben so viel Restsüße hart und kantig wirken würde.
 
-### Muss Doppelbock aus einer bestimmten Region kommen?
+### Warum enden fast alle Doppelbocks auf -ator?
 
-Nein. Die Tradition ist eng mit der bayerischen Starkbierzeit verbunden, die Bezeichnung selbst ist nicht geschützt.
+Die Münchner Paulanermönche nannten ihr Starkbier Salvator; spätere Brauereien übernahmen die Endung. Die Bezeichnung Doppelbock selbst ist nicht geschützt, die Tradition ist eng mit der bayerischen Starkbierzeit verbunden.
 
-### Welches Glas passt?
+### Wie viel Doppelbock schenkt man ein?
 
-Kleiner Kelch oder Bockbierpokal. Bei 7 bis 10 % vol ist die kleine Portion keine Zurückhaltung, sondern die sinnvolle Menge.
+Kleine Portionen im Kelch oder Bockbierpokal. Bei 7 bis 10 % vol ist das keine Zurückhaltung, sondern die sinnvolle Menge.
 
 ## Passende Artikel
 

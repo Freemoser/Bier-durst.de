@@ -83,19 +83,19 @@ Vier bis sieben Grad, etwas kühler als das alkoholhaltige Vorbild. Alkohol trä
 
 ## Häufige Fragen
 
-### Ist Alkoholfreies Bier immer gleich stark?
+### Ist alkoholfreies Bier wirklich ohne Alkohol?
 
 In Deutschland darf ein Bier bis 0,5 % vol als alkoholfrei bezeichnet werden. Produkte mit 0,0 % vol sind gesondert gekennzeichnet; wer Alkohol vollständig meiden will oder muss, achtet auf diese Angabe.
 
-### Ist Alkoholfreies Bier eher bitter oder süß?
+### Wie bitter ist alkoholfreies Bier?
 
 Das hängt vom Ausgangsstil ab und reicht von 5 bis 40 IBU. Ohne Alkohol wirkt dieselbe Bittere oft schärfer, weshalb viele alkoholfreie Biere milder gehopft werden als ihre Vorbilder.
 
-### Muss Alkoholfreies Bier aus einer bestimmten Region kommen?
+### Wo wird alkoholfreies Bier gebraut?
 
-Nein. Deutschland ist einer der größten Märkte für alkoholfreies Bier, und nahezu jede größere Brauerei führt inzwischen mindestens ein Produkt.
+In ganz Deutschland. Der deutsche Markt ist einer der größten weltweit, und nahezu jede größere Brauerei führt inzwischen mindestens ein alkoholfreies Produkt.
 
-### Welches Glas passt?
+### In welches Glas gehört alkoholfreies Bier?
 
 Passend zum Ausgangsstil — ein alkoholfreies Pils gehört in die Pilstulpe, ein alkoholfreies Weizen ins Weizenglas.
 

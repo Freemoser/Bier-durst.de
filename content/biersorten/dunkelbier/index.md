@@ -81,19 +81,19 @@ Acht bis zehn Grad — deutlich wärmer als ein Pils, weil Malzaromen Wärme bra
 
 ## Häufige Fragen
 
-### Ist Dunkelbier immer gleich stark?
+### Ist Dunkelbier stärker als helles Bier?
 
 Nein. Mit 4,5 bis 5,6 % vol liegt Dunkelbier im gleichen Bereich wie ein Helles. Die dunkle Farbe sagt über den Alkoholgehalt nichts aus.
 
-### Ist Dunkelbier eher bitter oder süß?
+### Schmeckt Dunkelbier bitter?
 
 Zurückhaltend, 18 bis 28 IBU. Die Röstnoten aus dem Malz können bitterer wirken, als sie gemessen sind — sie treffen eine andere Stelle der Wahrnehmung als Hopfenbittere.
 
-### Muss Dunkelbier aus einer bestimmten Region kommen?
+### Wird Dunkelbier nur in Bayern gebraut?
 
 Nein. Der Stil stammt aus Bayern und Franken und wird heute auch außerhalb Süddeutschlands gebraut.
 
-### Welches Glas passt?
+### Welches Glas passt zu Dunkelbier?
 
 Seidel, Krug oder Willi-Becher. Weil das Aroma eher im Malz als in flüchtigen Hopfenölen liegt, bringt eine bauchige Glasform hier keinen Vorteil.
 

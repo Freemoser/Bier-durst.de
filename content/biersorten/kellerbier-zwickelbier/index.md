@@ -81,21 +81,21 @@ Sieben bis zehn Grad, und keinesfalls kälter — Kälte lässt die Hefe als Tr�
 
 ## Häufige Fragen
 
-### Ist Kellerbier und Zwickelbier immer gleich stark?
+### Ist Kellerbier stärker, weil es unfiltriert ist?
 
 Nein. Üblich sind 4,5 bis 5,6 % vol; Kellerbier ist in der Stärke ein ganz normales Vollbier, der Unterschied liegt allein in der Filtration.
 
-### Ist Kellerbier und Zwickelbier eher bitter oder süß?
+### Wie herb ist Kellerbier?
 
 Von mild bis deutlich, 20 bis 35 IBU. Die Spanne ist weit, weil fränkische Kellerbiere traditionell herber ausfallen als die naturtrüben Hellen anderer Regionen.
 
-### Muss Kellerbier und Zwickelbier aus einer bestimmten Region kommen?
+### Gibt es Kellerbier nur in Franken?
 
 Nein. Franken und Bayern prägen die Tradition, unfiltriert ausgebaute Biere gibt es inzwischen bei Brauereien im ganzen Land.
 
-### Welches Glas passt?
+### Warum passt ein Seidel zu Kellerbier?
 
-Seidel oder Willi-Becher. Beide haben genug Volumen, um den Hefesatz beim Einschenken aufzunehmen, ohne dass das Bier überschäumt.
+Weil es genug Volumen hat, um den Hefesatz beim Einschenken aufzunehmen, ohne dass das Bier überschäumt. Ein Willi-Becher tut es ebenso.
 
 ## Passende Artikel
 

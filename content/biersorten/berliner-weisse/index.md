@@ -81,21 +81,21 @@ Sechs bis acht Grad, im breiten Berliner-Weisse-Glas oder Kelch. Die große Öff
 
 ## Häufige Fragen
 
-### Ist Berliner Weisse immer gleich stark?
+### Ist Berliner Weisse ein Schankbier?
 
-Nein, und es ist mit 2,8 bis 3,8 % vol das schwächste Bier dieser Übersicht. Es zählt damit zu den Schankbieren.
+Ja. Mit 2,8 bis 3,8 % vol ist sie das schwächste Bier dieser Übersicht und liegt damit im Schankbierbereich.
 
-### Ist Berliner Weisse eher bitter oder süß?
+### Warum schmeckt Berliner Weisse sauer statt bitter?
 
-Sehr niedrig, 3 bis 8 IBU. Hopfen und Milchsäure vertragen sich schlecht; was das Bier frisch hält, ist hier die Säure.
+Weil Milchsäurebakterien neben der Hefe arbeiten und der Hopfen mit 3 bis 8 IBU fast ganz zurücktritt — der niedrigste Wert hier. Bittere und Milchsäure vertragen sich schlecht; frisch hält das Bier allein die Säure.
 
-### Muss Berliner Weisse aus einer bestimmten Region kommen?
+### Muss Berliner Weisse aus Berlin kommen?
 
 Nein, auch wenn der Name auf Berlin verweist — geschützt ist er nicht. Berlin und Brandenburg prägen die Tradition.
 
-### Welches Glas passt?
+### Warum ist das Berliner-Weisse-Glas so breit?
 
-Das breite Berliner-Weisse-Glas oder ein Kelch. Die weite Form stammt aus der Zeit, als das Bier mit Strohhalm und Sirup getrunken wurde.
+Die weite Form stammt aus der Zeit, als das Bier mit Strohhalm und einem Schuss Sirup getrunken wurde. Ein Kelch tut es ebenso.
 
 ## Passende Artikel
 

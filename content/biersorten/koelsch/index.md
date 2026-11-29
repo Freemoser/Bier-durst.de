@@ -81,21 +81,21 @@ Sechs bis acht Grad, in der schmalen 0,2-Liter-Stange. Im Kölner Brauhaus wird 
 
 ## Häufige Fragen
 
-### Ist Kölsch immer gleich stark?
+### Wie viel Alkohol hat Kölsch?
 
-Nein. Mit 4,4 bis 5,2 % vol entspricht Kölsch genau einem Pils — bei anderer Hefe und anderem Charakter.
+Mit 4,4 bis 5,2 % vol entspricht Kölsch genau einem Pils — bei anderer Hefe und anderem Charakter.
 
-### Ist Kölsch eher bitter oder süß?
+### Ist Kölsch herb?
 
 Moderat und fein, 18 bis 30 IBU. Spürbar vorhanden, aber ohne die Kante eines norddeutschen Pils.
 
-### Muss Kölsch aus einer bestimmten Region kommen?
+### Wer darf sein Bier Kölsch nennen?
 
-Hier ja. Kölsch ist eine geschützte Herkunftsbezeichnung: Die Kölsch-Konvention der Kölner Brauereien legt fest, wer das Bier so nennen darf.
+Nur Brauereien in Köln und dem vertraglich definierten Umland. Kölsch ist eine geschützte Herkunftsbezeichnung; die Kölsch-Konvention der Kölner Brauereien regelt, wer den Namen führen darf.
 
-### Welches Glas passt?
+### Warum ist die Kölschstange so klein?
 
-Die schmale 0,2-Liter-Stange. Die kleine Portion ist bei einem Bier, das von Frische und Kühle lebt, kein Detail, sondern der Kern.
+Weil Kölsch von Frische und Kühle lebt, und das in 0,2 Litern besser gelingt als im großen Glas. Die kleine Portion ist hier nicht Detail, sondern Kern.
 
 ## Passende Artikel
 

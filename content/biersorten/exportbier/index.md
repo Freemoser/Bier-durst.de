@@ -81,21 +81,21 @@ Rund 7 °C treffen es. Das Dortmunder Vorbild entstand mit hartem, sulfatreichem
 
 ## Häufige Fragen
 
-### Ist Exportbier immer gleich stark?
+### Ist Export stärker als Pils?
 
-Nein. Mit 4,8 bis 6,0 % vol liegt Export spürbar über Pils und Hellem, was direkt aus der höheren Stammwürze folgt.
+Ja, spürbar: 4,8 bis 6,0 % vol gegenüber 4,4 bis 5,2 % beim Pils. Das folgt direkt aus der höheren Stammwürze.
 
-### Ist Exportbier eher bitter oder süß?
+### Ist Export herber als ein Helles?
 
-Dezent bis moderat, 20 bis 30 IBU. Das liegt zwischen Hellem und Pils, wirkt durch den volleren Malzkörper aber milder, als die Zahl vermuten lässt.
+Etwas, mit 20 bis 30 IBU gegenüber 16 bis 22 beim Hellen. Durch den volleren Malzkörper wirkt davon allerdings weniger, als die Zahl nahelegt.
 
-### Muss Exportbier aus einer bestimmten Region kommen?
+### Muss Exportbier aus Dortmund kommen?
 
 Nein. Export ist bundesweit erhältlich; die Tradition ist besonders eng mit Dortmund und Teilen Baden-Württembergs verbunden.
 
-### Welches Glas passt?
+### Warum wird Export im Seidel serviert?
 
-Willi-Becher oder Seidel. Beide fassen genug für eine ganze Portion und halten die Temperatur länger als ein dünnwandiges Glas.
+Weil Willi-Becher und Seidel genug für eine ganze Portion fassen und die Temperatur länger halten als ein dünnwandiges Glas.
 
 ## Passende Artikel
 

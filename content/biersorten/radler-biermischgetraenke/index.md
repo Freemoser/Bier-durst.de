@@ -80,21 +80,21 @@ Vier bis sieben Grad, kühler als das Bier allein — die Süße wirkt bei Wärm
 
 ## Häufige Fragen
 
-### Ist Radler und Biermischgetränke immer gleich stark?
+### Hat ein Radler halb so viel Alkohol wie Bier?
 
-Nein. Üblich sind 2 bis 3 % vol, also etwa die Hälfte eines Vollbiers. Alkoholfreie Varianten sind weit verbreitet und entsprechend gekennzeichnet.
+Ungefähr. Üblich sind 2 bis 3 % vol, also etwa die Hälfte eines Vollbiers. Alkoholfreie Varianten sind weit verbreitet und entsprechend gekennzeichnet.
 
-### Ist Radler und Biermischgetränke eher bitter oder süß?
+### Schmeckt man den Hopfen im Radler noch?
 
-Niedrig. Die Limonade verdünnt die Hopfenbittere und deckt sie mit Süße zusätzlich zu.
+Kaum. Die Limonade verdünnt die Hopfenbittere und deckt sie mit Süße zusätzlich zu.
 
-### Muss Radler und Biermischgetränke aus einer bestimmten Region kommen?
+### Was ist der Unterschied zwischen Radler und Alsterwasser?
 
-Nein. Biermischgetränke sind bundesweit verbreitet; unterschiedlich sind nur die Namen und die bevorzugten Mischungen.
+Nur der Name. Im Süden heißt die Mischung Radler, im Norden Alsterwasser; verbreitet sind beide bundesweit, unterschiedlich sind allein die bevorzugten Mischungen.
 
-### Welches Glas passt?
+### Spielt das Glas beim Radler eine Rolle?
 
-Willi-Becher oder Seidel. Bei einem Getränk, das von Kühle und Erfrischung lebt, ist die Glasform zweitrangig.
+Kaum. Bei einem Getränk, das von Kühle und Erfrischung lebt, ist die Glasform zweitrangig; Willi-Becher oder Seidel genügen.
 
 ## Passende Artikel
 

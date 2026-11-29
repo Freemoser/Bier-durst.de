@@ -83,21 +83,21 @@ Neun bis 13 Grad, deutlich wärmer als deutsche Lagerbiere. Bei Kühlschranktemp
 
 ## Häufige Fragen
 
-### Ist Porter und Stout immer gleich stark?
+### Wie stark sind Porter und Stout?
 
-Nein, und keine Familie streut so weit: von etwa 4 % vol bei leichten Portern bis 12 % vol bei Imperial Stout.
+Sehr unterschiedlich, keine Familie streut so weit: von etwa 4 % vol bei leichten Portern bis 12 % vol bei Imperial Stout.
 
-### Ist Porter und Stout eher bitter oder süß?
+### Woher kommt die Bittere bei Stout?
 
-Moderat bis kräftig, 20 bis 90 IBU je nach Variante. Dazu kommt die Röstbittere aus dem Malz, die mit der Hopfenbittere nichts zu tun hat und eher an schwarzen Kaffee erinnert.
+Aus zwei Quellen. Der Hopfen liefert je nach Variante 20 bis 90 IBU, dazu kommt die Röstbittere aus dem Malz, die eher an schwarzen Kaffee erinnert.
 
-### Muss Porter und Stout aus einer bestimmten Region kommen?
+### Werden Porter und Stout auch in Deutschland gebraut?
 
-Nein. Großbritannien und Irland prägen die Geschichte des Stils; heute brauen ihn auch viele deutsche Brauereien.
+Ja, von vielen. Die Geschichte des Stils liegt in Großbritannien und Irland, geschützt sind die Bezeichnungen nicht.
 
-### Welches Glas passt?
+### Gehört Stout ins Pintglas?
 
-Pintglas für die leichteren Varianten, Kelch oder Teku für die starken. Bei Imperial Stout gilt dasselbe wie beim Eisbock: kleine Portionen.
+Für die leichteren Varianten ja; starke gehören in Kelch oder Teku. Bei Imperial Stout gilt dasselbe wie beim Eisbock: kleine Portionen.
 
 ## Passende Artikel
 

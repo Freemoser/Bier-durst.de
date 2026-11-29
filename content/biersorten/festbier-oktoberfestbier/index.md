@@ -82,21 +82,21 @@ Sieben bis neun Grad, im Maßkrug oder Seidel. Die große Portion ist hier Teil 
 
 ## Häufige Fragen
 
-### Ist Festbier und Oktoberfestbier immer gleich stark?
+### Wie stark ist Festbier wirklich?
 
-Nein, und das wird regelmäßig unterschätzt: 5,8 bis 6,3 % vol sind deutlich mehr als bei einem Hellen, bei kaum unterscheidbarem Trinkgefühl.
+Stärker als die meisten erwarten: 5,8 bis 6,3 % vol sind deutlich mehr als bei einem Hellen, bei kaum unterscheidbarem Trinkgefühl.
 
-### Ist Festbier und Oktoberfestbier eher bitter oder süß?
+### Warum ist Festbier so wenig bitter?
 
-Mild bis moderat, 18 bis 25 IBU. Festbier ist auf Süffigkeit über mehrere Maß ausgelegt, und kräftige Bittere würde dem im Weg stehen.
+Weil der Stil auf mehrere Maß hintereinander ausgelegt ist und kräftige Bittere dabei ermüden würde. Gemessen sind es 18 bis 25 IBU.
 
-### Muss Festbier und Oktoberfestbier aus einer bestimmten Region kommen?
+### Wer darf sein Bier Oktoberfestbier nennen?
 
-Festbier ja, Oktoberfestbier nein. Die Bezeichnung Oktoberfestbier ist geschützt und den Münchner Brauereien vorbehalten; Festbiere brauen Brauereien im ganzen Land.
+Nur die Münchner Brauereien — die Bezeichnung Oktoberfestbier ist geschützt. Festbier dagegen brauen Brauereien im ganzen Land.
 
-### Welches Glas passt?
+### Warum wird Festbier im Maßkrug ausgeschenkt?
 
-Maßkrug oder Seidel. Beide sind auf Menge ausgelegt, nicht auf Aroma — bei diesem Stil ist das die richtige Priorität.
+Weil die Menge hier zur Sache gehört, nicht das Aroma. Maßkrug und Seidel sind darauf ausgelegt; ein Bier, das warm wird, bevor es leer ist, muss auch bei 12 °C noch trinkbar sein.
 
 ## Passende Artikel
 

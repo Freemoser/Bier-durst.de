@@ -81,19 +81,19 @@ Sechs bis acht Grad genügen. Kälter getrunken verliert Helles genau das, was e
 
 ## Häufige Fragen
 
-### Ist Helles immer gleich stark?
+### Schwankt der Alkoholgehalt bei Hellem?
 
 Nein, aber die Unterschiede sind gering: 4,7 bis 5,4 % vol. Helles ist als Alltagsbier konzipiert, und die Brauereien halten sich eng an diesen Bereich.
 
-### Ist Helles eher bitter oder süß?
+### Was unterscheidet Helles vom Pils?
 
-Mild bis moderat, 16 bis 22 IBU. Das ist der niedrigste Wert unter den hellen deutschen Lagerbieren und der eigentliche Unterschied zum Pils — die Farbe ist bei beiden nahezu gleich.
+Vor allem die Bittere: 16 bis 22 IBU gegenüber 25 bis 45 beim Pils. Das ist der niedrigste Wert unter den hellen deutschen Lagerbieren; die Farbe ist bei beiden nahezu gleich.
 
-### Muss Helles aus einer bestimmten Region kommen?
+### Muss Helles aus München kommen?
 
 Nein, auch wenn Helles aus München kommt und dort bis heute am stärksten verwurzelt ist. Inzwischen brauen es Brauereien im ganzen Bundesgebiet.
 
-### Welches Glas passt?
+### Welches Glas passt zu Hellem?
 
 Willi-Becher, Seidel oder ein schlanker Bierkrug. Alle drei sind Alltagsgläser ohne Verengung — bei einem Bier mit zurückhaltendem Aroma bringt eine aufwendige Glasform wenig.
 

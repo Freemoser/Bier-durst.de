@@ -81,21 +81,21 @@ Neun bis zwölf Grad, also fast Kellertemperatur. Unter 8 °C schließen sich di
 
 ## Häufige Fragen
 
-### Ist Bockbier immer gleich stark?
+### Warum ist Bockbier so stark?
 
-Nein, und der Abstand zum Alltagsbier ist groß: 6,3 bis 7,5 % vol gegenüber rund 5 % bei Hellem oder Pils.
+Weil mehr Malz in den Sud geht: 16 bis 18 °P Stammwürze ergeben 6,3 bis 7,5 % vol, gegenüber rund 5 % bei Hellem oder Pils.
 
-### Ist Bockbier eher bitter oder süß?
+### Ist Bockbier bitter?
 
 Meist zurückhaltend, 20 bis 30 IBU. Gegen die hohe Restsüße eines Bocks wirkt davon wenig — der Hopfen soll hier balancieren, nicht auffallen.
 
-### Muss Bockbier aus einer bestimmten Region kommen?
+### Darf Bockbier überall gebraut werden?
 
 Nein. Der Stil stammt aus Einbeck in Niedersachsen und wurde in Bayern weiterentwickelt; gebraut wird er heute bundesweit.
 
-### Welches Glas passt?
+### Warum wird Bockbier im Pokal serviert?
 
-Bockbierpokal oder kleiner Kelch. Die Verengung sammelt die Malzaromen, und das kleinere Volumen passt zu einem Bier, das langsam getrunken wird.
+Die Verengung des Pokals sammelt die Malzaromen, und das kleinere Volumen passt zu einem Bier, das langsam getrunken wird. Ein kleiner Kelch leistet dasselbe.
 
 ## Passende Artikel
 

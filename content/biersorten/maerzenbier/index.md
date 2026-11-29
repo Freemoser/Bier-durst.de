@@ -81,21 +81,21 @@ Sieben bis neun Grad. Märzen wurde dafür gebraut, monatelang im kühlen Keller
 
 ## Häufige Fragen
 
-### Ist Märzenbier immer gleich stark?
+### Ist Märzen ein Starkbier?
 
-Nein. Mit 5,6 bis 6,3 % vol liegt Märzen rund ein Prozent über einem Alltagslager, was direkt der höheren Stammwürze folgt.
+Nein, aber mit 5,6 bis 6,3 % vol liegt es rund ein Prozent über einem Alltagslager — eine direkte Folge der höheren Stammwürze.
 
-### Ist Märzenbier eher bitter oder süß?
+### Ist Märzenbier bitter?
 
 Mild bis moderat, 18 bis 24 IBU. Durch den kräftigen Malzkörper wirkt davon noch weniger, als die Zahl nahelegt.
 
-### Muss Märzenbier aus einer bestimmten Region kommen?
+### Ist die Bezeichnung Märzen geschützt?
 
-Nein. Der Stil ist eng mit Bayern und Österreich verbunden, die Bezeichnung Märzen selbst ist aber nicht geschützt.
+Nein. Der Stil ist eng mit Bayern und Österreich verbunden, gebraut werden darf er überall.
 
-### Welches Glas passt?
+### Warum wird Märzen im Krug serviert?
 
-Maßkrug, Seidel oder Willi-Becher. Dickwandige Gefäße halten das Bier bei den größeren Portionen, in denen Märzen üblicherweise ausgeschenkt wird, länger auf Temperatur.
+Weil dickwandige Gefäße das Bier bei den größeren Portionen, in denen Märzen üblicherweise ausgeschenkt wird, länger auf Temperatur halten. Maßkrug, Seidel und Willi-Becher kommen alle infrage.
 
 ## Passende Artikel
 

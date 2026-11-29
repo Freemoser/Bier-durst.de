@@ -81,21 +81,21 @@ Sieben bis neun Grad, im zylindrischen Altbierglas mit 0,2 oder 0,25 Litern. Das
 
 ## Häufige Fragen
 
-### Ist Altbier immer gleich stark?
+### Ist Altbier stärker als ein helles Bier?
 
 Nein. Mit 4,3 bis 5,5 % vol liegt Altbier im Bereich eines gewöhnlichen Vollbiers; die dunkle Farbe täuscht hier über die Stärke hinweg.
 
-### Ist Altbier eher bitter oder süß?
+### Wie herb ist Altbier?
 
 Moderat bis deutlich, 25 bis 50 IBU. Das ist der höchste Wert unter den deutschen Alltagsbieren — die Düsseldorfer Hausbrauereien schenken die herbsten Varianten aus.
 
-### Muss Altbier aus einer bestimmten Region kommen?
+### Darf Altbier nur in Düsseldorf gebraut werden?
 
 Nein, auch wenn der Stil eng an Düsseldorf und den Niederrhein gebunden ist. Geschützt ist die Bezeichnung Altbier nicht.
 
-### Welches Glas passt?
+### Warum ist das Altbierglas so klein?
 
-Das zylindrische Altbierglas mit 0,2 oder 0,25 Litern. Die gerade Form schenkt sich schnell ein, was bei dem in Düsseldorf üblichen Nachschenktempo zählt.
+Weil in Düsseldorf ungefragt nachgeschenkt wird: 0,2 oder 0,25 Liter sind rasch geleert und bleiben bis zum letzten Schluck kühl. Die gerade, zylindrische Form lässt sich zudem schnell einschenken.
 
 ## Passende Artikel
 

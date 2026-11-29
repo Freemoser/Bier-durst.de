@@ -81,19 +81,19 @@ Sieben bis zehn Grad, im Seidel oder Krug. Zoigl wird fast immer am Herstellungs
 
 ## Häufige Fragen
 
-### Ist Zoiglbier immer gleich stark?
+### Ist Zoigl stärker als normales Bier?
 
-Nein. Mit 4,5 bis 5,5 % vol entspricht Zoigl einem normalen Vollbier; der Unterschied zu anderen Bieren liegt in der Herstellungsweise, nicht in der Stärke.
+Nein. Mit 4,5 bis 5,5 % vol entspricht Zoigl einem gewöhnlichen Vollbier; der Unterschied liegt in der Herstellungsweise, nicht in der Stärke.
 
-### Ist Zoiglbier eher bitter oder süß?
+### Schmecken alle Zoiglbiere gleich?
 
-Mild bis moderat, 18 bis 32 IBU — mit deutlichen Unterschieden zwischen den einzelnen Zoiglstuben, die aus derselben Würze verschiedene Biere machen.
+Nein, obwohl sie aus derselben Würze stammen. Die Bittere liegt zwischen 18 und 32 IBU, mit deutlichen Unterschieden zwischen den Zoiglstuben, von denen jede für sich vergärt und lagert.
 
-### Muss Zoiglbier aus einer bestimmten Region kommen?
+### Darf sich jedes Bier Zoigl nennen?
 
-Hier ausnahmsweise ja. Zoigl im eigentlichen Sinn setzt ein Kommunbrauhaus voraus; solche Orte gibt es fast nur noch in der nördlichen Oberpfalz.
+Nein. Zoigl im eigentlichen Sinn setzt ein Kommunbrauhaus voraus; solche Orte gibt es fast nur noch in der nördlichen Oberpfalz.
 
-### Welches Glas passt?
+### Welches Glas passt zu Zoiglbier?
 
 Seidel oder Krug — in den Zoiglstuben die übliche und meist einzige Wahl.
 

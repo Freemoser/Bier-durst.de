@@ -91,21 +91,21 @@ Sieben bis neun Grad, im hohen geschwungenen Weizenbierglas. Dessen Form ist kei
 
 ## Häufige Fragen
 
-### Ist Weizenbier immer gleich stark?
+### Wie viel Alkohol hat Weizenbier?
 
-Nein. Üblich sind 4,8 bis 5,6 % vol. Weizenbock ist die Ausnahme und erreicht 6,5 bis 9 % vol — der Name sagt es an.
+Üblich sind 4,8 bis 5,6 % vol. Weizenbock ist die Ausnahme und erreicht 6,5 bis 9 % vol — der Name sagt es an.
 
-### Ist Weizenbier eher bitter oder süß?
+### Warum ist Weizenbier kaum bitter?
 
-Meist niedrig. Die Hopfung dient fast nur dem Ausgleich der Malzsüße, weil kräftige Bittere mit den Fruchtestern der Hefe schlecht harmoniert.
+Weil kräftige Bittere mit den Fruchtestern der Hefe schlecht harmoniert. Die Hopfung dient fast nur dem Ausgleich der Malzsüße.
 
-### Muss Weizenbier aus einer bestimmten Region kommen?
+### Muss Weizenbier aus Bayern kommen?
 
 Nein. Bayern prägt die Tradition und den Sprachgebrauch — dort heißt es meist Weißbier —, gebraut wird Weizenbier heute im ganzen Land und international.
 
-### Welches Glas passt?
+### Wie viel fasst ein Weizenbierglas?
 
-Das hohe, geschwungene Weizenbierglas. Es fasst einen halben Liter plus die Schaumkrone, die bei diesem Stil ungewöhnlich hoch ausfällt.
+Einen halben Liter plus die Schaumkrone, die bei diesem Stil ungewöhnlich hoch ausfällt. Daher die hohe, geschwungene Form.
 
 ## Passende Artikel
 

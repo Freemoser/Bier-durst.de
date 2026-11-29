@@ -81,21 +81,21 @@ Acht bis zehn Grad. Kälter getrunken wirkt das Rauchmalz dünn und etwas ruppig
 
 ## Häufige Fragen
 
-### Ist Rauchbier immer gleich stark?
+### Wie stark ist Rauchbier?
 
-Nein. Mit 4,8 bis 6 % vol liegt Rauchbier je nach Grundbier zwischen einem Export und einem leichten Bock.
+Mit 4,8 bis 6 % vol liegt Rauchbier je nach Grundbier zwischen einem Export und einem leichten Bock.
 
-### Ist Rauchbier eher bitter oder süß?
+### Warum ist Rauchbier nicht bitter?
 
-Gemessen 20 bis 30 IBU, also moderat. Der Hopfen hält sich bewusst zurück, weil Bittere und Rauch sich gegenseitig verstärken und das Bier schnell ruppig machen würden.
+Weil Bittere und Rauch sich gegenseitig verstärken und das Bier rasch ruppig machen würden. Der Hopfen bleibt deshalb bei moderaten 20 bis 30 IBU.
 
-### Muss Rauchbier aus einer bestimmten Region kommen?
+### Gibt es Rauchbier nur in Bamberg?
 
 Nein, wenn auch kaum ein Stil so eng an einen Ort gebunden ist: Bamberg und Franken prägen die Tradition bis heute.
 
-### Welches Glas passt?
+### Warum wird Rauchbier nicht im verengten Glas serviert?
 
-Seidel, Willi-Becher oder Krug. Ein verengtes Glas würde das Raucharoma bündeln — in Bamberg wird bewusst darauf verzichtet.
+Weil ein verengtes Glas das Raucharoma bündeln würde — in Bamberg wird bewusst darauf verzichtet und im Seidel, Willi-Becher oder Krug ausgeschenkt.
 
 ## Passende Artikel
 

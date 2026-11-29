@@ -81,21 +81,21 @@ Acht bis zehn Grad — zwei Grad wärmer als helles Weizenbier, weil die Karamel
 
 ## Häufige Fragen
 
-### Ist Dunkles Weizenbier immer gleich stark?
+### Hat dunkles Weizenbier mehr Alkohol als helles?
 
 Nein. Typisch sind 4,3 bis 5,6 % vol, genau wie beim hellen Hefeweizen. Die dunkle Farbe kommt aus dem Malz und sagt über den Alkohol nichts.
 
-### Ist Dunkles Weizenbier eher bitter oder süß?
+### Wie bitter ist dunkles Weizenbier?
 
 Niedrig, 8 bis 15 IBU. Hinzu kommen leichte Röstnoten aus den dunkleren Malzen, die als Bittere wahrgenommen werden können, ohne vom Hopfen zu stammen.
 
-### Muss Dunkles Weizenbier aus einer bestimmten Region kommen?
+### Woher kommt dunkles Weizenbier?
 
-Nein. Bayern und Süddeutschland prägen die Tradition dieser Spielart.
+Aus Bayern und Süddeutschland, wo diese Spielart des Weizenbiers bis heute am stärksten verwurzelt ist. Geschützt ist die Bezeichnung nicht.
 
-### Welches Glas passt?
+### Braucht dunkles Weizenbier ein eigenes Glas?
 
-Das hohe Weizenbierglas, wie bei allen Weizenbieren — es schafft Platz für die üppige Schaumkrone.
+Nein, es gehört ins selbe hohe Weizenbierglas wie alle Weizenbiere — es schafft Platz für die üppige Schaumkrone.
 
 ## Passende Artikel
 

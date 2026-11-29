@@ -81,21 +81,21 @@ Sieben bis zehn Grad decken die meisten Varianten ab — helle am unteren, dunkl
 
 ## Häufige Fragen
 
-### Ist Landbier immer gleich stark?
+### Steht der Alkoholgehalt bei Landbier fest?
 
 Nein. Üblich sind 4,5 bis 5,6 % vol, aber da keine Stilvorgabe existiert, ist die Etikettangabe hier die einzige verlässliche Quelle.
 
-### Ist Landbier eher bitter oder süß?
+### Ist Landbier herb oder mild?
 
 Von mild bis deutlich, 18 bis 32 IBU. Die Spanne ist eine der weitesten überhaupt, weil jede Brauerei ihre eigene Auslegung pflegt.
 
-### Muss Landbier aus einer bestimmten Region kommen?
+### Ist Landbier ein geschützter Begriff?
 
-Nein, und ein geschützter Begriff ist Landbier ebenfalls nicht. Es handelt sich um eine traditionelle Produktbezeichnung vieler ländlicher und mittelständischer Brauereien.
+Nein. Landbier ist eine traditionelle Produktbezeichnung vieler ländlicher und mittelständischer Brauereien, kein definierter Stil und keine geschützte Angabe.
 
-### Welches Glas passt?
+### Woraus trinkt man Landbier?
 
-Seidel, Krug oder Willi-Becher — passend zur unkomplizierten Art des Biers.
+Aus Seidel, Krug oder Willi-Becher — passend zur unkomplizierten Art des Biers.
 
 ## Passende Artikel
 

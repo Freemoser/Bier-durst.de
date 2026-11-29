@@ -81,21 +81,21 @@ Sieben bis neun Grad. Weizenbierglas oder Kelch, weil Roggenbier ähnlich reichl
 
 ## Häufige Fragen
 
-### Ist Roggenbier immer gleich stark?
+### Ist Roggenbier ein Starkbier?
 
-Nein. Mit 4,5 bis 6 % vol reicht die Spanne vom Vollbier bis an den Rand der Starkbiere, je nach Brauerei.
+Das hängt von der Brauerei ab: Mit 4,5 bis 6 % vol reicht die Spanne vom Vollbier bis an den Rand der Starkbiere.
 
-### Ist Roggenbier eher bitter oder süß?
+### Ist Roggenbier bitter?
 
 Gering, 10 bis 25 IBU. Der Hopfen hält sich zurück, damit die Getreidewürze Raum behält.
 
-### Muss Roggenbier aus einer bestimmten Region kommen?
+### Wo bekommt man Roggenbier?
 
-Nein. Roggenbier ist eine seltene Spezialität, die vor allem süddeutsche und handwerkliche Brauereien pflegen.
+Vor allem bei süddeutschen und handwerklichen Brauereien — Roggenbier ist eine selten gewordene Spezialität.
 
-### Welches Glas passt?
+### Warum braucht Roggenbier ein großes Glas?
 
-Weizenbierglas oder Kelch — beide bieten Platz für den üppigen Schaum, den der Roggen mitbringt.
+Weil der Roggen üppigen Schaum mitbringt, der Platz braucht. Weizenbierglas oder Kelch bieten ihn.
 
 ## Passende Artikel
 

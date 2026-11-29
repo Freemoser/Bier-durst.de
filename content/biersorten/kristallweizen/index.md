@@ -81,21 +81,21 @@ Sechs bis acht Grad, also etwas kühler als Hefeweizen — ohne Hefetrübung ver
 
 ## Häufige Fragen
 
-### Ist Kristallweizen immer gleich stark?
+### Hat Kristallweizen weniger Alkohol als Hefeweizen?
 
 Nein. Mit 4,3 bis 5,6 % vol entspricht Kristallweizen genau dem Hefeweizen, aus dem es gefiltert wurde.
 
-### Ist Kristallweizen eher bitter oder süß?
+### Schmeckt Kristallweizen herber als Hefeweizen?
 
-Niedrig, 8 bis 15 IBU — derselbe Wert wie beim Hefeweizen, da sich an der Hopfung nichts ändert.
+Nein, die Hopfung ist dieselbe: 8 bis 15 IBU wie beim Hefeweizen. Trockener wirkt Kristallweizen durch die fehlende Hefe, nicht durch mehr Hopfen.
 
-### Muss Kristallweizen aus einer bestimmten Region kommen?
+### Wo gibt es Kristallweizen?
 
-Nein. Traditionell ist Kristallweizen in Süddeutschland am stärksten verbreitet, erhältlich ist es bundesweit.
+Bundesweit. Traditionell ist der Stil in Süddeutschland am stärksten verbreitet, eine geschützte Bezeichnung ist er nicht.
 
-### Welches Glas passt?
+### Braucht Kristallweizen ein anderes Glas als Hefeweizen?
 
-Das hohe Weizenbierglas. Hier spielt die Klarheit die Rolle, die beim Hefeweizen die Trübung hat — ein sauberes Glas ist entsprechend sichtbar.
+Nein, dasselbe hohe Weizenbierglas. Hier spielt die Klarheit die Rolle, die beim Hefeweizen die Trübung hat — ein sauberes Glas ist entsprechend sichtbar.
 
 ## Passende Artikel
 

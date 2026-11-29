@@ -81,21 +81,21 @@ Zwölf bis 14 Grad, fast Zimmertemperatur. Kälte verschließt bei dieser Dichte
 
 ## Häufige Fragen
 
-### Ist Eisbock immer gleich stark?
+### Warum hat Eisbock so viel Alkohol?
 
-Nein, und die Unterschiede sind erheblich: 9 bis 14 % vol, je nachdem, wie weit die Konzentration getrieben wurde.
+Durch das Ausfrieren: Gefrorenes Wasser wird entfernt, alles andere bleibt zurück. Je nachdem, wie weit die Konzentration getrieben wurde, stehen am Ende 9 bis 14 % vol.
 
-### Ist Eisbock eher bitter oder süß?
+### Ist Eisbock bitter?
 
 Meist niedrig, 20 bis 35 IBU. Durch die Gefrierkonzentration steigt die Bittere zwar mit, doch neben der massiven Restsüße fällt sie kaum auf.
 
-### Muss Eisbock aus einer bestimmten Region kommen?
+### Wo wird Eisbock gebraut?
 
-Nein. Eisbock ist eine seltene Spezialität, besonders aus Bayern und Franken bekannt.
+Als seltene Spezialität vor allem in Bayern und Franken. Eine geschützte Bezeichnung ist Eisbock nicht.
 
-### Welches Glas passt?
+### Wie viel Eisbock trinkt man auf einmal?
 
-Kleines Degustationsglas oder Kelch. Zentiliter statt Milliliter wäre bei 14 % vol die falsche Größenordnung.
+Wenige Zentiliter im kleinen Degustationsglas oder Kelch. Ein halber Liter wäre bei 14 % vol die falsche Größenordnung.
 
 ## Passende Artikel
 

@@ -81,21 +81,21 @@ Rund 9 °C, deutlich wärmer als ein helles Weizen. Unter 8 °C verschwinden die
 
 ## Häufige Fragen
 
-### Ist Weizenbock immer gleich stark?
+### Wie viel stärker ist Weizenbock als Hefeweizen?
 
-Nein, und der Unterschied ist erheblich: 6,5 bis 9 % vol gegenüber 4,3 bis 5,6 % vol beim normalen Hefeweizen.
+Deutlich: 6,5 bis 9 % vol gegenüber 4,3 bis 5,6 % vol beim normalen Hefeweizen.
 
-### Ist Weizenbock eher bitter oder süß?
+### Ist Weizenbock bitterer als helles Weizen?
 
 Zwischen 15 und 30 IBU, je nach Auslegung. Etwas mehr Hopfen als beim hellen Weizen, weil die höhere Restsüße ein Gegengewicht braucht.
 
-### Muss Weizenbock aus einer bestimmten Region kommen?
+### Ist die Bezeichnung Weizenbock geschützt?
 
 Nein. Bayern und die süddeutsche Weizenbierkultur prägen den Stil, geschützt ist die Bezeichnung nicht.
 
-### Welches Glas passt?
+### Warum wird Weizenbock in kleineren Gläsern serviert?
 
-Weizenbockglas oder kleiner Weizenpokal. Die kleinere Portion ist hier Absicht: Das Bier ist auf langsames Trinken angelegt.
+Weil das Bier auf langsames Trinken angelegt ist. Weizenbockglas und kleiner Weizenpokal fassen entsprechend weniger als ein normales Weizenglas.
 
 ## Passende Artikel
 

@@ -81,19 +81,19 @@ Sieben bis zehn Grad. Zu kalt treten die Röstaromen zurück und es bleibt nur d
 
 ## Häufige Fragen
 
-### Ist Schwarzbier immer gleich stark?
+### Ist Schwarzbier stärker als helles Bier?
 
 Nein. Typisch sind 4,4 bis 5,4 % vol — nicht mehr als bei einem hellen Lagerbier. Dass dunkle Biere stärker seien, ist ein verbreiteter Irrtum.
 
-### Ist Schwarzbier eher bitter oder süß?
+### Warum schmeckt Schwarzbier trockener, als es gemessen ist?
 
-Mild bis moderat beim Hopfen, 20 bis 30 IBU. Dazu kommt eine zweite, andersartige Bittere aus dem Röstmalz, die den Gesamteindruck trockener macht, als die IBU-Zahl allein anzeigt.
+Weil zur Hopfenbittere von 20 bis 30 IBU eine zweite, andersartige Bittere aus dem Röstmalz kommt. Sie zählt nicht in die IBU-Zahl, prägt den Eindruck aber mit.
 
-### Muss Schwarzbier aus einer bestimmten Region kommen?
+### Kommt Schwarzbier aus Thüringen?
 
-Nein. Die Tradition ist besonders eng mit Sachsen und Thüringen verbunden, der Stil wird aber bundesweit gebraut.
+Die Tradition ist besonders eng mit Sachsen und Thüringen verbunden; gebraut wird der Stil inzwischen bundesweit, geschützt ist die Bezeichnung nicht.
 
-### Welches Glas passt?
+### Welches Glas passt zu Schwarzbier?
 
 Kelch, Pokal oder Willi-Becher. Ein etwas verengtes Glas sammelt die Kaffee- und Kakaonoten, die sonst schnell entweichen.
 
