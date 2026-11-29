@@ -44,9 +44,9 @@ index: true
 
 ## Wie schmeckt Lagerbier?
 
-Sauber vergoren, klar und je nach Unterstil malzbetont, ausgewogen oder hopfenherb. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Sauber vergoren, klar und je nach Unterstil malzbetont, ausgewogen oder hopfenherb.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Gemeinsam ist allen untergärigen Bieren die kühle Gärung bei rund 8 bis 14 °C und eine anschließende kalte Reifung. Beides unterdrückt die fruchtigen Gärnebenprodukte, die obergärige Biere prägen — was übrig bleibt, sind Malz und Hopfen ohne Zwischentöne.
 
 ## Herkunft und Geschichte
 
@@ -58,41 +58,43 @@ Untergärige Hefe arbeitet bei vergleichsweise niedrigen Temperaturen. Nach der 
 
 ## Welches Essen passt zu Lagerbier?
 
-Besonders gut passt Lagerbier zu **je nach Unterstil von leichten Speisen bis zu Braten und Grillgerichten**. Beim Food-Pairing gibt es zwei einfache Wege:
+Die Familie deckt **von leichten Speisen bis zu Braten und Grillgerichten** alles ab — welches Lagerbier passt, entscheidet der Unterstil.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Weil die Familie von mild-malzig bis deutlich hopfenherb reicht, gibt es für fast jedes Gericht ein passendes Lagerbier. Die Wahl richtet sich nach dem Unterstil, nicht nach der Familie.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Lagerbier?
 
-Lagerbier ist eine gute Wahl, wenn Du einen klaren, sauber vergorenen Bierstil suchst und zwischen milden sowie herberen Varianten wählen möchtest. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Lagerbier ist eine gute Wahl, wenn Du einen klaren, sauber vergorenen Bierstil suchst und zwischen milden sowie herberen Varianten wählen möchtest.
+
+Rund neun von zehn in Deutschland getrunkenen Bieren gehören zu dieser Familie — Pils allein stellt knapp die Hälfte des Marktes.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **5 bis 9 °C, abhängig vom Unterstil** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Fünf bis neun Grad, je nach Unterstil: helle und hopfenbetonte Lagerbiere am unteren Ende, malzbetonte und dunkle am oberen. Auch das Glas richtet sich nach dem Unterstil, vom Willi-Becher bis zur Pilstulpe.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Lagerbier immer gleich stark?
 
-Nein. Typisch sind häufig etwa 4,5 bis 5,5 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Die meisten Lagerbiere liegen bei 4,5 bis 5,5 % vol, doch die Familie reicht vom Schankbier bis zum Eisbock mit 14 % vol. Der Unterstil sagt mehr als die Familie.
 
 ### Ist Lagerbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **von mild bis deutlich**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Von mild bis deutlich. Die Spanne reicht von 16 IBU beim Hellen bis 45 IBU beim norddeutschen Pils — ein größerer Unterschied, als ihn viele zwischen zwei Bierfamilien vermuten.
 
 ### Muss Lagerbier aus einer bestimmten Region kommen?
 
-Der Stil ist weltweit verbreitet; in Deutschland gehören unter anderem Helles, Pils, Export und Dunkel zur Lagerfamilie. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Untergärige Biere werden weltweit gebraut und stellen heute den größten Teil der globalen Bierproduktion.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **vom Willi-Becher bis zur Pilstulpe, abhängig vom Unterstil**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Richtet sich nach dem Unterstil: Pilstulpe für hopfenbetonte, Willi-Becher oder Seidel für malzbetonte Lagerbiere.
 
 ## Passende Artikel
 

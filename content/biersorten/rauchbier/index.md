@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Rauchbier?
 
-Malzig mit Rauch, Holz, Lagerfeuer und je nach Ausprägung Anklängen an geräucherten Speck. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Malzig mit Rauch, Holz, Lagerfeuer und je nach Ausprägung Anklängen an geräucherten Speck.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Das Raucharoma kommt aus Malz, das über offenem Feuer gedarrt wurde, traditionell über Buchenholz. Wie deutlich es ausfällt, hängt am Anteil dieses Malzes in der Schüttung — von einem leisen Anklang bis zu dem Eindruck, in einen geräucherten Speck zu beißen.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Ein Teil des Malzes wird über Rauch gedarrt. Menge und Holzart bestimmen, wie d
 
 ## Welches Essen passt zu Rauchbier?
 
-Besonders gut passt Rauchbier zu **geräuchertes Fleisch, Grillgerichte, kräftiger Käse und fränkische Brotzeit**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Rauchbier zu **geräuchertes Fleisch, Grillgerichte, kräftiger Käse und fränkische Brotzeit**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Hier greift die direkteste Kombination, die es beim Bier gibt: Rauch trifft auf Rauch. Zu Geräuchertem und Gegrilltem setzt das Bier fort, was auf dem Teller beginnt.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Rauchbier?
 
-Rauchbier ist eine gute Wahl, wenn Du kräftige, herzhafte und rauchige Aromen spannend findest. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Rauchbier ist eine gute Wahl, wenn Du kräftige, herzhafte und rauchige Aromen spannend findest.
+
+Die Reaktion fällt selten mittelmäßig aus. Wer unsicher ist, beginnt mit einem Märzen aus Bamberg statt mit einem Bock — der Rauchanteil ist dort meist zurückhaltender.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **8 bis 10 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Acht bis zehn Grad. Kälter getrunken wirkt das Rauchmalz dünn und etwas ruppig; mit etwas Wärme verbindet es sich mit der Malzsüße. Seidel, Willi-Becher oder Krug sind in Bamberg die üblichen Gefäße.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Rauchbier immer gleich stark?
 
-Nein. Typisch sind häufig etwa 4,8 bis 6 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Mit 4,8 bis 6 % vol liegt Rauchbier je nach Grundbier zwischen einem Export und einem leichten Bock.
 
 ### Ist Rauchbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **niedrig bis moderat**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Gemessen 20 bis 30 IBU, also moderat. Der Hopfen hält sich bewusst zurück, weil Bittere und Rauch sich gegenseitig verstärken und das Bier schnell ruppig machen würden.
 
 ### Muss Rauchbier aus einer bestimmten Region kommen?
 
-Der Stil ist besonders Bamberg und Franken. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein, wenn auch kaum ein Stil so eng an einen Ort gebunden ist: Bamberg und Franken prägen die Tradition bis heute.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Seidel, Willi-Becher oder Krug**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Seidel, Willi-Becher oder Krug. Ein verengtes Glas würde das Raucharoma bündeln — in Bamberg wird bewusst darauf verzichtet.
 
 ## Passende Artikel
 

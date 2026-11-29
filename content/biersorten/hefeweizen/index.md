@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Hefeweizen?
 
-Fruchtig, hefig und spritzig; typische Eindrücke sind Banane, Nelke, Vanille oder Zitrus. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Fruchtig, hefig und spritzig; typische Eindrücke sind Banane, Nelke, Vanille oder Zitrus.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Die Trübung kommt von Hefe und Eiweiß, die nach der Gärung im Bier bleiben; sie tragen zum cremigen Mundgefühl bei. Mit 8 bis 15 IBU ist die Hopfenbittere eine der niedrigsten überhaupt — den Geschmack bestimmt hier fast allein die Hefe.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Nach der Gärung wird das Bier nicht vollständig blank filtriert. Hefe und Eiwe
 
 ## Welches Essen passt zu Hefeweizen?
 
-Besonders gut passt Hefeweizen zu **Weißwurst, Geflügel, Salate, Fisch und milder Käse**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Hefeweizen zu **Weißwurst, Geflügel, Salate, Fisch und milder Käse**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Die hohe Kohlensäure übernimmt die Aufgabe, die bei anderen Bieren der Hopfen hat: Sie räumt den Gaumen frei. Zu Weißwurst und mildem Käse bleibt dabei genug Zurückhaltung, dass das Essen nicht überdeckt wird.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Hefeweizen?
 
-Hefeweizen ist eine gute Wahl, wenn Du ein aromatisches, naturtrübes Bier mit viel Kohlensäure und wenig Bittere bevorzugst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Hefeweizen ist eine gute Wahl, wenn Du ein aromatisches, naturtrübes Bier mit viel Kohlensäure und wenig Bittere bevorzugst.
+
+Vom Kristallweizen unterscheidet es nur die Filtration — dasselbe Bier, einmal mit und einmal ohne Hefe, mit deutlich unterschiedlichem Körper.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **7 bis 9 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sieben bis neun Grad. Den letzten Rest in der Flasche vor dem Einschenken aufschwenken, sonst bleibt die Hefe zurück und mit ihr ein guter Teil des Aromas. Das hohe Weizenbierglas vor dem Einschenken ausspülen: Der Schaum fällt üppig aus und braucht eine nasse Wand.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Hefeweizen immer gleich stark?
 
-Nein. Typisch sind meist etwa 4,3 bis 5,6 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Typisch sind 4,3 bis 5,6 % vol. Die Vollmundigkeit kommt vom Weizenmalz und der Hefe, nicht vom Alkohol.
 
 ### Ist Hefeweizen eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **niedrig**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Niedrig, 8 bis 15 IBU. Hopfenbittere und die Bananenester der Hefe vertragen sich schlecht, weshalb die Hopfung bewusst klein gehalten wird.
 
 ### Muss Hefeweizen aus einer bestimmten Region kommen?
 
-Der Stil ist besonders Bayern, inzwischen bundesweit. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Bayern ist die Heimat des Stils; heute brauen Weizenbier Brauereien bundesweit.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **hohes Weizenbierglas**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Das hohe Weizenbierglas. Es hat Platz für den hohen Schaum, und seine Form hält die Trübung sichtbar — bei einem Bier, dessen Trübung zum Stil gehört, ist das mehr als Optik.
 
 ## Passende Artikel
 

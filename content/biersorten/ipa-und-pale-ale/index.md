@@ -46,9 +46,9 @@ index: true
 
 ## Wie schmeckt IPA und Pale Ale?
 
-Hopfenaromatisch mit Zitrus, Tropenfrucht, Harz, Kräutern oder Steinfrucht; im Hintergrund oft leichte Malzsüße. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Hopfenaromatisch mit Zitrus, Tropenfrucht, Harz, Kräutern oder Steinfrucht; im Hintergrund oft leichte Malzsüße.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Der Unterschied zwischen beiden liegt in der Dosierung: Pale Ale bringt 25 bis 50 IBU mit, IPA 40 bis 70. Die Aromen stammen dabei kaum aus der Kochhopfung, sondern aus spät zugegebenem oder kaltgehopftem Aromahopfen, der Duft liefert, ohne die Bittere weiter zu treiben.
 
 ## Herkunft und Geschichte
 
@@ -60,41 +60,43 @@ Aromahopfen wird häufig spät im Brauprozess oder als Kalthopfung eingesetzt. S
 
 ## Welches Essen passt zu IPA und Pale Ale?
 
-Besonders gut passt IPA und Pale Ale zu **Burger, scharfes Essen, kräftiger Käse, Curry und Grillgerichte**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt IPA und Pale Ale zu **Burger, scharfes Essen, kräftiger Käse, Curry und Grillgerichte**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Die Bittere räumt gegen Fett auf und hält gegen kräftigen Käse stand. Bei scharfem Essen ist Vorsicht geboten: Bittere und Alkohol verstärken Schärfe, statt sie zu dämpfen.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich IPA und Pale Ale?
 
-IPA und Pale Ale ist eine gute Wahl, wenn Du intensive Hopfenaromen und deutlichere Bitterkeit spannend findest. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+IPA und Pale Ale ist eine gute Wahl, wenn Du intensive Hopfenaromen und deutlichere Bitterkeit spannend findest.
+
+Frische zählt hier mehr als bei jedem anderen Stil — Hopfenaromen bauen innerhalb von Monaten ab. Das Abfülldatum ist beim IPA die wichtigste Angabe auf dem Etikett.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **7 bis 10 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sieben bis zehn Grad. Zu kalt bleiben genau die Aromen verschlossen, für die der Stil gebraut wird. IPA-Glas, Teku oder kleiner Pokal — alle drei verengen sich nach oben und sammeln den Duft.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist IPA und Pale Ale immer gleich stark?
 
-Nein. Typisch sind Pale Ale häufig 4,5 bis 6,2 % vol, IPA oft 5,5 bis 7,5 % vol oder mehr, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein, und die Spanne ist weit: Pale Ale liegt bei 4,5 bis 6,2 % vol, IPA bei 5,5 bis 7,5 % vol oder darüber.
 
 ### Ist IPA und Pale Ale eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **moderat bis sehr kräftig**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Moderat bis sehr kräftig, 25 bis 70 IBU je nach Variante. Kaltgehopfte Biere riechen oft intensiver, als sie schmecken — Aroma und Bittere sind getrennt steuerbar.
 
 ### Muss IPA und Pale Ale aus einer bestimmten Region kommen?
 
-Der Stil ist historisch Großbritannien, modern weltweit und auch bei deutschen Craftbrauereien. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Der Stil stammt aus Großbritannien, wurde in den USA neu geprägt und wird heute weltweit gebraut, auch von deutschen Brauereien.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **IPA-Glas, Teku oder kleiner Pokal**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+IPA-Glas, Teku oder kleiner Pokal. Die Verengung konzentriert die flüchtigen Hopfenöle, die bei einem geraden Glas schnell verfliegen.
 
 ## Passende Artikel
 

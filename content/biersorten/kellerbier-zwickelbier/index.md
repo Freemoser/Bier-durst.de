@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Kellerbier und Zwickelbier?
 
-Frisch, hefig, malzig und oft weich; je nach Grundbier zusätzlich hopfenbetont oder brotig. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Frisch, hefig, malzig und oft weich; je nach Grundbier zusätzlich hopfenbetont oder brotig.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Die Trübung ist kein Fehler, sondern der Punkt: Hefe und Eiweiß bleiben im Bier und bringen Körper und ein weicheres Mundgefühl mit. Mit 20 bis 35 IBU fällt die Hopfung oft spürbarer aus als bei einem Hellen.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Das Bier wird nicht oder nur wenig filtriert. Hefe und weitere natürliche Besta
 
 ## Welches Essen passt zu Kellerbier und Zwickelbier?
 
-Besonders gut passt Kellerbier und Zwickelbier zu **Brotzeit, Bratwurst, Braten, Käse und deftige regionale Küche**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Kellerbier und Zwickelbier zu **Brotzeit, Bratwurst, Braten, Käse und deftige regionale Küche**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Der vollere Körper und die lebendige Hefenote halten gegen deftige Brotzeit stand. Zugleich glättet die Hefetrübung die Hopfenbittere, sodass sie würzigem Käse nicht in die Quere kommt.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Kellerbier und Zwickelbier?
 
-Kellerbier und Zwickelbier ist eine gute Wahl, wenn Du naturtrübe, frische und regional geprägte Biere magst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Kellerbier und Zwickelbier sind eine gute Wahl, wenn Du naturtrübe, frische und regional geprägte Biere magst.
+
+Frische zählt hier mehr als bei filtrierten Bieren: Unfiltriertes Bier verändert sich schneller, weshalb Kellerbier am Ort seiner Herstellung meist am besten schmeckt.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **7 bis 10 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sieben bis zehn Grad, und keinesfalls kälter — Kälte lässt die Hefe als Trübung auffallen, statt sie als Weichheit schmecken zu lassen. Vor dem Einschenken die Flasche einmal kippen, damit sich der Hefesatz verteilt. Seidel oder Willi-Becher.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Kellerbier und Zwickelbier immer gleich stark?
 
-Nein. Typisch sind meist etwa 4,5 bis 5,6 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Üblich sind 4,5 bis 5,6 % vol; Kellerbier ist in der Stärke ein ganz normales Vollbier, der Unterschied liegt allein in der Filtration.
 
 ### Ist Kellerbier und Zwickelbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **von mild bis deutlich**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Von mild bis deutlich, 20 bis 35 IBU. Die Spanne ist weit, weil fränkische Kellerbiere traditionell herber ausfallen als die naturtrüben Hellen anderer Regionen.
 
 ### Muss Kellerbier und Zwickelbier aus einer bestimmten Region kommen?
 
-Der Stil ist besonders Franken, Bayern und viele regionale Brauereien in Deutschland. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Franken und Bayern prägen die Tradition, unfiltriert ausgebaute Biere gibt es inzwischen bei Brauereien im ganzen Land.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Seidel oder Willi-Becher**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Seidel oder Willi-Becher. Beide haben genug Volumen, um den Hefesatz beim Einschenken aufzunehmen, ohne dass das Bier überschäumt.
 
 ## Passende Artikel
 

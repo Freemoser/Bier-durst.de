@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Altbier?
 
-Hopfenherb und frisch mit Karamell, Brotkruste und leichten Röstaromen. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Hopfenherb und frisch mit Karamell, Brotkruste und leichten Röstaromen.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Altbier ist ein Zwitter: obergärige Hefe wie beim Kölsch, danach aber eine kalte Reifung wie bei einem Lagerbier. Die Hefefruchtigkeit tritt dadurch zurück, und die für deutsche Verhältnisse hohen 25 bis 50 IBU treffen auf den Karamellkörper der dunkleren Malze.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Obergärige Vergärung wird mit einer relativ kühlen Reifung kombiniert. Dunkle
 
 ## Welches Essen passt zu Altbier?
 
-Besonders gut passt Altbier zu **Rheinischer Sauerbraten, Bratwurst, Schmorgerichte, würziger Käse und herzhafte Brotzeiten**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Altbier zu **Rheinischer Sauerbraten, Bratwurst, Schmorgerichte, würziger Käse und herzhafte Brotzeiten**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Bittere und Röstnoten treffen beide auf das, was beim Schmoren und Braten entsteht — das Bier setzt fort, was auf dem Teller beginnt. Beim rheinischen Sauerbraten kommt dessen Säure als Gegengewicht dazu.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Altbier?
 
-Altbier ist eine gute Wahl, wenn Du ein herbes, kupferfarbenes Bier mit Karamell- und leichten Röstaromen suchst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Altbier ist eine gute Wahl, wenn Du ein herbes, kupferfarbenes Bier mit Karamell- und leichten Röstaromen suchst.
+
+Die kleine 0,2-Liter-Portion gehört zur Sache: Sie hält das Bier frisch und kühl bis zum letzten Schluck.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **7 bis 9 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sieben bis neun Grad, im zylindrischen Altbierglas mit 0,2 oder 0,25 Litern. Das kleine Glas ist in Düsseldorf kein Geiz, sondern Methode — nachgeschenkt wird ungefragt, solange der Deckel nicht auf dem Glas liegt.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Altbier immer gleich stark?
 
-Nein. Typisch sind meist etwa 4,3 bis 5,5 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Mit 4,3 bis 5,5 % vol liegt Altbier im Bereich eines gewöhnlichen Vollbiers; die dunkle Farbe täuscht hier über die Stärke hinweg.
 
 ### Ist Altbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **moderat bis deutlich**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Moderat bis deutlich, 25 bis 50 IBU. Das ist der höchste Wert unter den deutschen Alltagsbieren — die Düsseldorfer Hausbrauereien schenken die herbsten Varianten aus.
 
 ### Muss Altbier aus einer bestimmten Region kommen?
 
-Der Stil ist Düsseldorf und der Niederrhein. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein, auch wenn der Stil eng an Düsseldorf und den Niederrhein gebunden ist. Geschützt ist die Bezeichnung Altbier nicht.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **zylindrisches Altbierglas, häufig 0,2 oder 0,25 Liter**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Das zylindrische Altbierglas mit 0,2 oder 0,25 Litern. Die gerade Form schenkt sich schnell ein, was bei dem in Düsseldorf üblichen Nachschenktempo zählt.
 
 ## Passende Artikel
 

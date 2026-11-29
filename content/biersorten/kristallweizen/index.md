@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Kristallweizen?
 
-Spritzig, klar und fruchtig, aber meist weniger hefig und cremig als Hefeweizen. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Spritzig, klar und fruchtig, aber meist weniger hefig und cremig als Hefeweizen.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Rezept und Hefe entsprechen dem Hefeweizen; der Unterschied entsteht erst nach der Gärung durch die Filtration. Ohne Hefe und Schwebstoffe wirkt das Bier schlanker und trockener, die Fruchtnoten treten klarer hervor, das cremige Mundgefühl fehlt.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Hefe und Schwebstoffe werden herausgefiltert. Dadurch wirkt das Bier klarer und 
 
 ## Welches Essen passt zu Kristallweizen?
 
-Besonders gut passt Kristallweizen zu **Meeresfrüchte, Fisch, Geflügel und leichte Vorspeisen**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Kristallweizen zu **Meeresfrüchte, Fisch, Geflügel und leichte Vorspeisen**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Der schlankere Körper macht Kristallweizen zur besseren Wahl bei zarten Speisen, bei denen die Cremigkeit eines Hefeweizens im Weg wäre.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Kristallweizen?
 
-Kristallweizen ist eine gute Wahl, wenn Du die Fruchtigkeit und Spritzigkeit eines Weizenbiers magst, aber ein klares und weniger hefiges Bier bevorzugst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Kristallweizen ist eine gute Wahl, wenn Du die Fruchtigkeit und Spritzigkeit eines Weizenbiers magst, aber ein klares und weniger hefiges Bier bevorzugst.
+
+Ein direkter Vergleich lohnt: Hefeweizen und Kristallweizen derselben Brauerei nebeneinander zeigen, was die Filtration allein ausmacht.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **6 bis 8 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sechs bis acht Grad, also etwas kühler als Hefeweizen — ohne Hefetrübung verträgt das Bier die Kälte besser und wirkt dann besonders spritzig. Serviert wird es im hohen Weizenbierglas.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Kristallweizen immer gleich stark?
 
-Nein. Typisch sind meist etwa 4,3 bis 5,6 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Mit 4,3 bis 5,6 % vol entspricht Kristallweizen genau dem Hefeweizen, aus dem es gefiltert wurde.
 
 ### Ist Kristallweizen eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **niedrig**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Niedrig, 8 bis 15 IBU — derselbe Wert wie beim Hefeweizen, da sich an der Hopfung nichts ändert.
 
 ### Muss Kristallweizen aus einer bestimmten Region kommen?
 
-Der Stil ist bundesweit erhältlich, traditionell besonders in Süddeutschland bekannt. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Traditionell ist Kristallweizen in Süddeutschland am stärksten verbreitet, erhältlich ist es bundesweit.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **hohes Weizenbierglas**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Das hohe Weizenbierglas. Hier spielt die Klarheit die Rolle, die beim Hefeweizen die Trübung hat — ein sauberes Glas ist entsprechend sichtbar.
 
 ## Passende Artikel
 

@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Berliner Weisse?
 
-Leicht, prickelnd und deutlich säuerlich mit Zitrus- und Getreidenoten. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Leicht, prickelnd und deutlich säuerlich mit Zitrus- und Getreidenoten.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Mit 3 bis 8 IBU ist die Hopfenbittere die niedrigste aller hier beschriebenen Biere — die Säure übernimmt deren Aufgabe. Sie stammt aus Milchsäurebakterien, die neben der Hefe arbeiten, und trifft auf eine sehr niedrige Stammwürze von 7 bis 9 °P.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Neben Hefe prägen Milchsäurebakterien oder andere kontrollierte Säuerungsverf
 
 ## Welches Essen passt zu Berliner Weisse?
 
-Besonders gut passt Berliner Weisse zu **Salate, Ziegenkäse, leichte Fischgerichte und fruchtige Desserts**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Berliner Weisse zu **Salate, Ziegenkäse, leichte Fischgerichte und fruchtige Desserts**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Die Säure wirkt wie ein Spritzer Zitrone: Sie schneidet durch Fett und frischt Salate und Ziegenkäse auf, ohne eigenes Gewicht mitzubringen.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Berliner Weisse?
 
-Berliner Weisse ist eine gute Wahl, wenn Du leichte, erfrischende und säuerliche Biere magst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Berliner Weisse ist eine gute Wahl, wenn Du leichte, erfrischende und säuerliche Biere magst.
+
+Traditionell wird in Berlin ein Schuss Waldmeister- oder Himbeersirup zugegeben, der die Säure abfedert. Pur getrunken zeigt das Bier mehr von sich.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **6 bis 8 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sechs bis acht Grad, im breiten Berliner-Weisse-Glas oder Kelch. Die große Öffnung ist Tradition und praktisch zugleich — sie macht Platz für den Schuss Sirup, den viele Berliner Lokale dazustellen.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Berliner Weisse immer gleich stark?
 
-Nein. Typisch sind häufig etwa 2,8 bis 3,8 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein, und es ist mit 2,8 bis 3,8 % vol das schwächste Bier dieser Übersicht. Es zählt damit zu den Schankbieren.
 
 ### Ist Berliner Weisse eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **sehr niedrig**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Sehr niedrig, 3 bis 8 IBU. Hopfen und Milchsäure vertragen sich schlecht; was das Bier frisch hält, ist hier die Säure.
 
 ### Muss Berliner Weisse aus einer bestimmten Region kommen?
 
-Der Stil ist Berlin und Brandenburg. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein, auch wenn der Name auf Berlin verweist — geschützt ist er nicht. Berlin und Brandenburg prägen die Tradition.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **breites Berliner-Weisse-Glas oder Kelch**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Das breite Berliner-Weisse-Glas oder ein Kelch. Die weite Form stammt aus der Zeit, als das Bier mit Strohhalm und Sirup getrunken wurde.
 
 ## Passende Artikel
 

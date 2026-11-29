@@ -47,9 +47,9 @@ index: true
 
 ## Wie schmeckt Porter und Stout?
 
-Kaffee, Kakao, dunkle Schokolade, geröstetes Brot, Nüsse und je nach Variante Trockenfrüchte oder Vanille. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Kaffee, Kakao, dunkle Schokolade, geröstetes Brot, Nüsse und je nach Variante Trockenfrüchte oder Vanille.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Die Farbe von 40 bis 90 EBC stammt aus geröstetem Malz, das dieselben Verbindungen bildet wie Kaffeebohnen beim Rösten. Porter bleibt dabei meist weicher und schokoladiger, Stout trockener und röstiger; Imperial Stout treibt mit 18 bis 27 °P beides ins Extreme.
 
 ## Herkunft und Geschichte
 
@@ -61,41 +61,43 @@ Dunkle und geröstete Malze erzeugen Farbe sowie Kaffee- und Kakaoaromen. Rezept
 
 ## Welches Essen passt zu Porter und Stout?
 
-Besonders gut passt Porter und Stout zu **Steak, geräuchertes Fleisch, Austern, Blauschimmelkäse und Schokoladendesserts**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Porter und Stout zu **Steak, geräuchertes Fleisch, Austern, Blauschimmelkäse und Schokoladendesserts**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Röstaromen auf beiden Seiten verstärken sich, weshalb Gegrilltes und Geräuchertes naheliegen. Die klassische Kombination mit Austern folgt dem anderen Weg: Salz und Jod gegen Röstbittere.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Porter und Stout?
 
-Porter und Stout ist eine gute Wahl, wenn Du Kaffee-, Kakao- und Röstaromen in einem dunklen Bier magst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Porter und Stout sind eine gute Wahl, wenn Du Kaffee-, Kakao- und Röstaromen in einem dunklen Bier magst.
+
+Zwischen einem 4-prozentigen Porter und einem 12-prozentigen Imperial Stout liegen Welten — die Familie umfasst beides.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **9 bis 13 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Neun bis 13 Grad, deutlich wärmer als deutsche Lagerbiere. Bei Kühlschranktemperatur schmeckt ein Stout nach wenig mehr als Bitterkeit. Pintglas für leichtere Varianten, Kelch oder Teku für starke.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Porter und Stout immer gleich stark?
 
-Nein. Typisch sind von etwa 4 % vol bei leichten Varianten bis über 12 % vol bei Imperial Stout, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein, und keine Familie streut so weit: von etwa 4 % vol bei leichten Portern bis 12 % vol bei Imperial Stout.
 
 ### Ist Porter und Stout eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **moderat bis kräftig, häufig durch Röstmalz ergänzt**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Moderat bis kräftig, 20 bis 90 IBU je nach Variante. Dazu kommt die Röstbittere aus dem Malz, die mit der Hopfenbittere nichts zu tun hat und eher an schwarzen Kaffee erinnert.
 
 ### Muss Porter und Stout aus einer bestimmten Region kommen?
 
-Der Stil ist historisch Großbritannien und Irland; heute auch von vielen deutschen Kreativbrauereien gebraut. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Großbritannien und Irland prägen die Geschichte des Stils; heute brauen ihn auch viele deutsche Brauereien.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Pintglas, Kelch oder Teku**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Pintglas für die leichteren Varianten, Kelch oder Teku für die starken. Bei Imperial Stout gilt dasselbe wie beim Eisbock: kleine Portionen.
 
 ## Passende Artikel
 

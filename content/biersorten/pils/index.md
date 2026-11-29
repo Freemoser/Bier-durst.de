@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Pils?
 
-Schlank, trocken, spritzig und hopfenbetont; häufig mit kräuterigen oder fein würzigen Noten. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Schlank, trocken, spritzig und hopfenbetont; häufig mit kräuterigen oder fein würzigen Noten.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Mit 25 bis 45 IBU trägt Pils die höchste Hopfenbittere der verbreiteten deutschen Lagerbiere. Die niedrige Stammwürze von 11 bis 12,5 °P lässt wenig Restsüße übrig, die dagegenhalten könnte — daher der schlanke, trockene Eindruck.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Helles Malz, eine gut wahrnehmbare Hopfengabe und eine kühle untergärige Verg�
 
 ## Welches Essen passt zu Pils?
 
-Besonders gut passt Pils zu **Fisch, Meeresfrüchte, Geflügel, leichte Brotzeiten und nicht zu süße Snacks**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Pils zu **Fisch, Meeresfrüchte, Geflügel, leichte Brotzeiten und nicht zu süße Snacks**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Die Bittere löst Fett vom Gaumen, ohne zarte Aromen zu überdecken. Pils passt deshalb zu Gebratenem ebenso wie zu zurückhaltenden Gerichten, bei denen ein malzbetontes Bier schon zu viel wäre.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Pils?
 
-Pils ist eine gute Wahl, wenn Du gern ein trockenes, erfrischendes und deutlich hopfenbetontes Bier trinkst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Pils ist eine gute Wahl, wenn Du gern ein trockenes, erfrischendes und deutlich hopfenbetontes Bier trinkst.
+
+Wer von malzsüßen Bieren kommt, empfindet die Bittere anfangs oft als streng. Diese Wahrnehmung verschiebt sich bei den meisten nach wenigen Gläsern deutlich.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **5 bis 8 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Pils verträgt die kühlste Ausschanktemperatur der deutschen Klassiker: Bei 5 bis 8 °C bleibt es spritzig, ohne dass die Hopfenaromatik verschwindet. Die schlanke Pilstulpe bündelt den Duft und hält die Schaumkrone über die ganze Trinkdauer — bei einem Bier, das man langsam trinkt, macht das mehr aus als bei einem schnell geleerten Glas.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Pils immer gleich stark?
 
-Nein. Typisch sind meist etwa 4,4 bis 5,2 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein, aber die Spanne ist eng: 4,4 bis 5,2 % vol. Weil die Stammwürze beim Pils kaum variiert, liegen die meisten Produkte nah beieinander. Entscheidend bleibt die Angabe auf dem Etikett.
 
 ### Ist Pils eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **deutlich bis kräftig hopfenherb**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Deutlich bis kräftig hopfenherb, gemessen 25 bis 45 IBU. Die obere Hälfte dieser Spanne besetzen meist norddeutsche Pilsbiere; süddeutsche fallen in der Regel milder aus.
 
 ### Muss Pils aus einer bestimmten Region kommen?
 
-Der Stil ist bundesweit verbreitet, historisch besonders stark in Nord- und Westdeutschland. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Die Bezeichnung ist nicht geschützt, Pils wird bundesweit gebraut. Historisch ist der Stil in Nord- und Westdeutschland am stärksten verankert — dort liegen auch die herberen Auslegungen.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **schlanke Pilstulpe**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Die schlanke Pilstulpe. Ihre enge Öffnung stabilisiert den Schaum, der die Kohlensäure im Bier hält und die Bittere gleichmäßiger verteilt.
 
 ## Passende Artikel
 

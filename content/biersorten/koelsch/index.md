@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Kölsch?
 
-Schlank, frisch und feinherb mit dezenten fruchtigen oder zitrischen Noten. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Schlank, frisch und feinherb mit dezenten fruchtigen oder zitrischen Noten.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Wie Altbier wird Kölsch obergärig vergoren und danach kalt gereift, nur mit hellem Malz: 4 bis 10 EBC entsprechen einem Pils. Von der Hefe bleibt eine feine Fruchtigkeit, die in einem untergärigen Bier dieser Farbe nicht vorkäme.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Obergärige Hefe erzeugt eine feine Fruchtigkeit. Eine kühle Reifung sorgt zugl
 
 ## Welches Essen passt zu Kölsch?
 
-Besonders gut passt Kölsch zu **Halver Hahn, leichte Fischgerichte, Geflügel, junger Gouda und rheinische Küche**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Kölsch zu **Halver Hahn, leichte Fischgerichte, Geflügel, junger Gouda und rheinische Küche**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Der schlanke Körper und die moderate Bittere von 18 bis 30 IBU lassen zarten Speisen den Vortritt. Zum Halven Hahn, dem Roggenbrötchen mit Käse, ist die leichte Fruchtigkeit genau das Gegengewicht zum Gouda.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Kölsch?
 
-Kölsch ist eine gute Wahl, wenn Du ein leichtes, frisches und feinherbes Bier mit wenig Schwere trinken möchtest. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Kölsch ist eine gute Wahl, wenn Du ein leichtes, frisches und feinherbes Bier mit wenig Schwere trinken möchtest.
+
+Die 0,2-Liter-Stange ist Teil des Konzepts: Kölsch soll kühl und frisch getrunken werden, und das gelingt in kleinen Portionen besser.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **6 bis 8 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sechs bis acht Grad, in der schmalen 0,2-Liter-Stange. Im Kölner Brauhaus wird unaufgefordert nachgeschenkt und auf dem Deckel gestrichen; wer aufhören möchte, legt den Deckel aufs Glas.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Kölsch immer gleich stark?
 
-Nein. Typisch sind meist etwa 4,4 bis 5,2 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Mit 4,4 bis 5,2 % vol entspricht Kölsch genau einem Pils — bei anderer Hefe und anderem Charakter.
 
 ### Ist Kölsch eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **moderat und fein**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Moderat und fein, 18 bis 30 IBU. Spürbar vorhanden, aber ohne die Kante eines norddeutschen Pils.
 
 ### Muss Kölsch aus einer bestimmten Region kommen?
 
-Der Stil ist Köln und das vertraglich definierte Umland. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Hier ja. Kölsch ist eine geschützte Herkunftsbezeichnung: Die Kölsch-Konvention der Kölner Brauereien legt fest, wer das Bier so nennen darf.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **schmale 0,2-Liter-Kölschstange**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Die schmale 0,2-Liter-Stange. Die kleine Portion ist bei einem Bier, das von Frische und Kühle lebt, kein Detail, sondern der Kern.
 
 ## Passende Artikel
 

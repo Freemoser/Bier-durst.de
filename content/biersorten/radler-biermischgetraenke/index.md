@@ -44,9 +44,9 @@ index: true
 
 ## Wie schmeckt Radler und Biermischgetränke?
 
-Süß-säuerlich, zitronig und erfrischend; je nach Mischung auch mit Cola, Grapefruit oder anderen Aromen. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Süß-säuerlich, zitronig und erfrischend; je nach Mischung auch mit Cola, Grapefruit oder anderen Aromen.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Das Mischungsverhältnis entscheidet alles: Halb und halb ist die klassische Rechnung, doch fertig abgefüllte Produkte schwanken erheblich. Mit dem Limonadenanteil steigt der Zuckergehalt und sinkt der Alkoholgehalt auf meist 2 bis 3 % vol.
 
 ## Herkunft und Geschichte
 
@@ -58,41 +58,43 @@ Die Brauerei oder der Gastwirt mischt Bier mit Limonade oder einem anderen alkoh
 
 ## Welches Essen passt zu Radler und Biermischgetränke?
 
-Besonders gut passt Radler und Biermischgetränke zu **leichte Sommerküche, Salate, Grillgerichte und Snacks**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Radler und Biermischgetränke zu **leichte Sommerküche, Salate, Grillgerichte und Snacks**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Die Süße und Säure der Limonade wirken ähnlich wie bei einer Schorle — sie passen zu leichter Sommerküche und Gegrilltem, überdecken aber feinere Speisen.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Radler und Biermischgetränke?
 
-Radler und Biermischgetränke ist eine gute Wahl, wenn Du ein leichtes, süßeres und sehr erfrischendes Getränk mit weniger Alkohol als klassisches Bier suchst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Radler und Biermischgetränke sind eine gute Wahl, wenn Du ein leichtes, süßeres und sehr erfrischendes Getränk mit weniger Alkohol als klassisches Bier suchst.
+
+Die Namen sind regional: Im Norden heißt es Alsterwasser, im Süden Radler, und beides meint dieselbe Mischung.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **4 bis 7 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Vier bis sieben Grad, kühler als das Bier allein — die Süße wirkt bei Wärme schnell aufdringlich. Willi-Becher, Seidel oder direkt aus der Flasche.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Radler und Biermischgetränke immer gleich stark?
 
-Nein. Typisch sind häufig etwa 2 bis 3 % vol; alkoholfreie Varianten sind verbreitet, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Üblich sind 2 bis 3 % vol, also etwa die Hälfte eines Vollbiers. Alkoholfreie Varianten sind weit verbreitet und entsprechend gekennzeichnet.
 
 ### Ist Radler und Biermischgetränke eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **niedrig**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Niedrig. Die Limonade verdünnt die Hopfenbittere und deckt sie mit Süße zusätzlich zu.
 
 ### Muss Radler und Biermischgetränke aus einer bestimmten Region kommen?
 
-Der Stil ist bundesweit; regionale Namen sind unter anderem Radler und Alsterwasser. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Biermischgetränke sind bundesweit verbreitet; unterschiedlich sind nur die Namen und die bevorzugten Mischungen.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Willi-Becher, Seidel oder Flasche**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Willi-Becher oder Seidel. Bei einem Getränk, das von Kühle und Erfrischung lebt, ist die Glasform zweitrangig.
 
 ## Passende Artikel
 

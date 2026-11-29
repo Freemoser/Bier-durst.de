@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Gose?
 
-Säuerlich, spritzig und leicht salzig; traditionell können Koriandernoten hinzukommen. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Säuerlich, spritzig und leicht salzig; traditionell können Koriandernoten hinzukommen.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Salz und Koriander machen Gose zu einem Sonderfall: Nach strenger Auslegung des Reinheitsgebots wäre sie nicht zulässig und wird als besonderes Bier mit regionaler Tradition gebraut. Dazu kommt eine milde Säure und eine sehr niedrige Hopfung von 5 bis 12 IBU.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Weizenmalz, Säuerung und die traditionelle Kombination aus Salz und Koriander s
 
 ## Welches Essen passt zu Gose?
 
-Besonders gut passt Gose zu **Meeresfrüchte, Fisch, Ziegenkäse, Salate und würzige asiatische Speisen**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Gose zu **Meeresfrüchte, Fisch, Ziegenkäse, Salate und würzige asiatische Speisen**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Säure und Salz wirken zusammen wie eine Würze von außen — zu Meeresfrüchten und Frittiertem ersetzt die Gose den Spritzer Zitrone und die Prise Salz zugleich.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Gose?
 
-Gose ist eine gute Wahl, wenn Du erfrischende Sauerbiere mit ungewöhnlicher Würze ausprobieren möchtest. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Gose ist eine gute Wahl, wenn Du erfrischende Sauerbiere mit ungewöhnlicher Würze ausprobieren möchtest.
+
+Die Salzigkeit ist dabei dezent und fällt den meisten erst auf, wenn man darauf hingewiesen wird.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **6 bis 8 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sechs bis acht Grad, im Kelch oder schlanken Degustationsglas. Historisch wurde Gose aus langhalsigen Flaschen getrunken, in denen sich ein Hefepfropfen bildete — eine Form, die heute kaum noch zu finden ist.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Gose immer gleich stark?
 
-Nein. Typisch sind meist etwa 4,2 bis 4,8 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Mit 4,2 bis 4,8 % vol liegt Gose leicht unter einem normalen Vollbier.
 
 ### Ist Gose eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **sehr niedrig**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Sehr niedrig, 5 bis 12 IBU. Die Erfrischung kommt bei diesem Stil aus Säure und Salz, nicht aus dem Hopfen.
 
 ### Muss Gose aus einer bestimmten Region kommen?
 
-Der Stil ist historisch Goslar und später besonders Leipzig. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Der Name stammt vom Flüsschen Gose bei Goslar; zur Blüte kam der Stil später in Leipzig.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Kelch oder schlankes Degustationsglas**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Kelch oder schlankes Degustationsglas. Beide lassen die feine Koriander- und Salznote zur Geltung kommen, die in einem Seidel untergehen würde.
 
 ## Passende Artikel
 

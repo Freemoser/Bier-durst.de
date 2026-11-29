@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Landbier?
 
-Häufig malzig, ausgewogen und regional geprägt; konkrete Eigenschaften hängen von der Brauerei ab. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Häufig malzig, ausgewogen und regional geprägt; konkrete Eigenschaften hängen von der Brauerei ab.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Die Spannen sind entsprechend weit: 18 bis 32 IBU und 10 bis 36 EBC umfassen alles von hellgold bis dunkelbraun. Ein Landbier der einen Brauerei kann mit dem der nächsten wenig gemein haben.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Je nach Brauerei kann Landbier hell oder dunkel, filtriert oder naturtrüb sowie
 
 ## Welches Essen passt zu Landbier?
 
-Besonders gut passt Landbier zu **Brotzeit, Braten, Wurst, Käse und regionale Küche**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Landbier zu **Brotzeit, Braten, Wurst, Käse und regionale Küche**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Weil die meisten Landbiere malzbetont und mittelkräftig ausfallen, passen sie zu herzhafter Alltagsküche, ohne sich in den Vordergrund zu drängen.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Landbier?
 
-Landbier ist eine gute Wahl, wenn Du regionale Biere entdecken möchtest und dich nicht auf einen einzigen eng definierten Stil festlegen willst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Landbier ist eine gute Wahl, wenn Du regionale Biere entdecken möchtest und dich nicht auf einen einzigen eng definierten Stil festlegen willst.
+
+Ein Blick auf das Etikett lohnt hier mehr als bei jedem anderen Stil: Farbe, Stammwürze und Gärart stehen dort, der Name verrät sie nicht.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **7 bis 10 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sieben bis zehn Grad decken die meisten Varianten ab — helle am unteren, dunkle und naturtrübe am oberen Ende. Seidel, Krug oder Willi-Becher sind die üblichen Gefäße.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Landbier immer gleich stark?
 
-Nein. Typisch sind häufig etwa 4,5 bis 5,6 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Üblich sind 4,5 bis 5,6 % vol, aber da keine Stilvorgabe existiert, ist die Etikettangabe hier die einzige verlässliche Quelle.
 
 ### Ist Landbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **von mild bis deutlich**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Von mild bis deutlich, 18 bis 32 IBU. Die Spanne ist eine der weitesten überhaupt, weil jede Brauerei ihre eigene Auslegung pflegt.
 
 ### Muss Landbier aus einer bestimmten Region kommen?
 
-Der Stil ist viele ländliche und mittelständische Brauereien in Deutschland. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein, und ein geschützter Begriff ist Landbier ebenfalls nicht. Es handelt sich um eine traditionelle Produktbezeichnung vieler ländlicher und mittelständischer Brauereien.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Seidel, Krug oder Willi-Becher**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Seidel, Krug oder Willi-Becher — passend zur unkomplizierten Art des Biers.
 
 ## Passende Artikel
 

@@ -3575,6 +3575,37 @@
     "kind": "article"
   },
   {
+    "title": "Bier und Essen kombinieren",
+    "slug": "/bierwissen/bier-und-essen/",
+    "canonical": "https://bierdurst.org/bierwissen/bier-und-essen/",
+    "meta_title": "Bier und Essen kombinieren | BierDurst.org",
+    "meta_description": "Welches Bier passt zu welchem Gericht? Die drei Regeln: Intensität zuerst, dann verstärken oder ausgleichen.",
+    "category": "Bierwissen",
+    "language": "de",
+    "last_updated": "2026-11-29",
+    "editorial_status": "redaktioneller Entwurf",
+    "keywords": [
+      "Bier und Essen kombinieren",
+      "Welches Bier passt zu welchem Essen",
+      "Food-Pairing Bier",
+      "Bierwissen"
+    ],
+    "sources": [
+      "https://styles.bjcp.org/bjcp-2021-beer/",
+      "https://brauer-bund.de/biervielfalt/bierstile-in-deutschland/"
+    ],
+    "article_id": 128,
+    "page_type": "article",
+    "cluster": "bierwissen",
+    "publish_phase": 1,
+    "launch_status": "publish",
+    "priority": "high",
+    "search_intent": "informational",
+    "review_cycle": "12 months",
+    "index": true,
+    "kind": "article"
+  },
+  {
     "title": "Datenschutz",
     "slug": "/datenschutz/",
     "meta_description": "Datenschutzerklärung von BierDurst.org.",

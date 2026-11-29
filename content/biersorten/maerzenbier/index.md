@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Märzenbier?
 
-Körperreich, malzig, leicht süßlich und häufig karamellbetont. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Körperreich, malzig, leicht süßlich und häufig karamellbetont.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Dreizehn bis 15 °P Stammwürze und 16 bis 34 EBC Farbe machen den Unterschied zum hellen Festbier aus: Märzen ist bernsteinfarben und malziger. Die Bittere bleibt mit 18 bis 24 IBU zurückhaltend und überlässt dem Karamellmalz das Feld.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Mehr Stammwürze und ein betonter Malzkörper sorgen für Kraft und Lagerfähigk
 
 ## Welches Essen passt zu Märzenbier?
 
-Besonders gut passt Märzenbier zu **Braten, Hendl, Schweinshaxe, würziger Käse und herzhafte Festküche**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Märzenbier zu **Braten, Hendl, Schweinshaxe, würziger Käse und herzhafte Festküche**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Die Malzsüße steht kräftigem Gebratenem gegenüber und nimmt ihm die Schwere, statt sie zu verstärken. Zu würzigem Käse funktioniert dasselbe Gegengewicht.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Märzenbier?
 
-Märzenbier ist eine gute Wahl, wenn Du ein kräftigeres, malzbetontes Lagerbier mit festlichem Charakter suchst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Märzenbier ist eine gute Wahl, wenn Du ein kräftigeres, malzbetontes Lagerbier mit festlichem Charakter suchst.
+
+Der Name erinnert an die Zeit vor der Kältemaschine: Gebraut wurde im März, weil im Sommer nicht gebraut werden durfte, und das Bier musste bis zum Herbst durchhalten.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **7 bis 9 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sieben bis neun Grad. Märzen wurde dafür gebraut, monatelang im kühlen Keller zu liegen — die höhere Stammwürze diente ursprünglich der Haltbarkeit, nicht dem Geschmack. Maßkrug, Seidel oder Willi-Becher passen alle; der Krug hält die Temperatur über eine große Portion hinweg stabiler.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Märzenbier immer gleich stark?
 
-Nein. Typisch sind meist etwa 5,6 bis 6,3 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Mit 5,6 bis 6,3 % vol liegt Märzen rund ein Prozent über einem Alltagslager, was direkt der höheren Stammwürze folgt.
 
 ### Ist Märzenbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **mild bis moderat**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Mild bis moderat, 18 bis 24 IBU. Durch den kräftigen Malzkörper wirkt davon noch weniger, als die Zahl nahelegt.
 
 ### Muss Märzenbier aus einer bestimmten Region kommen?
 
-Der Stil ist Bayern, Österreich und traditionelle Festbierkultur. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Der Stil ist eng mit Bayern und Österreich verbunden, die Bezeichnung Märzen selbst ist aber nicht geschützt.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Maßkrug, Seidel oder Willi-Becher**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Maßkrug, Seidel oder Willi-Becher. Dickwandige Gefäße halten das Bier bei den größeren Portionen, in denen Märzen üblicherweise ausgeschenkt wird, länger auf Temperatur.
 
 ## Passende Artikel
 

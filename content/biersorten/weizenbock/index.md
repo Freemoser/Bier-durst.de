@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Weizenbock?
 
-Kräftig, fruchtig und würzig; helle Varianten erinnern an reife Banane, dunkle zusätzlich an Pflaume, Karamell und Schokolade. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Kräftig, fruchtig und würzig; helle Varianten erinnern an reife Banane, dunkle zusätzlich an Pflaume, Karamell und Schokolade.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Sechzehn bis 22 °P Stammwürze sind rund die Hälfte mehr als bei einem normalen Hefeweizen, und die Hefe reagiert darauf: In der dichteren Würze bildet sie mehr Ester, sodass die Fruchtnoten von Banane zu Dörrpflaume und Rosine wandern.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Ein hoher Weizenmalzanteil und mehr Stammwürze sorgen für Fruchtigkeit, Körpe
 
 ## Welches Essen passt zu Weizenbock?
 
-Besonders gut passt Weizenbock zu **Braten, Wildgeflügel, kräftiger Hartkäse und fruchtige Desserts**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Weizenbock zu **Braten, Wildgeflügel, kräftiger Hartkäse und fruchtige Desserts**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Kraft und Restsüße halten gegen Schmorgerichte und kräftigen Hartkäse stand. Zu fruchtigen Desserts greifen die Dörrobstnoten des Biers deren Süße auf.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Weizenbock?
 
-Weizenbock ist eine gute Wahl, wenn Du die Fruchtigkeit eines Weizens mit der Kraft eines Starkbiers verbinden möchtest. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Weizenbock ist eine gute Wahl, wenn Du die Fruchtigkeit eines Weizens mit der Kraft eines Starkbiers verbinden möchtest.
+
+In kleineren Gläsern servieren und langsam trinken — bei 6,5 bis 9 % vol ist die halbe Maß keine gute Idee.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **etwa 9 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Rund 9 °C, deutlich wärmer als ein helles Weizen. Unter 8 °C verschwinden die Dörrobstnoten, die den Stil ausmachen. Weizenbockglas oder kleiner Weizenpokal, und eine kleinere Portion als beim Hefeweizen.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Weizenbock immer gleich stark?
 
-Nein. Typisch sind typisch etwa 6,5 bis 9 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein, und der Unterschied ist erheblich: 6,5 bis 9 % vol gegenüber 4,3 bis 5,6 % vol beim normalen Hefeweizen.
 
 ### Ist Weizenbock eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **niedrig bis moderat**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Zwischen 15 und 30 IBU, je nach Auslegung. Etwas mehr Hopfen als beim hellen Weizen, weil die höhere Restsüße ein Gegengewicht braucht.
 
 ### Muss Weizenbock aus einer bestimmten Region kommen?
 
-Der Stil ist vor allem Bayern und süddeutsche Weizenbierkultur. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Bayern und die süddeutsche Weizenbierkultur prägen den Stil, geschützt ist die Bezeichnung nicht.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Weizenbockglas oder kleiner Weizenpokal**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Weizenbockglas oder kleiner Weizenpokal. Die kleinere Portion ist hier Absicht: Das Bier ist auf langsames Trinken angelegt.
 
 ## Passende Artikel
 

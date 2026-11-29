@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Doppelbock?
 
-Sehr vollmundig und malzbetont mit Karamell, Brot, Trockenfrüchten und wärmendem Alkohol. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Sehr vollmundig und malzbetont mit Karamell, Brot, Trockenfrüchten und wärmendem Alkohol.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Mit 18 bis 26 °P erreicht Doppelbock Stammwürzen, bei denen die Hefe an ihre Grenze kommt — ein Teil des Zuckers bleibt unvergoren und trägt die dichte Süße. Die Hopfung von 16 bis 26 IBU liegt niedriger als beim einfachen Bock, obwohl das Bier kräftiger ist.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Sehr viel Malz erzeugt hohe Stammwürze, Körper und Alkohol. Eine längere Reif
 
 ## Welches Essen passt zu Doppelbock?
 
-Besonders gut passt Doppelbock zu **Wild, Schmorbraten, Blauschimmelkäse, gereifter Hartkäse und Desserts mit Nüssen oder Karamell**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Doppelbock zu **Wild, Schmorbraten, Blauschimmelkäse, gereifter Hartkäse und Desserts mit Nüssen oder Karamell**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Die Restsüße ist hier das Werkzeug: Sie dämpft Schärfe, hält gegen Blauschimmelkäse stand und greift bei Karamelldesserts deren eigene Süße auf.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Doppelbock?
 
-Doppelbock ist eine gute Wahl, wenn Du ein intensives, süßlich-malziges Starkbier als Genussbier suchst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Doppelbock ist eine gute Wahl, wenn Du ein intensives, süßlich-malziges Starkbier als Genussbier suchst.
+
+Die Münchner Paulanermönche brauten den Vorläufer als Fastenspeise. Daher stammt auch die Namenskonvention: Fast alle Doppelbocks enden auf -ator.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **10 bis 13 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Zehn bis 13 Grad. Das ist mehr als die meisten Kühlschränke hergeben — Doppelbock gehört eine halbe Stunde vor dem Trinken aus dem Kalten. Kleiner Kelch oder Bockbierpokal, bewusst klein portioniert.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Doppelbock immer gleich stark?
 
-Nein. Typisch sind häufig etwa 7 bis 10 % vol, teils darüber, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein, und die Spanne ist weit: 7 bis 10 % vol, teils darüber. Das entspricht dem Doppelten eines Alltagsbiers bei gleichem Volumen.
 
 ### Ist Doppelbock eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **niedrig bis moderat**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Mit 16 bis 26 IBU niedriger als beim einfachen Bock, obwohl das Bier kräftiger ist. Weniger als beim einfachen Bock, weil kräftige Bittere neben so viel Restsüße hart und kantig wirken würde.
 
 ### Muss Doppelbock aus einer bestimmten Region kommen?
 
-Der Stil ist besonders mit bayerischer Starkbiertradition verbunden. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Die Tradition ist eng mit der bayerischen Starkbierzeit verbunden, die Bezeichnung selbst ist nicht geschützt.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **kleiner Kelch oder Bockbierpokal**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Kleiner Kelch oder Bockbierpokal. Bei 7 bis 10 % vol ist die kleine Portion keine Zurückhaltung, sondern die sinnvolle Menge.
 
 ## Passende Artikel
 

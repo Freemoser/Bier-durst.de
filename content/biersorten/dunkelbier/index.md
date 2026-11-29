@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Dunkelbier?
 
-Malzig, rund und weich mit Brotkruste, Karamell, Nuss und sanften Röstaromen. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Malzig, rund und weich mit Brotkruste, Karamell, Nuss und sanften Röstaromen.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Die Farbe von 28 bis 56 EBC entsteht durch Münchner Malz, nicht durch kräftig geröstete Anteile — deshalb schmeckt Dunkelbier nach Brotkruste und Nuss statt nach Kaffee. Mit 18 bis 28 IBU bleibt die Bittere bewusst niedrig.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Münchner und andere dunklere Malze liefern den weichen, brotigen Charakter. Sta
 
 ## Welches Essen passt zu Dunkelbier?
 
-Besonders gut passt Dunkelbier zu **Schweinebraten, Gulasch, Brotzeit, Pilzgerichte und mittelkräftiger Käse**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Dunkelbier zu **Schweinebraten, Gulasch, Brotzeit, Pilzgerichte und mittelkräftiger Käse**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Die weiche Malzsüße nimmt kräftigen Braten die Schwere, ohne selbst dominant zu werden. Zu Pilzgerichten greift sie deren erdige Noten auf.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Dunkelbier?
 
-Dunkelbier ist eine gute Wahl, wenn Du ein weiches, malziges und wenig bitteres Lagerbier bevorzugst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Dunkelbier ist eine gute Wahl, wenn Du ein weiches, malziges und wenig bitteres Lagerbier bevorzugst.
+
+Es ist auch der naheliegende Einstieg in dunkle Biere: Dunkelbier sieht kräftig aus, schmeckt aber milder als die meisten hellen Pilsbiere.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **8 bis 10 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Acht bis zehn Grad — deutlich wärmer als ein Pils, weil Malzaromen Wärme brauchen, um sich zu zeigen. Aus dem Kühlschrank geholt schmeckt Dunkelbier flach. Seidel, Krug oder Willi-Becher sind die üblichen Gefäße.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Dunkelbier immer gleich stark?
 
-Nein. Typisch sind meist etwa 4,5 bis 5,6 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Mit 4,5 bis 5,6 % vol liegt Dunkelbier im gleichen Bereich wie ein Helles. Die dunkle Farbe sagt über den Alkoholgehalt nichts aus.
 
 ### Ist Dunkelbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **niedrig bis moderat**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Zurückhaltend, 18 bis 28 IBU. Die Röstnoten aus dem Malz können bitterer wirken, als sie gemessen sind — sie treffen eine andere Stelle der Wahrnehmung als Hopfenbittere.
 
 ### Muss Dunkelbier aus einer bestimmten Region kommen?
 
-Der Stil ist Bayern und Franken, inzwischen auch außerhalb Süddeutschlands. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Der Stil stammt aus Bayern und Franken und wird heute auch außerhalb Süddeutschlands gebraut.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Seidel, Krug oder Willi-Becher**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Seidel, Krug oder Willi-Becher. Weil das Aroma eher im Malz als in flüchtigen Hopfenölen liegt, bringt eine bauchige Glasform hier keinen Vorteil.
 
 ## Passende Artikel
 

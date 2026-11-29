@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Schwarzbier?
 
-Trocken bis ausgewogen mit Kaffee, Kakao, dunkler Schokolade und feinen Röstaromen. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Trocken bis ausgewogen mit Kaffee, Kakao, dunkler Schokolade und feinen Röstaromen.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Mit 34 bis 60 EBC ist Schwarzbier so dunkel wie ein Stout, bleibt mit 11 bis 13 °P aber so schlank wie ein Pils. Diese Kombination ist der eigentliche Reiz des Stils: Röstaromen ohne Schwere.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Dunkle und geröstete Malze liefern Farbe und Röstaromen. Die untergärige Füh
 
 ## Welches Essen passt zu Schwarzbier?
 
-Besonders gut passt Schwarzbier zu **Steak, Wild, Schmorgerichte, kräftiger Käse und Desserts mit Kaffee oder Schokolade**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Schwarzbier zu **Steak, Wild, Schmorgerichte, kräftiger Käse und Desserts mit Kaffee oder Schokolade**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Die Röstnoten setzen die Krustenaromen von Gebratenem und Geschmortem fort. Zu Desserts mit Kaffee oder Schokolade greift dasselbe Prinzip, nur in die andere Richtung.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Schwarzbier?
 
-Schwarzbier ist eine gute Wahl, wenn Du Röstaromen magst, aber kein zwingend schweres oder süßes Bier möchtest. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Schwarzbier ist eine gute Wahl, wenn Du Röstaromen magst, aber kein zwingend schweres oder süßes Bier möchtest.
+
+Wer Stout zu mächtig findet, aber die Röstaromen mag, landet meist hier — bei vergleichbarer Farbe und halbem Körper.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **7 bis 10 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sieben bis zehn Grad. Zu kalt treten die Röstaromen zurück und es bleibt nur die Trockenheit; zu warm wird die Röstbittere scharf. Kelch, Pokal oder Willi-Becher funktionieren alle, ein leicht verengtes Glas hält die Kaffeenote etwas besser.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Schwarzbier immer gleich stark?
 
-Nein. Typisch sind meist etwa 4,4 bis 5,4 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Typisch sind 4,4 bis 5,4 % vol — nicht mehr als bei einem hellen Lagerbier. Dass dunkle Biere stärker seien, ist ein verbreiteter Irrtum.
 
 ### Ist Schwarzbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **mild bis moderat**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Mild bis moderat beim Hopfen, 20 bis 30 IBU. Dazu kommt eine zweite, andersartige Bittere aus dem Röstmalz, die den Gesamteindruck trockener macht, als die IBU-Zahl allein anzeigt.
 
 ### Muss Schwarzbier aus einer bestimmten Region kommen?
 
-Der Stil ist besonders mit Sachsen und Thüringen verbunden. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Die Tradition ist besonders eng mit Sachsen und Thüringen verbunden, der Stil wird aber bundesweit gebraut.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Kelch, Pokal oder Willi-Becher**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Kelch, Pokal oder Willi-Becher. Ein etwas verengtes Glas sammelt die Kaffee- und Kakaonoten, die sonst schnell entweichen.
 
 ## Passende Artikel
 

@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Roggenbier?
 
-Würzig, getreidig und leicht erdig mit cremigem Mundgefühl; je nach Hefe zusätzlich fruchtig. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Würzig, getreidig und leicht erdig mit cremigem Mundgefühl; je nach Hefe zusätzlich fruchtig.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Roggen hat keine Spelzen, die beim Läutern eine Filterschicht bilden könnten, und bringt Schleimstoffe mit — für die Brauerei ist er anspruchsvoll. Im Glas zeigt sich das als cremiges Mundgefühl und eine würzige, leicht erdige Getreidenote.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Roggenmalz enthält viele Stoffe, die die Würze zäh machen können. Für Braue
 
 ## Welches Essen passt zu Roggenbier?
 
-Besonders gut passt Roggenbier zu **Brotzeit, geräuchertes Fleisch, Pilze, würziger Käse und rustikale Gemüsegerichte**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Roggenbier zu **Brotzeit, geräuchertes Fleisch, Pilze, würziger Käse und rustikale Gemüsegerichte**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Die Brotwürze des Roggens greift Geräuchertes und Pilzgerichte auf. Zu rustikaler Gemüseküche wirkt dasselbe Prinzip, nur mit anderen Aromen.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Roggenbier?
 
-Roggenbier ist eine gute Wahl, wenn Du würzige Getreidenoten und ein cremiges Mundgefühl ausprobieren möchtest. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Roggenbier ist eine gute Wahl, wenn Du würzige Getreidenoten und ein cremiges Mundgefühl ausprobieren möchtest.
+
+Der Stil ist selten geworden und fast nur bei handwerklichen Brauereien zu finden — ein Fund, keine Selbstverständlichkeit.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **7 bis 9 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sieben bis neun Grad. Weizenbierglas oder Kelch, weil Roggenbier ähnlich reichlich schäumt wie ein Weizen und das Glas entsprechend Platz braucht.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Roggenbier immer gleich stark?
 
-Nein. Typisch sind häufig etwa 4,5 bis 6 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Mit 4,5 bis 6 % vol reicht die Spanne vom Vollbier bis an den Rand der Starkbiere, je nach Brauerei.
 
 ### Ist Roggenbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **niedrig bis moderat**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Gering, 10 bis 25 IBU. Der Hopfen hält sich zurück, damit die Getreidewürze Raum behält.
 
 ### Muss Roggenbier aus einer bestimmten Region kommen?
 
-Der Stil ist seltene Spezialität, häufig bei handwerklichen und süddeutschen Brauereien. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Roggenbier ist eine seltene Spezialität, die vor allem süddeutsche und handwerkliche Brauereien pflegen.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Weizenbierglas oder Kelch**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Weizenbierglas oder Kelch — beide bieten Platz für den üppigen Schaum, den der Roggen mitbringt.
 
 ## Passende Artikel
 

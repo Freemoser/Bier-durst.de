@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Eisbock?
 
-Sehr konzentriert, malzig und wärmend mit Trockenfrüchten, Karamell, dunklem Brot und alkoholischen Noten. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Sehr konzentriert, malzig und wärmend mit Trockenfrüchten, Karamell, dunklem Brot und alkoholischen Noten.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Eisbock entsteht nicht im Sudhaus, sondern im Frost: Ein fertiger Bock wird so weit heruntergekühlt, dass Wasser gefriert, und das Eis wird entfernt. Alles andere bleibt zurück und konzentriert sich — 25 bis 35 °P und 36 bis 70 EBC sind das Ergebnis dieser Rechnung.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Die Konzentration verstärkt Süße, Malz und Alkohol. Eisbock wird deshalb in k
 
 ## Welches Essen passt zu Eisbock?
 
-Besonders gut passt Eisbock zu **kräftiger Blauschimmelkäse, Schokoladendesserts, Nüsse oder als eigenständiges Digestif-Bier**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Eisbock zu **kräftiger Blauschimmelkäse, Schokoladendesserts, Nüsse oder als eigenständiges Digestif-Bier**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+In dieser Konzentration ist Eisbock eher Begleiter als Durstlöscher. Zu Blauschimmelkäse und Schokolade steht er auf Augenhöhe, wo jedes normale Bier untergehen würde.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Eisbock?
 
-Eisbock ist eine gute Wahl, wenn Du ein intensives, fast likörartiges Bier in kleinen Schlucken genießen möchtest. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Eisbock ist eine gute Wahl, wenn Du ein intensives, fast likörartiges Bier in kleinen Schlucken genießen möchtest.
+
+Als Bier nach dem Essen gedacht, in Gläsern von wenigen Zentilitern — näher an einem Dessertwein als an einem Feierabendbier.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **12 bis 14 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Zwölf bis 14 Grad, fast Zimmertemperatur. Kälte verschließt bei dieser Dichte alles außer dem Alkohol. Kleines Degustationsglas oder Kelch, und entsprechend kleine Mengen.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Eisbock immer gleich stark?
 
-Nein. Typisch sind häufig etwa 9 bis 14 % vol, je nach Produkt, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein, und die Unterschiede sind erheblich: 9 bis 14 % vol, je nachdem, wie weit die Konzentration getrieben wurde.
 
 ### Ist Eisbock eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **meist niedrig**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Meist niedrig, 20 bis 35 IBU. Durch die Gefrierkonzentration steigt die Bittere zwar mit, doch neben der massiven Restsüße fällt sie kaum auf.
 
 ### Muss Eisbock aus einer bestimmten Region kommen?
 
-Der Stil ist seltene Spezialität, besonders aus Bayern und Franken bekannt. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Eisbock ist eine seltene Spezialität, besonders aus Bayern und Franken bekannt.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **kleines Degustationsglas oder Kelch**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Kleines Degustationsglas oder Kelch. Zentiliter statt Milliliter wäre bei 14 % vol die falsche Größenordnung.
 
 ## Passende Artikel
 

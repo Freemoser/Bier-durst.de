@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Zoiglbier?
 
-Hefefrisch, malzig und regional unterschiedlich mit spürbarer Hopfennote. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Hefefrisch, malzig und regional unterschiedlich mit spürbarer Hopfennote.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Weil mehrere Zoiglwirte dieselbe Würze aus dem Kommunbrauhaus beziehen und jeder für sich vergärt und lagert, unterscheiden sich die Biere spürbar — bei identischer Grundlage. Die Spannen von 18 bis 32 IBU und 16 bis 34 EBC bilden genau diese Streuung ab.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Die gemeinsame Würze wird von den jeweiligen Zoiglwirten individuell vergoren u
 
 ## Welches Essen passt zu Zoiglbier?
 
-Besonders gut passt Zoiglbier zu **Brotzeit, Hausmacherwurst, Braten und deftige Oberpfälzer Küche**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Zoiglbier zu **Brotzeit, Hausmacherwurst, Braten und deftige Oberpfälzer Küche**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Malzkörper und Hefetrübung tragen deftige Oberpfälzer Küche, ohne dass eine kräftige Bittere dazwischenginge.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Zoiglbier?
 
-Zoiglbier ist eine gute Wahl, wenn Du regionale Bierkultur, naturtrübe Biere und persönliche Ausschankorte entdecken möchtest. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Zoiglbier ist eine gute Wahl, wenn Du regionale Bierkultur, naturtrübe Biere und persönliche Ausschankorte entdecken möchtest.
+
+Der Ausschank gehört zum Stil: Echter Zoigl wird in privaten Stuben ausgeschenkt, deren Öffnung der Zoiglstern über der Tür anzeigt.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **7 bis 10 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sieben bis zehn Grad, im Seidel oder Krug. Zoigl wird fast immer am Herstellungsort getrunken und ist entsprechend jung — ein Bier, das von Frische lebt und keine lange Lagerung braucht.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Zoiglbier immer gleich stark?
 
-Nein. Typisch sind häufig etwa 4,5 bis 5,5 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Mit 4,5 bis 5,5 % vol entspricht Zoigl einem normalen Vollbier; der Unterschied zu anderen Bieren liegt in der Herstellungsweise, nicht in der Stärke.
 
 ### Ist Zoiglbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **mild bis moderat**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Mild bis moderat, 18 bis 32 IBU — mit deutlichen Unterschieden zwischen den einzelnen Zoiglstuben, die aus derselben Würze verschiedene Biere machen.
 
 ### Muss Zoiglbier aus einer bestimmten Region kommen?
 
-Der Stil ist Oberpfalz, besonders Orte mit historischen Kommunbrauhäusern. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Hier ausnahmsweise ja. Zoigl im eigentlichen Sinn setzt ein Kommunbrauhaus voraus; solche Orte gibt es fast nur noch in der nördlichen Oberpfalz.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Seidel oder Krug**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Seidel oder Krug — in den Zoiglstuben die übliche und meist einzige Wahl.
 
 ## Passende Artikel
 

@@ -47,9 +47,9 @@ index: true
 
 ## Wie schmeckt Alkoholfreies Bier?
 
-Von mild-malzig bis deutlich hopfenbetont; moderne Produkte decken fast alle klassischen Bierstile ab. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Von mild-malzig bis deutlich hopfenbetont; moderne Produkte decken fast alle klassischen Bierstile ab.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Welchen Weg die Brauerei wählt, schmeckt man: Bei gestoppter Gärung bleibt Restsüße und wenig Gärcharakter, bei nachträglichem Alkoholentzug geht mit dem Alkohol auch ein Teil der Aromen verloren. Die Hopfung reicht über alle Produkte von 5 bis 40 IBU.
 
 ## Herkunft und Geschichte
 
@@ -61,41 +61,43 @@ Brauereien begrenzen die Alkoholbildung oder entziehen Alkohol nach der Gärung.
 
 ## Welches Essen passt zu Alkoholfreies Bier?
 
-Besonders gut passt Alkoholfreies Bier zu **abhängig vom Stil, häufig zu Sport, Mittagessen, Grillgerichten und leichter Küche**. Beim Food-Pairing gibt es zwei einfache Wege:
+Welche Speisen passen, richtet sich nach dem Ausgangsstil. Verbreitet ist alkoholfreies Bier zu **Sport, Mittagessen, Grillgerichten und leichter Küche**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Weil alkoholfreie Biere inzwischen fast jeden Stil abdecken, richtet sich die Zuordnung nach dem Ausgangsstil — ein alkoholfreies Weizen passt dorthin, wo auch ein Weizen passt.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Alkoholfreies Bier?
 
-Alkoholfreies Bier ist eine gute Wahl, wenn Du Biergeschmack mit keinem oder nur sehr wenig Alkohol verbinden möchtest. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Alkoholfreies Bier ist eine gute Wahl, wenn Du Biergeschmack mit keinem oder nur sehr wenig Alkohol verbinden möchtest.
+
+Als isotonisches Getränk nach dem Sport ist alkoholfreies Weizen verbreitet; Mineralstoffgehalt und niedriger Zuckeranteil sprechen dafür.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **4 bis 7 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Vier bis sieben Grad, etwas kühler als das alkoholhaltige Vorbild. Alkohol trägt Aromen und gibt Körper; fehlt er, wirkt das Bier bei höherer Temperatur schnell dünn. Glas passend zum Ausgangsstil.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Alkoholfreies Bier immer gleich stark?
 
-Nein. Typisch sind „alkoholfrei“ darf in Deutschland geringe Restmengen bis 0,5 % vol enthalten; 0,0-Produkte sind gesondert gekennzeichnet, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+In Deutschland darf ein Bier bis 0,5 % vol als alkoholfrei bezeichnet werden. Produkte mit 0,0 % vol sind gesondert gekennzeichnet; wer Alkohol vollständig meiden will oder muss, achtet auf diese Angabe.
 
 ### Ist Alkoholfreies Bier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **abhängig vom Ausgangsstil**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Das hängt vom Ausgangsstil ab und reicht von 5 bis 40 IBU. Ohne Alkohol wirkt dieselbe Bittere oft schärfer, weshalb viele alkoholfreie Biere milder gehopft werden als ihre Vorbilder.
 
 ### Muss Alkoholfreies Bier aus einer bestimmten Region kommen?
 
-Der Stil ist bundesweit; Deutschland ist ein besonders großer Markt für alkoholfreie Biere. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Deutschland ist einer der größten Märkte für alkoholfreies Bier, und nahezu jede größere Brauerei führt inzwischen mindestens ein Produkt.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **passend zum Ausgangsstil**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Passend zum Ausgangsstil — ein alkoholfreies Pils gehört in die Pilstulpe, ein alkoholfreies Weizen ins Weizenglas.
 
 ## Passende Artikel
 

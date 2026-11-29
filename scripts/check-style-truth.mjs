@@ -116,6 +116,30 @@ for (const [page, columns] of Object.entries(SPALTEN)) {
 // Text ausserhalb der Tabellenspanne liegt; engere Angaben im Text sind in
 // Ordnung, sie konkretisieren.
 const PROSA = /(\d+(?:,\d+)?)\s*(?:bis|–)\s*(\d+(?:,\d+)?)\s*(?:%|Prozent)/g;
+
+// Eine Seite darf die Spanne eines anderen Stils nennen, wenn sie ihn dabei
+// benennt: "6,5 bis 9 % vol gegenueber 4,3 bis 5,6 % vol beim Hefeweizen"
+// steht auf der Weizenbock-Seite zu Recht. Geprueft wird deshalb der Satz --
+// nennt er einen anderen Stil, dessen hinterlegte Spanne genau passt, ist die
+// Zahl nicht die eigene und gehoert nicht gegen die eigene Tabelle gehalten.
+const fremdeSpannen = styles
+  .filter((s) => Array.isArray(s.alcohol))
+  // Auch die Sortenseite zaehlt als Name: Der Stil "weissbier" heisst im Text
+  // "Hefeweizen", weil dort seine Seite liegt.
+  .map((s) => ({
+    namen: [s.name, s.slug, s.page].filter(Boolean).map((n) => String(n).toLowerCase()),
+    span: s.alcohol
+  }));
+
+function gehoertAnderemStil(prosa, index, von, bis) {
+  const anfang = Math.max(0, prosa.lastIndexOf('.', index - 1) + 1);
+  const punkt = prosa.indexOf('.', index);
+  const satz = prosa.slice(anfang, punkt === -1 ? prosa.length : punkt + 1).toLowerCase();
+  return fremdeSpannen.some(
+    (f) => f.span[0] === von && f.span[1] === bis && f.namen.some((n) => satz.includes(n))
+  );
+}
+
 for (const dir of ['content/biersorten', 'content/biervergleich']) {
   for (const entry of readdirSync(dir)) {
     const file = `${dir}/${entry}/index.md`;
@@ -132,7 +156,40 @@ for (const dir of ['content/biersorten', 'content/biervergleich']) {
       // Ueber 15 % ist keine Alkoholangabe mehr, sondern Stammwuerze o. ae.
       if (bis > 15) continue;
       if (von >= tabelle[0] && bis <= tabelle[1]) continue;
+      if (gehoertAnderemStil(prosa, hit.index, von, bis)) continue;
       problems.push(`${entry}: Fliesstext nennt ${hit[1]}–${hit[2]} %, die Tabelle derselben Seite ${fmt(tabelle)}`);
+    }
+  }
+}
+
+// Die Uebersichtstabelle auf /biersorten/ fuehrt eine eigene Alkoholspalte --
+// die fuenfte Stelle, an der dieselbe Zahl steht. Fuenfzehn ihrer 29 Zeilen
+// widersprachen der jeweiligen Sortenseite, teils deutlich: Hefeweizen stand
+// dort mit 4,8 statt 4,3 % vol, Weizenbock mit 7,5 statt 9 % vol Obergrenze.
+// Der Hub ist eine Live-Seite mit hoher Prioritaet, also gilt auch fuer ihn
+// die Sortenseite als Quelle.
+let hubZeilen = 0;
+{
+  const hub = readFileSync('content/biersorten/index.md', 'utf8');
+  for (const zeile of hub.split('\n')) {
+    const row = zeile.match(/^\| \[[^\]]+\]\(\/biersorten\/([a-z-]+)\/\) \|[^|]*\|([^|]*)\|/);
+    if (!row) continue;
+    const [, slug, spalte] = row;
+    const datei = `content/biersorten/${slug}/index.md`;
+    if (!existsSync(datei)) {
+      problems.push(`/biersorten/ verlinkt ${slug}, aber die Seite fehlt`);
+      continue;
+    }
+    const zelle = readFileSync(datei, 'utf8').match(/^\| Alkohol \|([^|]*)\|/m);
+    if (!zelle) continue;
+    hubZeilen += 1;
+    const imHub = cellSpan(spalte);
+    const aufDerSeite = cellSpan(zelle[1]);
+    if (!imHub || !aufDerSeite) continue;
+    if (imHub[0] !== aufDerSeite[0] || imHub[1] !== aufDerSeite[1]) {
+      problems.push(
+        `/biersorten/, Zeile ${slug}: Alkohol — Uebersicht sagt ${fmt(imHub)}, die Sortenseite ${fmt(aufDerSeite)}`
+      );
     }
   }
 }
@@ -164,4 +221,5 @@ if (problems.length) {
 }
 console.log(`${Object.keys(pages).length} Sortenseiten und ${Object.keys(SPALTEN).length} Vergleichsseiten gegen beer-styles.json geprueft: Alkohol und Trinktemperatur stimmen ueberein.`);
 console.log(`${ohne.length} Stile ohne eigene Sortenseite (nur im Bierkompendium): ${ohne.join(', ')}`);
+console.log(`${hubZeilen} Zeilen der Uebersicht auf /biersorten/ gegen die jeweilige Sortenseite geprueft.`);
 console.log(`${DACHSEITEN.size} Dachseiten ohne einzelnen Stil: ${[...DACHSEITEN].join(', ')}`);

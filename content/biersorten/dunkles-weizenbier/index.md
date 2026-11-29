@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Dunkles Weizenbier?
 
-Fruchtig und hefig mit Karamell, Brotkruste, reifer Banane und gelegentlich leichten Röstnoten. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Fruchtig und hefig mit Karamell, Brotkruste, reifer Banane und gelegentlich leichten Röstnoten.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Mit 28 bis 46 EBC liegt die Farbe rund viermal so dunkel wie beim hellen Hefeweizen, die Hopfung bleibt mit 8 bis 15 IBU identisch. Dunklere Weizen- und Gerstenmalze legen Karamell und Brotkruste unter die Bananen- und Nelkennoten der Hefe.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Dunklere Weizen- und Gerstenmalze erzeugen die Farbe sowie Brot-, Karamell- und 
 
 ## Welches Essen passt zu Dunkles Weizenbier?
 
-Besonders gut passt Dunkles Weizenbier zu **Braten, würziger Käse, Brotzeiten, Pilzgerichte und Desserts mit Karamellnoten**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Dunkles Weizenbier zu **Braten, würziger Käse, Brotzeiten, Pilzgerichte und Desserts mit Karamellnoten**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Die Malznoten stellen eine Brücke zu Gebratenem und Geschmortem her, die ein helles Weizen nicht hat. Die Hefefruchtigkeit bleibt daneben erhalten und passt weiter zu Desserts mit Karamell.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Dunkles Weizenbier?
 
-Dunkles Weizenbier ist eine gute Wahl, wenn Du Weizenbier magst, aber mehr Malz, Karamell und einen volleren Körper suchst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Dunkles Weizenbier ist eine gute Wahl, wenn Du Weizenbier magst, aber mehr Malz, Karamell und einen volleren Körper suchst.
+
+Es ist der Mittelweg zwischen zwei Familien: Hefeweizen-Aromatik mit dem Malzkörper eines Dunkelbiers.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **8 bis 10 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Acht bis zehn Grad — zwei Grad wärmer als helles Weizenbier, weil die Karamell- und Brotnoten sonst verschlossen bleiben. Im hohen Weizenbierglas, mit aufgeschwenktem Hefesatz.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Dunkles Weizenbier immer gleich stark?
 
-Nein. Typisch sind meist etwa 4,3 bis 5,6 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Typisch sind 4,3 bis 5,6 % vol, genau wie beim hellen Hefeweizen. Die dunkle Farbe kommt aus dem Malz und sagt über den Alkohol nichts.
 
 ### Ist Dunkles Weizenbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **niedrig**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Niedrig, 8 bis 15 IBU. Hinzu kommen leichte Röstnoten aus den dunkleren Malzen, die als Bittere wahrgenommen werden können, ohne vom Hopfen zu stammen.
 
 ### Muss Dunkles Weizenbier aus einer bestimmten Region kommen?
 
-Der Stil ist vor allem Bayern und Süddeutschland. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Bayern und Süddeutschland prägen die Tradition dieser Spielart.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **hohes Weizenbierglas**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Das hohe Weizenbierglas, wie bei allen Weizenbieren — es schafft Platz für die üppige Schaumkrone.
 
 ## Passende Artikel
 

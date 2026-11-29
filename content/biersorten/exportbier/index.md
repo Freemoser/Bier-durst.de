@@ -45,9 +45,9 @@ index: true
 
 ## Wie schmeckt Exportbier?
 
-Würzig, rund und malzbetont mit angenehmer Süße und zurückhaltender Hopfennote. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Würzig, rund und malzbetont mit angenehmer Süße und zurückhaltender Hopfennote.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Zwölf bis 14 °P Stammwürze geben mehr Körper als ein Helles, während 20 bis 30 IBU die Bittere im Hintergrund halten. Das Ergebnis ist ein Bier, das kräftiger wirkt, ohne herber zu schmecken.
 
 ## Herkunft und Geschichte
 
@@ -59,41 +59,43 @@ Etwas mehr Stammwürze als bei vielen klassischen Hellen sorgt für einen kräft
 
 ## Welches Essen passt zu Exportbier?
 
-Besonders gut passt Exportbier zu **Wurstsalat, kalter Braten, Eintopf, Schweinebraten, Geflügel und mittelkräftiger Käse**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Exportbier zu **Wurstsalat, kalter Braten, Eintopf, Schweinebraten, Geflügel und mittelkräftiger Käse**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Der vollere Körper trägt auch deftige Gerichte, die ein Helles unter sich begraben würden. Gleichzeitig fehlt die kräftige Bittere, die bei kalten Platten und mildem Käse stören könnte.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Exportbier?
 
-Exportbier ist eine gute Wahl, wenn Du ein volleres, malzigeres Lagerbier mit wenig aggressiver Bittere magst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Exportbier ist eine gute Wahl, wenn Du ein volleres, malzigeres Lagerbier mit wenig aggressiver Bittere magst.
+
+Der Name führt dabei in die Irre: Er stammt aus der Zeit, als das kräftigere Einbrauen das Bier transportfähig machte, und sagt über den Geschmack nichts aus.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **etwa 7 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Rund 7 °C treffen es. Das Dortmunder Vorbild entstand mit hartem, sulfatreichem Wasser, das die Hopfenbittere trockener wirken lässt — ein Zusammenhang, den man bei zu kalter Ausschanktemperatur nicht mehr schmeckt. Serviert wird im Willi-Becher oder Seidel.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Exportbier immer gleich stark?
 
-Nein. Typisch sind typisch etwa 4,8 bis 6,0 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Mit 4,8 bis 6,0 % vol liegt Export spürbar über Pils und Hellem, was direkt aus der höheren Stammwürze folgt.
 
 ### Ist Exportbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **dezent bis moderat**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Dezent bis moderat, 20 bis 30 IBU. Das liegt zwischen Hellem und Pils, wirkt durch den volleren Malzkörper aber milder, als die Zahl vermuten lässt.
 
 ### Muss Exportbier aus einer bestimmten Region kommen?
 
-Der Stil ist in ganz Deutschland bekannt, traditionell besonders stark in Dortmund und Teilen Baden-Württembergs. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Export ist bundesweit erhältlich; die Tradition ist besonders eng mit Dortmund und Teilen Baden-Württembergs verbunden.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Willi-Becher oder Seidel**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Willi-Becher oder Seidel. Beide fassen genug für eine ganze Portion und halten die Temperatur länger als ein dünnwandiges Glas.
 
 ## Passende Artikel
 

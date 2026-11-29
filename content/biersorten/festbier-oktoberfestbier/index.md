@@ -46,9 +46,9 @@ index: true
 
 ## Wie schmeckt Festbier und Oktoberfestbier?
 
-Vollmundig, weich, malzig und trotzdem auf hohe Trinkbarkeit ausgelegt. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Vollmundig, weich, malzig und trotzdem auf hohe Trinkbarkeit ausgelegt.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Mit 8 bis 14 EBC ist Festbier deutlich heller als klassisches Märzen, bei gleicher Stammwürze von 13 bis 15 °P. Genau diese Verschiebung — golden statt bernstein, aber ebenso kräftig — hat sich auf der Wiesn seit den 1970er-Jahren durchgesetzt.
 
 ## Herkunft und Geschichte
 
@@ -60,41 +60,43 @@ Ein höherer Stammwürzegehalt als bei vielen Alltagslagern bringt mehr Körper 
 
 ## Welches Essen passt zu Festbier und Oktoberfestbier?
 
-Besonders gut passt Festbier und Oktoberfestbier zu **Hendl, Haxe, Braten, Brezn, Obazda und würziger Bergkäse**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Festbier und Oktoberfestbier zu **Hendl, Haxe, Braten, Brezn, Obazda und würziger Bergkäse**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Der volle Körper hält gegen deftige Festküche stand, während die niedrige Bittere von 18 bis 25 IBU auch bei größeren Mengen nicht ermüdet. Das ist kein Zufall, sondern Zweck des Stils.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Festbier und Oktoberfestbier?
 
-Festbier und Oktoberfestbier ist eine gute Wahl, wenn Du ein kräftiges, rundes und süffiges Lagerbier für deftige Speisen magst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Festbier und Oktoberfestbier sind eine gute Wahl, wenn Du ein kräftiges, rundes und süffiges Lagerbier für deftige Speisen magst.
+
+Zu beachten ist die Stärke: Festbier trinkt sich wie ein Helles, enthält aber rund ein Fünftel mehr Alkohol.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **7 bis 9 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sieben bis neun Grad, im Maßkrug oder Seidel. Die große Portion ist hier Teil der Rechnung — ein Bier, das warm wird, bevor es leer ist, muss auch bei 12 °C noch trinkbar sein. Deshalb ist die Bittere so niedrig gehalten.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Festbier und Oktoberfestbier immer gleich stark?
 
-Nein. Typisch sind häufig etwa 5,8 bis 6,3 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein, und das wird regelmäßig unterschätzt: 5,8 bis 6,3 % vol sind deutlich mehr als bei einem Hellen, bei kaum unterscheidbarem Trinkgefühl.
 
 ### Ist Festbier und Oktoberfestbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **mild bis moderat**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Mild bis moderat, 18 bis 25 IBU. Festbier ist auf Süffigkeit über mehrere Maß ausgelegt, und kräftige Bittere würde dem im Weg stehen.
 
 ### Muss Festbier und Oktoberfestbier aus einer bestimmten Region kommen?
 
-Der Stil ist Festbiere werden vielerorts gebraut; die Bezeichnung Oktoberfestbier ist geschützt und mit München verbunden. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Festbier ja, Oktoberfestbier nein. Die Bezeichnung Oktoberfestbier ist geschützt und den Münchner Brauereien vorbehalten; Festbiere brauen Brauereien im ganzen Land.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **Maßkrug oder Seidel**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Maßkrug oder Seidel. Beide sind auf Menge ausgelegt, nicht auf Aroma — bei diesem Stil ist das die richtige Priorität.
 
 ## Passende Artikel
 

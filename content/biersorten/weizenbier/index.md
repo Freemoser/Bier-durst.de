@@ -55,9 +55,9 @@ Innerhalb des Stils gibt es mehrere Varianten:
 
 ## Wie schmeckt Weizenbier?
 
-Spritzig und fruchtig, häufig mit Aromen von Banane, Nelke, Zitrus oder reifem Obst. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.
+Spritzig und fruchtig, häufig mit Aromen von Banane, Nelke, Zitrus oder reifem Obst.
 
-Ein Bier sollte deshalb nicht allein nach Farbe oder Alkoholgehalt beurteilt werden. Zwei Biere desselben Stils können sich merklich unterscheiden, obwohl beide stiltypisch sind.
+Banane und Nelke stammen beide aus der Hefe, nicht aus Malz oder Hopfen: Die obergärige Weizenhefe bildet während der Gärung Ester und Phenole, deren Verhältnis die Brauerei über Gärtemperatur und Hefemenge steuert. Dasselbe Rezept kann so bananig oder würzig ausfallen.
 
 ## Herkunft und Geschichte
 
@@ -69,41 +69,43 @@ Ein hoher Anteil Weizenmalz, obergärige Hefe und eine auf Frucht- und Gewürzar
 
 ## Welches Essen passt zu Weizenbier?
 
-Besonders gut passt Weizenbier zu **Geflügel, milder Käse, Fisch, Weißwurst, Salate und leichte bayerische Gerichte**. Beim Food-Pairing gibt es zwei einfache Wege:
+Besonders gut passt Weizenbier zu **Geflügel, milder Käse, Fisch, Weißwurst, Salate und leichte bayerische Gerichte**.
 
-1. Ähnliche Aromen verstärken sich, etwa Röstaromen im Bier zu gegrilltem Fleisch.
-2. Gegensätze schaffen Ausgleich, etwa ein frisches, herbes Bier zu fettigem Essen.
+Mit 8 bis 15 IBU bringt Weizenbier fast keine Bittere mit, dafür viel Kohlensäure — es räumt den Gaumen über die Spritzigkeit frei statt über den Hopfen. Deshalb verträgt es auch milde Speisen, die ein Pils überfahren würde.
 
-Die Empfehlung ist eine Orientierung. Persönlicher Geschmack bleibt entscheidend.
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Für wen eignet sich Weizenbier?
 
-Weizenbier ist eine gute Wahl, wenn Du ein fruchtiges, spritziges und eher wenig bitteres Bier suchst. Wer den Stil noch nicht kennt, sollte möglichst zwei oder drei Vertreter nebeneinander probieren. So wird schnell deutlich, welche Merkmale zum Stil gehören und welche nur für eine einzelne Marke typisch sind.
+Weizenbier ist eine gute Wahl, wenn Du ein fruchtiges, spritziges und eher wenig bitteres Bier suchst.
+
+Vier Spielarten teilen sich diese Grundlage, und sie unterscheiden sich stärker voneinander, als der gemeinsame Name vermuten lässt.
 
 ## Richtig servieren
 
-- Das Bier nicht eiskalt trinken; bei **7 bis 9 °C** kommen die Aromen meist besser zur Geltung.
-- Ein sauberes, fettfreies Glas verwenden.
-- Langsam einschenken und eine stabile Schaumkrone entstehen lassen.
-- Vor Licht, Wärme und starken Temperaturschwankungen schützen.
+Sieben bis neun Grad, im hohen geschwungenen Weizenbierglas. Dessen Form ist keine Zierde: Der bauchige Oberteil gibt dem reichlichen Schaum Platz, und die schmale Taille hält die Hand vom Bier fern. Die Flasche vor dem letzten Rest kippen, damit der Hefesatz mitkommt.
+
+- [Bier richtig einschenken](/bierwissen/bier-richtig-einschenken/)
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
+- [Bier richtig lagern](/bierwissen/bier-richtig-lagern/)
 
 ## Häufige Fragen
 
 ### Ist Weizenbier immer gleich stark?
 
-Nein. Typisch sind meist etwa 4,8 bis 5,6 % vol, aber die konkrete Angabe auf dem Etikett ist entscheidend.
+Nein. Üblich sind 4,8 bis 5,6 % vol. Weizenbock ist die Ausnahme und erreicht 6,5 bis 9 % vol — der Name sagt es an.
 
 ### Ist Weizenbier eher bitter oder süß?
 
-Die Bitterkeit ist üblicherweise **meist niedrig**. Malzsüße, Kohlensäure und Alkohol können die wahrgenommene Bitterkeit zusätzlich verändern.
+Meist niedrig. Die Hopfung dient fast nur dem Ausgleich der Malzsüße, weil kräftige Bittere mit den Fruchtestern der Hefe schlecht harmoniert.
 
 ### Muss Weizenbier aus einer bestimmten Region kommen?
 
-Der Stil ist besonders stark mit Bayern verbunden; heute in ganz Deutschland und international verbreitet. Nur bei rechtlich oder vertraglich geschützten Bezeichnungen gelten engere Herkunftsregeln. Die meisten Bierstile dürfen grundsätzlich auch an anderen Orten gebraut werden.
+Nein. Bayern prägt die Tradition und den Sprachgebrauch — dort heißt es meist Weißbier —, gebraut wird Weizenbier heute im ganzen Land und international.
 
 ### Welches Glas passt?
 
-Als typische Wahl eignet sich **hohes, geschwungenes Weizenbierglas**. Wichtiger als die perfekte Glasform ist jedoch ein sauberes Glas mit genug Platz für Schaum und Aroma.
+Das hohe, geschwungene Weizenbierglas. Es fasst einen halben Liter plus die Schaumkrone, die bei diesem Stil ungewöhnlich hoch ausfällt.
 
 ## Passende Artikel
 
