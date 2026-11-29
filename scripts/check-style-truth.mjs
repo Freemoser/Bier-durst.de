@@ -147,18 +147,71 @@ for (const dir of ['content/biersorten', 'content/biervergleich']) {
     const raw = readFileSync(file, 'utf8');
     const row = raw.match(/^\| Alkohol \|([^\n]*)\|$/m);
     if (!row) continue;
-    const tabelle = cellSpan(row[1]);
-    if (!tabelle) continue;
+    // Eine Vergleichsseite hat zwei Spalten, und beide gelten. Geprueft
+    // wurde bisher nur die erste: Auf sechs Seiten hatte der Fliesstext
+    // eine Ziffer aus der anderen Spalte uebernommen -- "Pils liegt meist
+    // bei 4,3 bis 5,5 % vol" war Altbiers Spanne -- und blieb unbemerkt,
+    // weil der Wert innerhalb der ersten Spalte lag.
+    const spalten = row[1]
+      .split('|')
+      .map((zelle) => cellSpan(zelle))
+      .filter(Boolean);
+    if (!spalten.length) continue;
     const prosa = raw.split('\n').filter((zeile) => !zeile.startsWith('|')).join('\n');
     for (const hit of prosa.matchAll(PROSA)) {
       const von = Number(hit[1].replace(',', '.'));
       const bis = Number(hit[2].replace(',', '.'));
       // Ueber 15 % ist keine Alkoholangabe mehr, sondern Stammwuerze o. ae.
       if (bis > 15) continue;
-      if (von >= tabelle[0] && bis <= tabelle[1]) continue;
+      if (spalten.some((s) => von >= s[0] && bis <= s[1])) continue;
       if (gehoertAnderemStil(prosa, hit.index, von, bis)) continue;
-      problems.push(`${entry}: Fliesstext nennt ${hit[1]}–${hit[2]} %, die Tabelle derselben Seite ${fmt(tabelle)}`);
+      const gezeigt = spalten.map((s) => fmt(s)).join(' bzw. ');
+      problems.push(`${entry}: Fliesstext nennt ${hit[1]}–${hit[2]} %, die Tabelle derselben Seite ${gezeigt}`);
     }
+  }
+}
+
+// Auf einer Vergleichsseite stehen zwei gueltige Alkoholspannen nebeneinander.
+// Die Spannenpruefung oben kann deshalb nichts ausrichten: Traegt der Satz
+// ueber Stil B versehentlich den Wert von Stil A, liegt dieser Wert ja
+// innerhalb einer gueltigen Spalte. Auf sechs Seiten war genau das passiert,
+// drei davon veroeffentlicht -- "Pils liegt meist bei 4,3 bis 5,5 % vol" war
+// Altbiers Spanne. Geprueft wird deshalb das Paar aus genanntem Stil und
+// Wert. Ueber den Namen geht das nicht zuverlaessig -- Prosa schreibt mal
+// "Export", mal "Exportbier" -- also ueber die Vollstaendigkeit: Der
+// Abschnitt "Was ist staerker?" beantwortet genau diese Frage und muss
+// deshalb beide Spalten nennen. Genau das war der Fehler: Dort stand
+// zweimal derselbe Wert, und die Spanne des zweiten Stils fehlte ganz.
+{
+  for (const entry of readdirSync('content/biervergleich')) {
+    const datei = `content/biervergleich/${entry}/index.md`;
+    if (!existsSync(datei)) continue;
+    const raw = readFileSync(datei, 'utf8');
+    const kopf = raw.match(/^\| Merkmal \| ([^|]+)\| ([^|]+)\|$/m);
+    const zeile = raw.match(/^\| Alkohol \| ([^|]+)\| ([^|]+)\|$/m);
+    const abschnitt = raw.match(/\n## Was ist stärker\?\n([\s\S]*?)(?=\n## )/);
+    if (!kopf || !zeile || !abschnitt) continue;
+
+    const namen = [kopf[1].trim(), kopf[2].trim()];
+    const spalten = [cellSpan(zeile[1]), cellSpan(zeile[2])];
+    const genannt = [...abschnitt[1].matchAll(PROSA)].map((h) => [
+      Number(h[1].replace(',', '.')),
+      Number(h[2].replace(',', '.'))
+    ]);
+
+    spalten.forEach((spalte, i) => {
+      if (!spalte) return;
+      if (genannt.some(([von, bis]) => von === spalte[0] && bis === spalte[1])) return;
+      // Eine Zelle kann zwei Spannen fuehren -- "Pale Ale haeufig 4,5 bis
+      // 6,2 % vol, IPA oft 5,5 bis 7,5 %". Nennt der Text sie einzeln, ist
+      // die Spalte ebenso abgedeckt, sobald beide Enden erreicht sind.
+      const innen = genannt.filter(([von, bis]) => von >= spalte[0] && bis <= spalte[1]);
+      if (innen.length && Math.min(...innen.map((s) => s[0])) === spalte[0] && Math.max(...innen.map((s) => s[1])) === spalte[1]) return;
+      problems.push(
+        `${entry}: "Was ist stärker?" nennt die Spanne von ${namen[i]} (${fmt(spalte)}) nicht` +
+          (genannt.length ? `, sondern ${genannt.map((s) => fmt(s)).join(' und ')}` : '')
+      );
+    });
   }
 }
 

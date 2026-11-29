@@ -18,7 +18,7 @@ article_id: 46
 page_type: comparison
 cluster: biervergleich
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: comparison
 review_cycle: 12 months
@@ -27,7 +27,7 @@ index: true
 
 # Bockbier oder Weizenbock: Was ist der Unterschied?
 
-**Kurz gesagt:** Bockbier und Weizenbock unterscheiden sich vor allem bei Einordnung, Geschmack und regionaler Tradition. Bockbier ist meist untergäriges Starkbier und schmeckt typischerweise kräftig und malzbetont mit Brot, Karamell, Dörrobst und bei dunklen Varianten leichten Röstaromen. Weizenbock ist obergäriges Weizen-Starkbier und wirkt eher kräftig, fruchtig und würzig; helle Varianten erinnern an reife Banane, dunkle zusätzlich an Pflaume, Karamell und Schokolade.
+**Kurz gesagt:** Bockbier und Weizenbock teilen die Stärke, nicht die Herkunft: Das eine ist untergärig, das andere ein Weizenbier. Bockbier ist meist untergäriges Starkbier und schmeckt typischerweise kräftig und malzbetont mit Brot, Karamell, Dörrobst und bei dunklen Varianten leichten Röstaromen. Weizenbock ist obergäriges Weizen-Starkbier und wirkt eher kräftig, fruchtig und würzig; helle Varianten erinnern an reife Banane, dunkle zusätzlich an Pflaume, Karamell und Schokolade.
 
 ## Bockbier und Weizenbock im direkten Vergleich
 
@@ -43,40 +43,50 @@ index: true
 
 ## Was schmeckt herber?
 
-Bei der wahrgenommenen Bitterkeit kommt es nicht nur auf die Hopfenmenge an. Malzsüße, Kohlensäure, Alkohol und der Vergärungsgrad beeinflussen den Gesamteindruck. Typischerweise gilt: Bockbier ist **meist zurückhaltend**, während Weizenbock **niedrig bis moderat** wirkt.
+Der Unterschied liegt weniger im Hopfen — 20 bis 30 gegen 15 bis 30 IBU — als in der Hefe. Der Weizenbock bringt Bananen- und Dörrobstester mit, die beim untergärigen Bockbier völlig fehlen.
+
+Typischerweise gilt: Bockbier ist **meist zurückhaltend**, während Weizenbock **niedrig bis moderat** wirkt.
+
+- [IBU beim Bier](/bierwissen/ibu-beim-bier/)
 
 ## Was ist stärker?
 
-Bockbier liegt typischerweise bei **häufig etwa 6,3 bis 9 % vol**. Weizenbock liegt meist bei **typisch etwa 6,5 bis 9 % vol**. Die Bereiche können sich überschneiden. Der konkrete Alkoholgehalt auf dem Etikett ist deshalb aussagekräftiger als der Stilname allein.
+Bockbier liegt bei **6,3 bis 7,5 % vol**, Weizenbock bei **6,5 bis 9 % vol**. Beide starten ähnlich, doch nach oben reicht der Weizenbock weiter — seine Spanne endet erst bei 9 % vol.
 
 ## Welches Bier passt besser zu welchem Essen?
 
 - **Bockbier:** Braten, Wild, kräftiger Käse, Schmorgerichte und nussige Desserts
 - **Weizenbock:** Braten, Wildgeflügel, kräftiger Hartkäse und fruchtige Desserts
 
-Zu fettreichen Speisen wirkt ein trockenes oder herberes Bier oft erfrischend. Malzige Biere passen dagegen gut zu gebratenen und karamellisierten Aromen.
+Das Bockbier setzt auf Malz gegen Deftiges. Der Weizenbock bringt zusätzlich Fruchtnoten mit und passt deshalb auch zu fruchtigen Desserts, wo ein Bockbier nur schwer wirkt.
+
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Welches Bier sollte ich wählen?
 
-Wähle **Bockbier**, wenn Du ein kräftiges, malzbetontes Bier langsam und bewusst genießen möchtest.
-
-Wähle **Weizenbock**, wenn Du die Fruchtigkeit eines Weizens mit der Kraft eines Starkbiers verbinden möchtest.
+Weizenbock, wenn Weizenbier vertraut ist und kräftiger ausfallen darf. Bockbier, wenn Malz ohne Hefearomen im Vordergrund stehen soll.
 
 ## Häufige Fragen
 
-### Gehören Bockbier und Weizenbock zur gleichen Bierfamilie?
+### Ist Weizenbock einfach ein Bockbier aus Weizen?
 
-Bockbier wird als meist untergäriges Starkbier eingeordnet. Weizenbock ist obergäriges Weizen-Starkbier. Ob beide zur gleichen großen Familie gehören, hängt vor allem von der Gärungsart und davon ab, ob einer der Begriffe ein Oberbegriff ist.
+Nur dem Namen nach. Bockbier ist untergärig, Weizenbock obergärig und mit hohem Weizenmalzanteil — sie teilen die Stärke, nicht die Herkunft.
 
-### Welches Bier hat mehr Kalorien?
+### Welches ist das kalorienreichere?
 
-Das lässt sich nicht sicher allein am Stil erkennen. Alkohol und Restextrakt sind die wichtigsten Faktoren. Bei ähnlichem Alkoholgehalt liegen die Werte häufig nah beieinander.
+Beide liegen hoch und nah beieinander. Bockbier wird mit 16 bis 18 °P eingebraut, Weizenbock mit 16 bis 22 °P.
 
-### Welches Bier ist für Einsteiger leichter?
+- [Wie viele Kalorien hat Bier?](/bierwissen/wie-viele-kalorien-hat-bier/)
 
-### Kann man beide Biere aus demselben Glas trinken?
+### Welches ist zugänglicher?
 
-Ja. Für den Alltag reicht ein sauberer Willi-Becher. Stiltypische Gläser können Aromen und Schaum aber besser präsentieren.
+Der Weizenbock, wenn Weizenbier vertraut ist — die Hefearomen sind wiedererkennbar. Wer von hellen Lagerbieren kommt, findet im Bockbier den kürzeren Weg.
+
+### Passen beide ins selbe Glas?
+
+Besser nicht. Der Weizenbock schäumt wie ein Weizenbier und braucht das hohe Glas; dem Bockbier genügt der Pokal.
+
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
 
 ## Mehr erfahren
 

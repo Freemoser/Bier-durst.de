@@ -214,9 +214,39 @@
     "edited": "2026-11-17",
     "published": "2026-08-23"
   },
+  "/biervergleich/altbier-oder-pils/": {
+    "modified": "2026-11-28",
+    "edited": "2026-11-28",
+    "published": "2026-08-23"
+  },
+  "/biervergleich/bockbier-oder-doppelbock/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
+    "published": "2026-08-23"
+  },
+  "/biervergleich/bockbier-oder-weizenbock/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
   "/biervergleich/dunkelbier-oder-schwarzbier/": {
     "modified": "2026-11-28",
     "edited": "2026-11-28",
+    "published": "2026-08-23"
+  },
+  "/biervergleich/hefeweizen-oder-kristallweizen/": {
+    "modified": "2026-11-28",
+    "edited": "2026-11-28",
+    "published": "2026-08-23"
+  },
+  "/biervergleich/helles-oder-export/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biervergleich/helles-oder-weizenbier/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
     "published": "2026-08-23"
   },
   "/biervergleich/": {
@@ -224,14 +254,39 @@
     "edited": "2026-08-23",
     "published": "2026-08-23"
   },
+  "/biervergleich/ipa-oder-pils/": {
+    "modified": "2026-11-28",
+    "edited": "2026-11-28",
+    "published": "2026-08-23"
+  },
+  "/biervergleich/kellerbier-oder-zwickelbier/": {
+    "modified": "2026-11-17",
+    "edited": "2026-11-17",
+    "published": "2026-08-23"
+  },
   "/biervergleich/koelsch-oder-altbier/": {
     "modified": "2026-11-28",
     "edited": "2026-11-28",
     "published": "2026-08-23"
   },
+  "/biervergleich/koelsch-oder-pils/": {
+    "modified": "2026-11-28",
+    "edited": "2026-11-28",
+    "published": "2026-08-23"
+  },
   "/biervergleich/lager-oder-helles/": {
-    "modified": "2026-11-26",
+    "modified": "2026-11-25",
     "edited": "2026-11-25",
+    "published": "2026-08-23"
+  },
+  "/biervergleich/maerzen-oder-festbier/": {
+    "modified": "2026-11-28",
+    "edited": "2026-11-28",
+    "published": "2026-08-23"
+  },
+  "/biervergleich/pils-oder-export/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/pils-oder-helles/": {
@@ -244,9 +299,19 @@
     "edited": "2026-11-28",
     "published": "2026-08-23"
   },
+  "/biervergleich/porter-oder-stout/": {
+    "modified": "2026-11-28",
+    "edited": "2026-11-28",
+    "published": "2026-08-23"
+  },
   "/biervergleich/radler-oder-alsterwasser/": {
     "modified": "2026-11-26",
     "edited": "2026-11-17",
+    "published": "2026-08-23"
+  },
+  "/biervergleich/weizenbier-oder-weissbier/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
     "published": "2026-08-23"
   },
   "/bierwissen/abgelaufenes-bier-trinken/": {
@@ -340,8 +405,8 @@
     "published": "2026-08-23"
   },
   "/bierwissen/wie-viel-alkohol-hat-bier/": {
-    "modified": "2026-08-23",
-    "edited": "2026-08-23",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/bierwissen/wie-viel-bier-pro-person/": {
@@ -400,7 +465,7 @@
     "published": "2026-08-23"
   },
   "/": {
-    "modified": "2026-11-26",
+    "modified": "2026-11-29",
     "edited": "2026-11-26",
     "published": "2026-08-23"
   },

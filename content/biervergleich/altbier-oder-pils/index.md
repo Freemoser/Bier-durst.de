@@ -19,7 +19,7 @@ article_id: 41
 page_type: comparison
 cluster: biervergleich
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: comparison
 review_cycle: 12 months
@@ -28,7 +28,7 @@ index: true
 
 # Altbier oder Pils: Was ist der Unterschied?
 
-**Kurz gesagt:** Altbier und Pils unterscheiden sich vor allem bei Einordnung, Geschmack und regionaler Tradition. Altbier ist obergäriges, kupferfarbenes Vollbier und schmeckt typischerweise hopfenherb und frisch mit Karamell, Brotkruste und leichten Röstaromen. Pils ist untergäriges Vollbier und wirkt eher schlank, trocken, spritzig und hopfenbetont; häufig mit kräuterigen oder fein würzigen Noten.
+**Kurz gesagt:** Altbier und Pils hopfen beide kräftig — getrennt werden sie durch die Gärung und das Malz darunter. Altbier ist obergäriges, kupferfarbenes Vollbier und schmeckt typischerweise hopfenherb und frisch mit Karamell, Brotkruste und leichten Röstaromen. Pils ist untergäriges Vollbier und wirkt eher schlank, trocken, spritzig und hopfenbetont; häufig mit kräuterigen oder fein würzigen Noten.
 
 ## Altbier und Pils im direkten Vergleich
 
@@ -44,40 +44,50 @@ index: true
 
 ## Was schmeckt herber?
 
-Bei der wahrgenommenen Bitterkeit kommt es nicht nur auf die Hopfenmenge an. Malzsüße, Kohlensäure, Alkohol und der Vergärungsgrad beeinflussen den Gesamteindruck. Typischerweise gilt: Altbier ist **moderat bis deutlich**, während Pils **deutlich bis kräftig hopfenherb** wirkt.
+Beide hopfen kräftig: Altbier liegt bei 25 bis 50 IBU, Pils bei 25 bis 45. Den Unterschied macht nicht die Menge, sondern was darunter liegt — Altbiers Karamellmalz fängt einen Teil der Bittere auf, dem schlanken Pils fehlt dieses Gegengewicht.
+
+Typischerweise gilt: Altbier ist **moderat bis deutlich**, während Pils **deutlich bis kräftig hopfenherb** wirkt.
+
+- [IBU beim Bier](/bierwissen/ibu-beim-bier/)
 
 ## Was ist stärker?
 
-Altbier liegt typischerweise bei **meist etwa 4,3 bis 5,5 % vol**. Pils liegt meist bei **meist etwa 4,3 bis 5,5 % vol**. Die Bereiche können sich überschneiden. Der konkrete Alkoholgehalt auf dem Etikett ist deshalb aussagekräftiger als der Stilname allein.
+Altbier reicht mit **4,3 bis 5,5 % vol** oben wie unten etwas weiter als Pils mit **4,4 bis 5,2 % vol**. Die Spannen überlappen fast vollständig. Die Spannen überlappen fast vollständig. Zwischen diesen beiden entscheidet der Alkohol gar nichts.
 
 ## Welches Bier passt besser zu welchem Essen?
 
 - **Altbier:** Rheinischer Sauerbraten, Bratwurst, Schmorgerichte, würziger Käse und herzhafte Brotzeiten
 - **Pils:** Fisch, Meeresfrüchte, Geflügel, leichte Brotzeiten und nicht zu süße Snacks
 
-Zu fettreichen Speisen wirkt ein trockenes oder herberes Bier oft erfrischend. Malzige Biere passen dagegen gut zu gebratenen und karamellisierten Aromen.
+Beide räumen über die Bittere auf. Altbier kann mit seinen Röstnoten zusätzlich an Gebratenem andocken, wo Pils nur gegenhält.
+
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Welches Bier sollte ich wählen?
 
-Wähle **Altbier**, wenn Du ein herbes, kupferfarbenes Bier mit Karamell- und leichten Röstaromen suchst.
-
-Wähle **Pils**, wenn Du gern ein trockenes, erfrischendes und deutlich hopfenbetontes Bier trinkst.
+Pils, wenn die Bittere nackt und trocken dastehen darf. Altbier, wenn Karamell und Röstnoten sie auffangen sollen.
 
 ## Häufige Fragen
 
-### Gehören Altbier und Pils zur gleichen Bierfamilie?
+### Sind Altbier und Pils verwandt?
 
-Altbier wird als obergäriges, kupferfarbenes Vollbier eingeordnet. Pils ist untergäriges Vollbier. Ob beide zur gleichen großen Familie gehören, hängt vor allem von der Gärungsart und davon ab, ob einer der Begriffe ein Oberbegriff ist.
+Nein. Obergärig gegen untergärig ist die grundlegendste Trennlinie, die es im Bier gibt.
 
-### Welches Bier hat mehr Kalorien?
+### Hat Altbier mehr Kalorien als Pils?
 
-Das lässt sich nicht sicher allein am Stil erkennen. Alkohol und Restextrakt sind die wichtigsten Faktoren. Bei ähnlichem Alkoholgehalt liegen die Werte häufig nah beieinander.
+Sie liegen dicht beieinander. Pils wird mit 11 bis 12,5 °P etwas schwächer eingebraut als Altbier mit 11 bis 13 °P, was bei gleichem Glas ein paar Kalorien ausmacht — nicht mehr.
 
-### Welches Bier ist für Einsteiger leichter?
+- [Wie viele Kalorien hat Bier?](/bierwissen/wie-viele-kalorien-hat-bier/)
 
-### Kann man beide Biere aus demselben Glas trinken?
+### Was ist der leichtere Einstieg?
 
-Ja. Für den Alltag reicht ein sauberer Willi-Becher. Stiltypische Gläser können Aromen und Schaum aber besser präsentieren.
+Pils, weil es vertrauter ist. Geschmacklich fällt Altbier vielen leichter: Die Malzsüße nimmt der Bittere die Kante, die beim Pils nackt dasteht.
+
+### Geht ein Glas für beide?
+
+Ja, auch wenn beide Städte das anders sehen. Pils kommt klassisch in die Tulpe, Altbier in das zylindrische 0,2-Liter-Glas, in dem es frisch bleibt.
+
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
 
 ## Mehr erfahren
 

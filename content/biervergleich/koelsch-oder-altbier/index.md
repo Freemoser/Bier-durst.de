@@ -28,7 +28,7 @@ index: true
 
 # Kölsch oder Altbier: der große Vergleich
 
-**Kurz gesagt:** Kölsch und Altbier unterscheiden sich vor allem bei Einordnung, Geschmack und regionaler Tradition. Kölsch ist obergäriges, helles Vollbier und schmeckt typischerweise schlank, frisch und feinherb mit dezenten fruchtigen oder zitrischen Noten. Altbier ist obergäriges, kupferfarbenes Vollbier und wirkt eher hopfenherb und frisch mit Karamell, Brotkruste und leichten Röstaromen.
+**Kurz gesagt:** Kölsch und Altbier werden beide obergärig vergoren und kalt gereift; sie unterscheiden sich im Malz und im Hopfen. Kölsch ist obergäriges, helles Vollbier und schmeckt typischerweise schlank, frisch und feinherb mit dezenten fruchtigen oder zitrischen Noten. Altbier ist obergäriges, kupferfarbenes Vollbier und wirkt eher hopfenherb und frisch mit Karamell, Brotkruste und leichten Röstaromen.
 
 ## Kölsch und Altbier im direkten Vergleich
 
@@ -44,42 +44,50 @@ index: true
 
 ## Was schmeckt herber?
 
-Bei der wahrgenommenen Bitterkeit kommt es nicht nur auf die Hopfenmenge an. Malzsüße, Kohlensäure, Alkohol und der Vergärungsgrad beeinflussen den Gesamteindruck. Typischerweise gilt: Kölsch ist **moderat und fein**, während Altbier **moderat bis deutlich** wirkt.
+Altbier deutlich: 25 bis 50 IBU gegenüber 18 bis 30 beim Kölsch. Beide werden obergärig vergoren und kalt gereift — der Unterschied liegt im Hopfen und in der Malzfarbe.
+
+Typischerweise gilt: Kölsch ist **moderat und fein**, während Altbier **moderat bis deutlich** wirkt.
+
+- [IBU beim Bier](/bierwissen/ibu-beim-bier/)
 
 ## Was ist stärker?
 
-Kölsch liegt typischerweise bei **meist etwa 4,4 bis 5,5 % vol**. Altbier liegt meist bei **meist etwa 4,3 bis 5,5 % vol**. Die Bereiche können sich überschneiden. Der konkrete Alkoholgehalt auf dem Etikett ist deshalb aussagekräftiger als der Stilname allein.
+Kölsch steht bei **4,4 bis 5,2 % vol**, Altbier bei **4,3 bis 5,5 % vol**. Praktisch gleich. Die beiden Rheinstädte trennt der Geschmack, nicht der Alkohol.
 
 ## Welches Bier passt besser zu welchem Essen?
 
 - **Kölsch:** Halver Hahn, leichte Fischgerichte, Geflügel, junger Gouda und rheinische Küche
 - **Altbier:** Rheinischer Sauerbraten, Bratwurst, Schmorgerichte, würziger Käse und herzhafte Brotzeiten
 
-Zu fettreichen Speisen wirkt ein trockenes oder herberes Bier oft erfrischend. Malzige Biere passen dagegen gut zu gebratenen und karamellisierten Aromen.
+Kölsch lässt zarten Speisen den Vortritt. Altbier bringt Bittere und Röstnoten mit und passt damit zu Geschmortem, wo Kölsch zu leicht wäre.
+
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Welches Bier sollte ich wählen?
 
-Wähle **Kölsch**, wenn Du ein leichtes, frisches und feinherbes Bier mit wenig Schwere trinken möchtest.
-
-Wähle **Altbier**, wenn Du ein herbes, kupferfarbenes Bier mit Karamell- und leichten Röstaromen suchst.
+Kölsch für den schlanken, feinherben Zug. Altbier, wenn deutlich mehr Bittere auf einen Malzkörper treffen darf.
 
 ## Häufige Fragen
 
-### Gehören Kölsch und Altbier zur gleichen Bierfamilie?
+### Sind Kölsch und Altbier verwandt?
 
-Kölsch wird als obergäriges, helles Vollbier eingeordnet. Altbier ist obergäriges, kupferfarbenes Vollbier. Ob beide zur gleichen großen Familie gehören, hängt vor allem von der Gärungsart und davon ab, ob einer der Begriffe ein Oberbegriff ist.
+Ja, beide sind obergärige Biere mit kalter Reifung. Nur das Malz unterscheidet sie: hell gegen kupferfarben.
 
-### Welches Bier hat mehr Kalorien?
+### Unterscheiden sich Kölsch und Altbier bei den Kalorien?
 
-Das lässt sich nicht sicher allein am Stil erkennen. Alkohol und Restextrakt sind die wichtigsten Faktoren. Bei ähnlichem Alkoholgehalt liegen die Werte häufig nah beieinander.
+Nah beieinander. Altbier wird mit 11 bis 13 °P eingebraut, Kölsch mit 11 bis 12,5 °P.
 
-### Welches Bier ist für Einsteiger leichter?
+- [Wie viele Kalorien hat Bier?](/bierwissen/wie-viele-kalorien-hat-bier/)
 
-Meist Kölsch. Es ist moderat und fein in der Bittere, schlank und frisch mit dezenten fruchtigen Noten. Altbier wirkt moderat bis deutlich hopfenherb und bringt zusätzlich Karamell und leichte Röstaromen mit. Wer wenig Schwere und wenig Bittere möchte, fährt mit Kölsch einfacher.
+### Welches ist das mildere?
 
-### Kann man beide Biere aus demselben Glas trinken?
+Kölsch. Es ist schlanker und feinherber; Altbiers 25 bis 50 IBU sind der höchste Wert unter den deutschen Alltagsbieren.
 
-Ja. Für den Alltag reicht ein sauberer Willi-Becher. Stiltypische Gläser können Aromen und Schaum aber besser präsentieren.
+### Darf man beide aus demselben Glas trinken?
+
+In Köln und Düsseldorf undenkbar. Beide haben ihr eigenes schmales 0,2-Liter-Glas, und das hat denselben Zweck: schnell nachschenken, kühl bleiben.
+
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
 
 ## Mehr erfahren
 

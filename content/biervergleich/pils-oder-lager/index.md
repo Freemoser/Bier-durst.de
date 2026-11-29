@@ -28,7 +28,7 @@ index: true
 
 # Pils oder Lager: Was ist der Unterschied?
 
-**Kurz gesagt:** Pils und Lagerbier unterscheiden sich vor allem bei Einordnung, Geschmack und regionaler Tradition. Pils ist untergäriges Vollbier und schmeckt typischerweise schlank, trocken, spritzig und hopfenbetont; häufig mit kräuterigen oder fein würzigen Noten. Lagerbier ist Sammelbegriff für untergärige, kühl vergorene Biere und wirkt eher sauber vergoren, klar und je nach Unterstil malzbetont, ausgewogen oder hopfenherb.
+**Kurz gesagt:** Pils und Lagerbier sind keine Gegensätze: Pils ist das herbe Ende der Lagerfamilie. Pils ist untergäriges Vollbier und schmeckt typischerweise schlank, trocken, spritzig und hopfenbetont; häufig mit kräuterigen oder fein würzigen Noten. Lagerbier ist Sammelbegriff für untergärige, kühl vergorene Biere und wirkt eher sauber vergoren, klar und je nach Unterstil malzbetont, ausgewogen oder hopfenherb.
 
 ## Pils und Lagerbier im direkten Vergleich
 
@@ -44,42 +44,50 @@ index: true
 
 ## Was schmeckt herber?
 
-Bei der wahrgenommenen Bitterkeit kommt es nicht nur auf die Hopfenmenge an. Malzsüße, Kohlensäure, Alkohol und der Vergärungsgrad beeinflussen den Gesamteindruck. Typischerweise gilt: Pils ist **deutlich bis kräftig hopfenherb**, während Lagerbier **von mild bis deutlich** wirkt.
+Pils markiert das herbe Ende der Lagerfamilie mit 25 bis 45 IBU. Andere Lagerbiere reichen bis hinunter auf 16 IBU — eine Spanne, wie sie sonst zwischen zwei Bierfamilien liegt.
+
+Typischerweise gilt: Pils ist **deutlich bis kräftig hopfenherb**, während Lagerbier **von mild bis deutlich** wirkt.
+
+- [IBU beim Bier](/bierwissen/ibu-beim-bier/)
 
 ## Was ist stärker?
 
-Pils liegt typischerweise bei **meist etwa 4,4 bis 5,2 % vol**. Lagerbier liegt meist bei **häufig etwa 4,4 bis 5,5 % vol**. Die Bereiche können sich überschneiden. Der konkrete Alkoholgehalt auf dem Etikett ist deshalb aussagekräftiger als der Stilname allein.
+Pils steht bei **4,4 bis 5,2 % vol**, die Lagerfamilie insgesamt bei **4,5 bis 5,5 % vol**. Beide bewegen sich im Rahmen eines Vollbiers. Innerhalb der Lagerfamilie reicht die Spanne allerdings weit über Pils hinaus.
 
 ## Welches Bier passt besser zu welchem Essen?
 
 - **Pils:** Fisch, Meeresfrüchte, Geflügel, leichte Brotzeiten und nicht zu süße Snacks
 - **Lagerbier:** je nach Unterstil von leichten Speisen bis zu Braten und Grillgerichten
 
-Zu fettreichen Speisen wirkt ein trockenes oder herberes Bier oft erfrischend. Malzige Biere passen dagegen gut zu gebratenen und karamellisierten Aromen.
+Pils passt zu Fettigem und Zartem gleichermaßen. Welches andere Lagerbier passt, entscheidet der jeweilige Unterstil.
+
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Welches Bier sollte ich wählen?
 
-Wähle **Pils**, wenn Du gern ein trockenes, erfrischendes und deutlich hopfenbetontes Bier trinkst.
-
-Wähle **Lagerbier**, wenn Du einen klaren, sauber vergorenen Bierstil suchst und zwischen milden sowie herberen Varianten wählen möchtest.
+Pils, wenn es herb sein soll. Ein anderes Lagerbier, wenn das Malz vorn stehen darf — die Familie deckt beides ab.
 
 ## Häufige Fragen
 
-### Gehören Pils und Lagerbier zur gleichen Bierfamilie?
+### Ist Pils ein Lagerbier?
 
-Pils wird als untergäriges Vollbier eingeordnet. Lagerbier ist Sammelbegriff für untergärige, kühl vergorene Biere. Ob beide zur gleichen großen Familie gehören, hängt vor allem von der Gärungsart und davon ab, ob einer der Begriffe ein Oberbegriff ist.
+Ja — genauer: Pils ist eines der Lagerbiere. Die Frage vergleicht einen Stil mit seiner eigenen Familie.
 
-### Welches Bier hat mehr Kalorien?
+### Hat Pils mehr Kalorien als andere Lagerbiere?
 
-Das lässt sich nicht sicher allein am Stil erkennen. Alkohol und Restextrakt sind die wichtigsten Faktoren. Bei ähnlichem Alkoholgehalt liegen die Werte häufig nah beieinander.
+Pils liegt am unteren Ende der Familie. Mit 11 bis 12,5 °P wird es schlanker eingebraut als die meisten anderen Lagerbiere.
 
-### Welches Bier ist für Einsteiger leichter?
+- [Wie viele Kalorien hat Bier?](/bierwissen/wie-viele-kalorien-hat-bier/)
 
-Eher ein Lagerbier. Pils ist deutlich bis kräftig hopfenherb und damit geschmacklich fordernder. „Lagerbier“ ist allerdings ein Sammelbegriff, dessen Bittere von mild bis deutlich reicht — verlässlich milde Vertreter sind etwa Helles oder Dunkelbier. Der Alkoholgehalt unterscheidet sich kaum; „leichter“ meint hier allein den Geschmack.
+### Welches Lagerbier ist für Einsteiger besser?
 
-### Kann man beide Biere aus demselben Glas trinken?
+Ein mildes Lagerbier wie Helles. Pils ist mit bis zu 45 IBU das herbste Mitglied der Familie.
 
-Ja. Für den Alltag reicht ein sauberer Willi-Becher. Stiltypische Gläser können Aromen und Schaum aber besser präsentieren.
+### Braucht Pils ein eigenes Glas?
+
+Ja. Die Pilstulpe ist auf Schaum und Hopfenduft gebaut; malzbetonte Lagerbiere kommen mit Willi-Becher oder Seidel aus.
+
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
 
 ## Mehr erfahren
 

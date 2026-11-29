@@ -19,7 +19,7 @@ article_id: 32
 page_type: comparison
 cluster: biervergleich
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: comparison
 review_cycle: 12 months
@@ -28,7 +28,7 @@ index: true
 
 # Helles oder Export: Was ist der Unterschied?
 
-**Kurz gesagt:** Helles und Exportbier unterscheiden sich vor allem bei Einordnung, Geschmack und regionaler Tradition. Helles ist untergäriges helles Lagerbier und schmeckt typischerweise weich, rund und ausgewogen mit einer leichten Malzsüße und zurückhaltender Hopfenbittere. Exportbier ist untergäriges Vollbier und wirkt eher würzig, rund und malzbetont mit angenehmer Süße und zurückhaltender Hopfennote.
+**Kurz gesagt:** Helles und Export sind beide helle Lagerbiere; Export ist schlicht kräftiger eingebraut. Helles ist untergäriges helles Lagerbier und schmeckt typischerweise weich, rund und ausgewogen mit einer leichten Malzsüße und zurückhaltender Hopfenbittere. Exportbier ist untergäriges Vollbier und wirkt eher würzig, rund und malzbetont mit angenehmer Süße und zurückhaltender Hopfennote.
 
 ## Helles und Exportbier im direkten Vergleich
 
@@ -44,40 +44,50 @@ index: true
 
 ## Was schmeckt herber?
 
-Bei der wahrgenommenen Bitterkeit kommt es nicht nur auf die Hopfenmenge an. Malzsüße, Kohlensäure, Alkohol und der Vergärungsgrad beeinflussen den Gesamteindruck. Typischerweise gilt: Helles ist **mild bis moderat**, während Exportbier **dezent bis moderat** wirkt.
+Export hopft spürbar mehr: 20 bis 30 IBU gegenüber 16 bis 22 beim Hellen. Durch seinen volleren Malzkörper wirkt davon im Glas aber weniger, als die Zahlen nahelegen.
+
+Typischerweise gilt: Helles ist **mild bis moderat**, während Exportbier **dezent bis moderat** wirkt.
+
+- [IBU beim Bier](/bierwissen/ibu-beim-bier/)
 
 ## Was ist stärker?
 
-Helles liegt typischerweise bei **meist etwa 4,7 bis 5,4 % vol**. Exportbier liegt meist bei **typisch etwa 4,8 bis 6 % vol**. Die Bereiche können sich überschneiden. Der konkrete Alkoholgehalt auf dem Etikett ist deshalb aussagekräftiger als der Stilname allein.
+Helles liegt bei **4,7 bis 5,4 % vol**, Export reicht mit **4,8 bis 6 % vol** spürbar höher. Den Ausschlag gibt die Stammwürze: 12 bis 14 °P gegenüber 11 bis 13 °P.
 
 ## Welches Bier passt besser zu welchem Essen?
 
 - **Helles:** Brotzeit, Hendl, mildem Käse, Geflügel, Brezn und vielen Alltagsgerichten
 - **Exportbier:** Wurstsalat, kalter Braten, Eintopf, Schweinebraten, Geflügel und mittelkräftiger Käse
 
-Zu fettreichen Speisen wirkt ein trockenes oder herberes Bier oft erfrischend. Malzige Biere passen dagegen gut zu gebratenen und karamellisierten Aromen.
+Helles hält sich bewusst zurück und lässt dem Essen den Vortritt. Exports vollerer Körper trägt deftigere Gerichte, die ein Helles unter sich begraben würden.
+
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Welches Bier sollte ich wählen?
 
-Wähle **Helles**, wenn Du ein mildes, rundes und sehr zugängliches Bier ohne starke Bittere bevorzugst.
-
-Wähle **Exportbier**, wenn Du ein volleres, malzigeres Lagerbier mit wenig aggressiver Bittere magst.
+Helles, wenn das Essen die Hauptrolle spielt. Export, wenn das Bier gegen Deftiges bestehen muss.
 
 ## Häufige Fragen
 
-### Gehören Helles und Exportbier zur gleichen Bierfamilie?
+### Ist Export nur ein kräftigeres Helles?
 
-Helles wird als untergäriges helles Lagerbier eingeordnet. Exportbier ist untergäriges Vollbier. Ob beide zur gleichen großen Familie gehören, hängt vor allem von der Gärungsart und davon ab, ob einer der Begriffe ein Oberbegriff ist.
+Ja, beide sind helle untergärige Lagerbiere. Export ist schlicht kräftiger eingebraut.
 
-### Welches Bier hat mehr Kalorien?
+### Macht Export mehr Kalorien als Helles?
 
-Das lässt sich nicht sicher allein am Stil erkennen. Alkohol und Restextrakt sind die wichtigsten Faktoren. Bei ähnlichem Alkoholgehalt liegen die Werte häufig nah beieinander.
+Export. Mehr Stammwürze heißt mehr Alkohol und mehr Restextrakt — die beiden Größen, aus denen die Kalorien kommen.
 
-### Welches Bier ist für Einsteiger leichter?
+- [Wie viele Kalorien hat Bier?](/bierwissen/wie-viele-kalorien-hat-bier/)
 
-### Kann man beide Biere aus demselben Glas trinken?
+### Welches ist milder?
 
-Ja. Für den Alltag reicht ein sauberer Willi-Becher. Stiltypische Gläser können Aromen und Schaum aber besser präsentieren.
+Helles. Es ist das mildere der beiden und mit 16 bis 22 IBU der niedrigste Bitterwert unter den hellen deutschen Lagerbieren.
+
+### Passt dasselbe Glas zu beiden?
+
+Ja, Willi-Becher oder Seidel passen zu beiden. Bei diesen Stilen bringt eine aufwendige Glasform wenig.
+
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
 
 ## Mehr erfahren
 

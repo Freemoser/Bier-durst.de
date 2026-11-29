@@ -106,8 +106,18 @@ export function duell({ title, left, right, metrics, source, note }) {
   sides.forEach((side, index) => {
     const gx = index === 0 ? M + 46 : WIDTH - M - 46 - glassW;
     body.push(glass(gx, y, glassW, glassH, side.colorRange, { id: `${title.replace(/\W/g, '')}${index}`, bubbles: false }));
-    const nameSize = textWidth(side.name, 30, 800) > 330 ? 26 : 30;
-    body.push(text(side.name, gx + glassW / 2, y + glassH + 62, { size: nameSize, weight: 800, fill: T.ink, anchor: 'middle' }));
+    // Der Name steht mittig unter dem Glas, und das Glas steht nah am Rand:
+    // Links bleiben vom Mittelpunkt aus rund 160 Einheiten nach aussen.
+    // "Festbier und Oktoberfestbier" ragte dort aus dem Bild.
+    const mitte = gx + glassW / 2;
+    const platz = 2 * Math.min(mitte - M, WIDTH - M - mitte);
+    let name = side.name;
+    let nameSize = textWidth(name, 30, 800) > 330 ? 26 : 30;
+    if (textWidth(name, nameSize, 800) > platz && name.includes(' und ')) {
+      name = name.split(' und ')[0];
+      nameSize = 30;
+    }
+    body.push(text(name, gx + glassW / 2, y + glassH + 62, { size: nameSize, weight: 800, fill: T.ink, anchor: 'middle' }));
     body.push(`<rect x="${round(gx + glassW / 2 - 44)}" y="${round(y + glassH + 78)}" width="88" height="6" rx="3" fill="${colors[index]}"/>`);
   });
   body.push(text('vs.', WIDTH / 2, y + glassH / 2 + 14, { size: 36, weight: 800, fill: T.inkFaint, anchor: 'middle' }));
@@ -121,7 +131,15 @@ export function duell({ title, left, right, metrics, source, note }) {
     let rowY = y + 44;
     sides.forEach((side, index) => {
       const value = metric.values[index];
-      body.push(text(side.name, M, rowY, { size: TYPE.label, weight: 600, fill: T.inkSoft }));
+      // Name links, Wert rechts auf derselben Linie. "Festbier und
+      // Oktoberfestbier" ragte dort 43 Einheiten ueber den Rand; bei einem
+      // zusammengesetzten Namen genuegt in dieser Zeile der erste Teil.
+      const platz = INNER - textWidth(value.label, TYPE.strong, 700) - 24;
+      let name = side.name;
+      if (textWidth(name, TYPE.label, 600) > platz && name.includes(' und ')) {
+        name = name.split(' und ')[0];
+      }
+      body.push(text(name, M, rowY, { size: TYPE.label, weight: 600, fill: T.inkSoft }));
       body.push(text(value.label, WIDTH - M, rowY, { size: TYPE.strong, weight: 700, fill: T.ink, anchor: 'end' }));
       if (value.range) {
         body.push(rangeBar(M, rowY + 16, INNER, 18, metric.min, metric.max, value.range[0], value.range[1], { fill: colors[index] }));

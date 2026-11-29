@@ -19,7 +19,7 @@ article_id: 33
 page_type: comparison
 cluster: biervergleich
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: comparison
 review_cycle: 12 months
@@ -28,7 +28,7 @@ index: true
 
 # Pils oder Export: Was ist der Unterschied?
 
-**Kurz gesagt:** Pils und Exportbier unterscheiden sich vor allem bei Einordnung, Geschmack und regionaler Tradition. Pils ist untergäriges Vollbier und schmeckt typischerweise schlank, trocken, spritzig und hopfenbetont; häufig mit kräuterigen oder fein würzigen Noten. Exportbier ist untergäriges Vollbier und wirkt eher würzig, rund und malzbetont mit angenehmer Süße und zurückhaltender Hopfennote.
+**Kurz gesagt:** Pils und Export sind beide untergärige Lagerbiere, gehen bei Hopfen und Körper aber auseinander. Pils ist untergäriges Vollbier und schmeckt typischerweise schlank, trocken, spritzig und hopfenbetont; häufig mit kräuterigen oder fein würzigen Noten. Exportbier ist untergäriges Vollbier und wirkt eher würzig, rund und malzbetont mit angenehmer Süße und zurückhaltender Hopfennote.
 
 ## Pils und Exportbier im direkten Vergleich
 
@@ -44,40 +44,50 @@ index: true
 
 ## Was schmeckt herber?
 
-Bei der wahrgenommenen Bitterkeit kommt es nicht nur auf die Hopfenmenge an. Malzsüße, Kohlensäure, Alkohol und der Vergärungsgrad beeinflussen den Gesamteindruck. Typischerweise gilt: Pils ist **deutlich bis kräftig hopfenherb**, während Exportbier **dezent bis moderat** wirkt.
+Pils: 25 bis 45 IBU gegenüber 20 bis 30 beim Export. Dazu kommt, dass Pils mit 11 bis 12,5 °P schlanker eingebraut wird und der Bittere weniger Malzsüße entgegensetzt.
+
+Typischerweise gilt: Pils ist **deutlich bis kräftig hopfenherb**, während Exportbier **dezent bis moderat** wirkt.
+
+- [IBU beim Bier](/bierwissen/ibu-beim-bier/)
 
 ## Was ist stärker?
 
-Pils liegt typischerweise bei **meist etwa 4,4 bis 5,2 % vol**. Exportbier liegt meist bei **typisch etwa 4,8 bis 6 % vol**. Die Bereiche können sich überschneiden. Der konkrete Alkoholgehalt auf dem Etikett ist deshalb aussagekräftiger als der Stilname allein.
+Pils bleibt bei **4,4 bis 5,2 % vol**, Export reicht mit **4,8 bis 6 % vol** darüber hinaus. Den Ausschlag gibt die höhere Stammwürze von 12 bis 14 °P gegenüber 11 bis 12,5 °P.
 
 ## Welches Bier passt besser zu welchem Essen?
 
 - **Pils:** Fisch, Meeresfrüchte, Geflügel, leichte Brotzeiten und nicht zu süße Snacks
 - **Exportbier:** Wurstsalat, kalter Braten, Eintopf, Schweinebraten, Geflügel und mittelkräftiger Käse
 
-Zu fettreichen Speisen wirkt ein trockenes oder herberes Bier oft erfrischend. Malzige Biere passen dagegen gut zu gebratenen und karamellisierten Aromen.
+Pils schneidet durch Fett, ohne Zartes zu überdecken. Export bringt genug Körper mit, um auch kalten Braten und Eintopf zu tragen.
+
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Welches Bier sollte ich wählen?
 
-Wähle **Pils**, wenn Du gern ein trockenes, erfrischendes und deutlich hopfenbetontes Bier trinkst.
-
-Wähle **Exportbier**, wenn Du ein volleres, malzigeres Lagerbier mit wenig aggressiver Bittere magst.
+Pils, wenn die Bittere aufräumen soll. Export, wenn mehr Körper gefragt ist und der Hopfen im Hintergrund bleiben darf.
 
 ## Häufige Fragen
 
-### Gehören Pils und Exportbier zur gleichen Bierfamilie?
+### Gehören Pils und Export zur selben Familie?
 
-Pils wird als untergäriges Vollbier eingeordnet. Exportbier ist untergäriges Vollbier. Ob beide zur gleichen großen Familie gehören, hängt vor allem von der Gärungsart und davon ab, ob einer der Begriffe ein Oberbegriff ist.
+Ja, beide sind untergärige Lagerbiere. Export ist kräftiger eingebraut und deutlich weniger hopfenbetont.
 
-### Welches Bier hat mehr Kalorien?
+### Hat Export mehr Kalorien als Pils?
 
-Das lässt sich nicht sicher allein am Stil erkennen. Alkohol und Restextrakt sind die wichtigsten Faktoren. Bei ähnlichem Alkoholgehalt liegen die Werte häufig nah beieinander.
+Export. Zwölf bis 14 °P gegenüber 11 bis 12,5 °P beim Pils bedeuten mehr Alkohol und mehr Restextrakt.
 
-### Welches Bier ist für Einsteiger leichter?
+- [Wie viele Kalorien hat Bier?](/bierwissen/wie-viele-kalorien-hat-bier/)
 
-### Kann man beide Biere aus demselben Glas trinken?
+### Welches ist für den Anfang leichter?
 
-Ja. Für den Alltag reicht ein sauberer Willi-Becher. Stiltypische Gläser können Aromen und Schaum aber besser präsentieren.
+Export. Die mildere Bittere und die vollere Malzsüße machen den Einstieg leichter als Pils mit bis zu 45 IBU.
+
+### Passt dasselbe Glas?
+
+Ja. Export wird traditionell im Willi-Becher oder Seidel ausgeschenkt, Pils in der schlanken Tulpe, die den Schaum länger trägt.
+
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
 
 ## Mehr erfahren
 

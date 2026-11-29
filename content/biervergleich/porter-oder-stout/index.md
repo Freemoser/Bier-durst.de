@@ -18,7 +18,7 @@ article_id: 47
 page_type: comparison
 cluster: biervergleich
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: comparison
 review_cycle: 12 months

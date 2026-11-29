@@ -18,7 +18,7 @@ article_id: 44
 page_type: comparison
 cluster: biervergleich
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: comparison
 review_cycle: 12 months
@@ -27,7 +27,7 @@ index: true
 
 # Märzen oder Festbier: Was ist der Unterschied?
 
-**Kurz gesagt:** Märzenbier und Festbier und Oktoberfestbier unterscheiden sich vor allem bei Einordnung, Geschmack und regionaler Tradition. Märzenbier ist untergäriges, kräftiger eingebrautes Lagerbier und schmeckt typischerweise körperreich, malzig, leicht süßlich und häufig karamellbetont. Festbier und Oktoberfestbier ist untergäriges, stärker eingebrautes Festlager und wirkt eher vollmundig, weich, malzig und trotzdem auf hohe Trinkbarkeit ausgelegt.
+**Kurz gesagt:** Märzen und Festbier sind gleich kräftig eingebraut; sichtbar unterscheidet sie vor allem die Farbe. Märzenbier ist untergäriges, kräftiger eingebrautes Lagerbier und schmeckt typischerweise körperreich, malzig, leicht süßlich und häufig karamellbetont. Festbier und Oktoberfestbier ist untergäriges, stärker eingebrautes Festlager und wirkt eher vollmundig, weich, malzig und trotzdem auf hohe Trinkbarkeit ausgelegt.
 
 ## Märzenbier und Festbier und Oktoberfestbier im direkten Vergleich
 
@@ -43,40 +43,50 @@ index: true
 
 ## Was schmeckt herber?
 
-Bei der wahrgenommenen Bitterkeit kommt es nicht nur auf die Hopfenmenge an. Malzsüße, Kohlensäure, Alkohol und der Vergärungsgrad beeinflussen den Gesamteindruck. Typischerweise gilt: Märzenbier ist **mild bis moderat**, während Festbier und Oktoberfestbier **mild bis moderat** wirkt.
+Kaum ein Unterschied: 18 bis 24 gegen 18 bis 25 IBU. Beide sind auf Süffigkeit über größere Mengen angelegt, und kräftige Bittere würde dabei ermüden.
+
+Typischerweise gilt: Märzenbier ist **mild bis moderat**, während Festbier und Oktoberfestbier **mild bis moderat** wirkt.
+
+- [IBU beim Bier](/bierwissen/ibu-beim-bier/)
 
 ## Was ist stärker?
 
-Märzenbier liegt typischerweise bei **meist etwa 5,6 bis 6,3 % vol**. Festbier und Oktoberfestbier liegt meist bei **häufig etwa 5,8 bis 6,3 % vol**. Die Bereiche können sich überschneiden. Der konkrete Alkoholgehalt auf dem Etikett ist deshalb aussagekräftiger als der Stilname allein.
+Märzen steht bei **5,6 bis 6,3 % vol**, Festbier bei **5,8 bis 6,3 % vol**. Der Abstand ist gering, und die Stammwürze ist mit 13 bis 15 °P bei beiden dieselbe.
 
 ## Welches Bier passt besser zu welchem Essen?
 
 - **Märzenbier:** Braten, Hendl, Schweinshaxe, würziger Käse und herzhafte Festküche
 - **Festbier und Oktoberfestbier:** Hendl, Haxe, Braten, Brezn, Obazda und würziger Bergkäse
 
-Zu fettreichen Speisen wirkt ein trockenes oder herberes Bier oft erfrischend. Malzige Biere passen dagegen gut zu gebratenen und karamellisierten Aromen.
+Beide tragen deftige Festküche. Märzens Karamellmalz stellt sich Gebratenem entgegen, das hellere Festbier hält eher dagegen, als mitzuziehen.
+
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Welches Bier sollte ich wählen?
 
-Wähle **Märzenbier**, wenn Du ein kräftigeres, malzbetontes Lagerbier mit festlichem Charakter suchst.
-
-Wähle **Festbier und Oktoberfestbier**, wenn Du ein kräftiges, rundes und süffiges Lagerbier für deftige Speisen magst.
+Festbier, wenn es golden und süffig über mehrere Maß tragen soll. Märzen, wenn Karamell und Bernsteinfarbe dazugehören.
 
 ## Häufige Fragen
 
-### Gehören Märzenbier und Festbier und Oktoberfestbier zur gleichen Bierfamilie?
+### Sind Märzen und Festbier dasselbe?
 
-Märzenbier wird als untergäriges, kräftiger eingebrautes Lagerbier eingeordnet. Festbier und Oktoberfestbier ist untergäriges, stärker eingebrautes Festlager. Ob beide zur gleichen großen Familie gehören, hängt vor allem von der Gärungsart und davon ab, ob einer der Begriffe ein Oberbegriff ist.
+Ja, beide sind kräftig eingebraute untergärige Festlager. Der sichtbare Unterschied liegt in der Farbe.
 
-### Welches Bier hat mehr Kalorien?
+### Liegen Märzen und Festbier bei den Kalorien gleichauf?
 
-Das lässt sich nicht sicher allein am Stil erkennen. Alkohol und Restextrakt sind die wichtigsten Faktoren. Bei ähnlichem Alkoholgehalt liegen die Werte häufig nah beieinander.
+Nahezu gleich. Beide werden mit 13 bis 15 °P eingebraut, Festbier endet nur bei etwas mehr Alkohol.
 
-### Welches Bier ist für Einsteiger leichter?
+- [Wie viele Kalorien hat Bier?](/bierwissen/wie-viele-kalorien-hat-bier/)
 
-### Kann man beide Biere aus demselben Glas trinken?
+### Welches wirkt leichter?
 
-Ja. Für den Alltag reicht ein sauberer Willi-Becher. Stiltypische Gläser können Aromen und Schaum aber besser präsentieren.
+Festbier. Mit 8 bis 14 EBC ist es hell und wirkt dadurch leichter, obwohl es nicht schwächer ist.
+
+### Gehören beide in den Maßkrug?
+
+Ja, Maßkrug oder Seidel. Beide Stile werden traditionell in großen Portionen ausgeschenkt.
+
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
 
 ## Mehr erfahren
 

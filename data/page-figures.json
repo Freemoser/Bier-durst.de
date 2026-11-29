@@ -231,8 +231,112 @@
     "caption": "Zoiglbier auf einen Blick: Farbe, Alkoholgehalt, Bitterkeit und Trinktemperatur. Die Werte sind Stilspannen aus der Tabelle unten — einzelne Marken können davon abweichen.",
     "template": "steckbrief"
   },
+  "/biervergleich/altbier-oder-pils/": {
+    "src": "/grafik/biervergleich-altbier-oder-pils.20b849bf.png",
+    "width": 1100,
+    "height": 2010,
+    "alt": "Altbier und Pils im Vergleich. Altbier: 4,3 bis 5,5 Prozent, Bitterkeit moderat bis deutlich, 7 bis 9 Grad. Pils: 4,4 bis 5,2 Prozent, Bitterkeit deutlich, 5 bis 8 Grad.",
+    "caption": "Altbier und Pils auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
+  "/biervergleich/bockbier-oder-doppelbock/": {
+    "src": "/grafik/biervergleich-bockbier-oder-doppelbock.12fca26f.png",
+    "width": 1100,
+    "height": 2010,
+    "alt": "Bockbier und Doppelbock im Vergleich. Bockbier: 6,3 bis 7,5 Prozent, Bitterkeit mild, 9 bis 12 Grad. Doppelbock: 7 bis 10 Prozent, Bitterkeit mild bis moderat, 10 bis 13 Grad.",
+    "caption": "Bockbier und Doppelbock auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
+  "/biervergleich/bockbier-oder-weizenbock/": {
+    "src": "/grafik/biervergleich-bockbier-oder-weizenbock.75d03a5d.png",
+    "width": 1100,
+    "height": 2010,
+    "alt": "Bockbier und Weizenbock im Vergleich. Bockbier: 6,3 bis 7,5 Prozent, Bitterkeit mild, 9 bis 12 Grad. Weizenbock: 6,5 bis 9 Prozent, Bitterkeit mild bis moderat, 9 bis 9 Grad.",
+    "caption": "Bockbier und Weizenbock auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
+  "/biervergleich/dunkelbier-oder-schwarzbier/": {
+    "src": "/grafik/biervergleich-dunkelbier-oder-schwarzbier.3d066837.png",
+    "width": 1100,
+    "height": 2010,
+    "alt": "Dunkelbier und Schwarzbier im Vergleich. Dunkelbier: 4,5 bis 5,6 Prozent, Bitterkeit mild bis moderat, 8 bis 10 Grad. Schwarzbier: 4,4 bis 5,4 Prozent, Bitterkeit mild bis moderat, 7 bis 10 Grad.",
+    "caption": "Dunkelbier und Schwarzbier auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
+  "/biervergleich/hefeweizen-oder-kristallweizen/": {
+    "src": "/grafik/biervergleich-hefeweizen-oder-kristallweizen.6056476c.png",
+    "width": 1100,
+    "height": 2081,
+    "alt": "Hefeweizen und Kristallweizen im Vergleich. Hefeweizen: 4,3 bis 5,6 Prozent, Bitterkeit mild, 7 bis 9 Grad. Kristallweizen: 4,3 bis 5,6 Prozent, Bitterkeit mild, 6 bis 8 Grad.",
+    "caption": "Hefeweizen und Kristallweizen auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
+  "/biervergleich/helles-oder-export/": {
+    "src": "/grafik/biervergleich-helles-oder-export.bdeb7e22.png",
+    "width": 1100,
+    "height": 2010,
+    "alt": "Helles und Exportbier im Vergleich. Helles: 4,7 bis 5,4 Prozent, Bitterkeit mild bis moderat, 6 bis 8 Grad. Exportbier: 4,8 bis 6 Prozent, Bitterkeit mild bis moderat, 7 bis 7 Grad.",
+    "caption": "Helles und Exportbier auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
+  "/biervergleich/helles-oder-weizenbier/": {
+    "src": "/grafik/biervergleich-helles-oder-weizenbier.444eeb6a.png",
+    "width": 1100,
+    "height": 2010,
+    "alt": "Helles und Weizenbier im Vergleich. Helles: 4,7 bis 5,4 Prozent, Bitterkeit mild bis moderat, 6 bis 8 Grad. Weizenbier: 4,8 bis 5,6 Prozent, Bitterkeit mild, 7 bis 9 Grad.",
+    "caption": "Helles und Weizenbier auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
+  "/biervergleich/ipa-oder-pils/": {
+    "src": "/grafik/biervergleich-ipa-oder-pils.3e41d225.png",
+    "width": 1100,
+    "height": 2010,
+    "alt": "IPA und Pale Ale und Pils im Vergleich. IPA und Pale Ale: 4,5 bis 7,5 Prozent, Bitterkeit moderat bis kräftig, 7 bis 10 Grad. Pils: 4,4 bis 5,2 Prozent, Bitterkeit deutlich, 5 bis 8 Grad.",
+    "caption": "IPA und Pale Ale und Pils auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
+  "/biervergleich/koelsch-oder-altbier/": {
+    "src": "/grafik/biervergleich-koelsch-oder-altbier.fe0f7db0.png",
+    "width": 1100,
+    "height": 2010,
+    "alt": "Kölsch und Altbier im Vergleich. Kölsch: 4,4 bis 5,2 Prozent, Bitterkeit moderat, 6 bis 8 Grad. Altbier: 4,3 bis 5,5 Prozent, Bitterkeit moderat bis deutlich, 7 bis 9 Grad.",
+    "caption": "Kölsch und Altbier auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
+  "/biervergleich/koelsch-oder-pils/": {
+    "src": "/grafik/biervergleich-koelsch-oder-pils.c65fe19c.png",
+    "width": 1100,
+    "height": 2010,
+    "alt": "Kölsch und Pils im Vergleich. Kölsch: 4,4 bis 5,2 Prozent, Bitterkeit moderat, 6 bis 8 Grad. Pils: 4,4 bis 5,2 Prozent, Bitterkeit deutlich, 5 bis 8 Grad.",
+    "caption": "Kölsch und Pils auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
+  "/biervergleich/lager-oder-helles/": {
+    "src": "/grafik/biervergleich-lager-oder-helles.e1191e7a.png",
+    "width": 1100,
+    "height": 2010,
+    "alt": "Lagerbier und Helles im Vergleich. Lagerbier: 4,5 bis 5,5 Prozent, Bitterkeit mild bis deutlich, 5 bis 9 Grad. Helles: 4,7 bis 5,4 Prozent, Bitterkeit mild bis moderat, 6 bis 8 Grad.",
+    "caption": "Lagerbier und Helles auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
+  "/biervergleich/maerzen-oder-festbier/": {
+    "src": "/grafik/biervergleich-maerzen-oder-festbier.bd6517f8.png",
+    "width": 1100,
+    "height": 2132,
+    "alt": "Märzenbier und Festbier und Oktoberfestbier im Vergleich. Märzenbier: 5,6 bis 6,3 Prozent, Bitterkeit mild bis moderat, 7 bis 9 Grad. Festbier und Oktoberfestbier: 5,8 bis 6,3 Prozent, Bitterkeit mild bis moderat, 7 bis 9 Grad.",
+    "caption": "Märzenbier und Festbier und Oktoberfestbier auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
+  "/biervergleich/pils-oder-export/": {
+    "src": "/grafik/biervergleich-pils-oder-export.80e332db.png",
+    "width": 1100,
+    "height": 2010,
+    "alt": "Pils und Exportbier im Vergleich. Pils: 4,4 bis 5,2 Prozent, Bitterkeit deutlich, 5 bis 8 Grad. Exportbier: 4,8 bis 6 Prozent, Bitterkeit mild bis moderat, 7 bis 7 Grad.",
+    "caption": "Pils und Exportbier auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
+    "template": "duell"
+  },
   "/biervergleich/pils-oder-helles/": {
-    "src": "/grafik/biervergleich-pils-oder-helles.07724001.png",
+    "src": "/grafik/biervergleich-pils-oder-helles.23fbd9e4.png",
     "width": 1100,
     "height": 2010,
     "alt": "Pils und Helles im Vergleich. Pils: 4,4 bis 5,2 Prozent, Bitterkeit deutlich, 5 bis 8 Grad. Helles: 4,7 bis 5,4 Prozent, Bitterkeit mild bis moderat, 6 bis 8 Grad.",
@@ -240,35 +344,11 @@
     "template": "duell"
   },
   "/biervergleich/pils-oder-lager/": {
-    "src": "/grafik/biervergleich-pils-oder-lager.94f3248f.png",
+    "src": "/grafik/biervergleich-pils-oder-lager.93695920.png",
     "width": 1100,
     "height": 2010,
     "alt": "Pils und Lagerbier im Vergleich. Pils: 4,4 bis 5,2 Prozent, Bitterkeit deutlich, 5 bis 8 Grad. Lagerbier: 4,5 bis 5,5 Prozent, Bitterkeit mild bis deutlich, 5 bis 9 Grad.",
     "caption": "Pils und Lagerbier auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
-    "template": "duell"
-  },
-  "/biervergleich/lager-oder-helles/": {
-    "src": "/grafik/biervergleich-lager-oder-helles.cae1cdbd.png",
-    "width": 1100,
-    "height": 2010,
-    "alt": "Lagerbier und Helles im Vergleich. Lagerbier: 4,5 bis 5,5 Prozent, Bitterkeit mild bis deutlich, 5 bis 9 Grad. Helles: 4,7 bis 5,4 Prozent, Bitterkeit mild bis moderat, 6 bis 8 Grad.",
-    "caption": "Lagerbier und Helles auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
-    "template": "duell"
-  },
-  "/biervergleich/koelsch-oder-altbier/": {
-    "src": "/grafik/biervergleich-koelsch-oder-altbier.7adddd20.png",
-    "width": 1100,
-    "height": 2010,
-    "alt": "Kölsch und Altbier im Vergleich. Kölsch: 4,4 bis 5,2 Prozent, Bitterkeit moderat, 6 bis 8 Grad. Altbier: 4,3 bis 5,5 Prozent, Bitterkeit moderat bis deutlich, 7 bis 9 Grad.",
-    "caption": "Kölsch und Altbier auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
-    "template": "duell"
-  },
-  "/biervergleich/dunkelbier-oder-schwarzbier/": {
-    "src": "/grafik/biervergleich-dunkelbier-oder-schwarzbier.016e4fcb.png",
-    "width": 1100,
-    "height": 2010,
-    "alt": "Dunkelbier und Schwarzbier im Vergleich. Dunkelbier: 4,5 bis 5,6 Prozent, Bitterkeit mild bis moderat, 8 bis 10 Grad. Schwarzbier: 4,4 bis 5,4 Prozent, Bitterkeit mild bis moderat, 7 bis 10 Grad.",
-    "caption": "Dunkelbier und Schwarzbier auf denselben Skalen. Die Balken zeigen Spannen des Bierstils, nicht Werte einzelner Marken.",
     "template": "duell"
   },
   "/bierwissen/ibu-beim-bier/": {

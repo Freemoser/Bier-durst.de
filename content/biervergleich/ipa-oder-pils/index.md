@@ -19,7 +19,7 @@ article_id: 48
 page_type: comparison
 cluster: biervergleich
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: comparison
 review_cycle: 12 months
@@ -28,7 +28,7 @@ index: true
 
 # IPA oder Pils: Was ist der Unterschied?
 
-**Kurz gesagt:** IPA und Pale Ale und Pils unterscheiden sich vor allem bei Einordnung, Geschmack und regionaler Tradition. IPA und Pale Ale ist obergärige, hopfenbetonte Ale-Stile und schmeckt typischerweise hopfenaromatisch mit Zitrus, Tropenfrucht, Harz, Kräutern oder Steinfrucht; im Hintergrund oft leichte Malzsüße. Pils ist untergäriges Vollbier und wirkt eher schlank, trocken, spritzig und hopfenbetont; häufig mit kräuterigen oder fein würzigen Noten.
+**Kurz gesagt:** IPA und Pils sind beide hopfenbetont, aber auf verschiedene Weise — Aroma gegen Bittere, obergärig gegen untergärig. IPA und Pale Ale ist obergärige, hopfenbetonte Ale-Stile und schmeckt typischerweise hopfenaromatisch mit Zitrus, Tropenfrucht, Harz, Kräutern oder Steinfrucht; im Hintergrund oft leichte Malzsüße. Pils ist untergäriges Vollbier und wirkt eher schlank, trocken, spritzig und hopfenbetont; häufig mit kräuterigen oder fein würzigen Noten.
 
 ## IPA und Pale Ale und Pils im direkten Vergleich
 
@@ -44,40 +44,50 @@ index: true
 
 ## Was schmeckt herber?
 
-Bei der wahrgenommenen Bitterkeit kommt es nicht nur auf die Hopfenmenge an. Malzsüße, Kohlensäure, Alkohol und der Vergärungsgrad beeinflussen den Gesamteindruck. Typischerweise gilt: IPA und Pale Ale ist **moderat bis sehr kräftig**, während Pils **deutlich bis kräftig hopfenherb** wirkt.
+Das IPA, und mit Abstand: bis zu 70 IBU gegenüber höchstens 45 beim Pils. Dazu kommt Aromahopfen, der spät oder kalt zugegeben wird und Duft liefert, ohne die Bittere weiter zu treiben.
+
+Typischerweise gilt: IPA und Pale Ale ist **moderat bis sehr kräftig**, während Pils **deutlich bis kräftig hopfenherb** wirkt.
+
+- [IBU beim Bier](/bierwissen/ibu-beim-bier/)
 
 ## Was ist stärker?
 
-IPA und Pale Ale liegt typischerweise bei **Pale Ale häufig 4,4 bis 6,2 % vol, IPA oft 5,5 bis 7,5 % vol oder mehr**. Pils liegt meist bei **meist etwa 4,4 bis 5,2 % vol**. Die Bereiche können sich überschneiden. Der konkrete Alkoholgehalt auf dem Etikett ist deshalb aussagekräftiger als der Stilname allein.
+Pils bleibt bei **4,4 bis 5,2 % vol**, während IPA mit **5,5 bis 7,5 % vol oder mehr** weit darüber hinausgeht; Pale Ale liegt mit **4,5 bis 6,2 % vol** dazwischen. Der Abstand ist deutlich: 11 bis 18 °P Stammwürze gegenüber 11 bis 12,5 °P.
 
 ## Welches Bier passt besser zu welchem Essen?
 
 - **IPA und Pale Ale:** Burger, scharfes Essen, kräftiger Käse, Curry und Grillgerichte
 - **Pils:** Fisch, Meeresfrüchte, Geflügel, leichte Brotzeiten und nicht zu süße Snacks
 
-Zu fettreichen Speisen wirkt ein trockenes oder herberes Bier oft erfrischend. Malzige Biere passen dagegen gut zu gebratenen und karamellisierten Aromen.
+Beide schneiden durch Fett. Das IPA hält zusätzlich gegen kräftigen Käse stand, wo Pils untergeht — bei scharfem Essen verstärkt seine Bittere die Schärfe allerdings.
+
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Welches Bier sollte ich wählen?
 
-Wähle **IPA und Pale Ale**, wenn Du intensive Hopfenaromen und deutlichere Bitterkeit spannend findest.
-
-Wähle **Pils**, wenn Du gern ein trockenes, erfrischendes und deutlich hopfenbetontes Bier trinkst.
+Pils, wenn die Bittere berechenbar bleiben soll. IPA, wenn Hopfenduft wichtiger ist als Zurückhaltung — und das Abfülldatum frisch.
 
 ## Häufige Fragen
 
-### Gehören IPA und Pale Ale und Pils zur gleichen Bierfamilie?
+### Ist ein IPA ein hopfenstarkes Pils?
 
-IPA und Pale Ale wird als obergärige, hopfenbetonte Ale-Stile eingeordnet. Pils ist untergäriges Vollbier. Ob beide zur gleichen großen Familie gehören, hängt vor allem von der Gärungsart und davon ab, ob einer der Begriffe ein Oberbegriff ist.
+Nein. IPA und Pale Ale sind obergärige Ales, Pils ist ein untergäriges Lagerbier.
 
-### Welches Bier hat mehr Kalorien?
+### Hat ein IPA mehr Kalorien als ein Pils?
 
-Das lässt sich nicht sicher allein am Stil erkennen. Alkohol und Restextrakt sind die wichtigsten Faktoren. Bei ähnlichem Alkoholgehalt liegen die Werte häufig nah beieinander.
+Das IPA. Höhere Stammwürze bedeutet mehr Alkohol und mehr Restextrakt, und beides zählt.
 
-### Welches Bier ist für Einsteiger leichter?
+- [Wie viele Kalorien hat Bier?](/bierwissen/wie-viele-kalorien-hat-bier/)
 
-### Kann man beide Biere aus demselben Glas trinken?
+### Welches ist für Einsteiger zugänglicher?
 
-Ja. Für den Alltag reicht ein sauberer Willi-Becher. Stiltypische Gläser können Aromen und Schaum aber besser präsentieren.
+Pils. Es ist vertrauter und bleibt in der Bittere berechenbar; ein kaltgehopftes IPA ist für viele der größere Sprung.
+
+### Reicht ein Glas für beide?
+
+Möglich, aber schade ums IPA. Seine Hopfenöle verfliegen im geraden Glas, während die Pilstulpe genau dafür gebaut ist.
+
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
 
 ## Mehr erfahren
 

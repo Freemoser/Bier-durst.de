@@ -18,7 +18,7 @@ article_id: 37
 page_type: comparison
 cluster: biervergleich
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: comparison
 review_cycle: 12 months
@@ -27,7 +27,7 @@ index: true
 
 # Hefeweizen oder Kristallweizen: der Unterschied
 
-**Kurz gesagt:** Hefeweizen und Kristallweizen unterscheiden sich vor allem bei Einordnung, Geschmack und regionaler Tradition. Hefeweizen ist naturtrübes, obergäriges Weizenbier und schmeckt typischerweise fruchtig, hefig und spritzig; typische Eindrücke sind Banane, Nelke, Vanille oder Zitrus. Kristallweizen ist filtriertes, obergäriges Weizenbier und wirkt eher spritzig, klar und fruchtig, aber meist weniger hefig und cremig als Hefeweizen.
+**Kurz gesagt:** Hefeweizen und Kristallweizen sind dasselbe Bier — getrennt erst nach der Gärung, durch die Filtration. Hefeweizen ist naturtrübes, obergäriges Weizenbier und schmeckt typischerweise fruchtig, hefig und spritzig; typische Eindrücke sind Banane, Nelke, Vanille oder Zitrus. Kristallweizen ist filtriertes, obergäriges Weizenbier und wirkt eher spritzig, klar und fruchtig, aber meist weniger hefig und cremig als Hefeweizen.
 
 ## Hefeweizen und Kristallweizen im direkten Vergleich
 
@@ -43,40 +43,50 @@ index: true
 
 ## Was schmeckt herber?
 
-Bei der wahrgenommenen Bitterkeit kommt es nicht nur auf die Hopfenmenge an. Malzsüße, Kohlensäure, Alkohol und der Vergärungsgrad beeinflussen den Gesamteindruck. Typischerweise gilt: Hefeweizen ist **niedrig**, während Kristallweizen **niedrig** wirkt.
+Hier gibt es keinen Unterschied: Beide liegen bei 8 bis 15 IBU, weil es dasselbe Bier ist. Getrennt werden sie erst nach der Gärung.
+
+Typischerweise gilt: Hefeweizen ist **niedrig**, während Kristallweizen **niedrig** wirkt.
+
+- [IBU beim Bier](/bierwissen/ibu-beim-bier/)
 
 ## Was ist stärker?
 
-Hefeweizen liegt typischerweise bei **meist etwa 4,3 bis 5,6 % vol**. Kristallweizen liegt meist bei **meist etwa 4,3 bis 5,6 % vol**. Die Bereiche können sich überschneiden. Der konkrete Alkoholgehalt auf dem Etikett ist deshalb aussagekräftiger als der Stilname allein.
+Beide stehen bei **4,3 bis 5,6 % vol**, denn es ist dasselbe Bier. Keines. Kristallweizen ist gefiltertes Hefeweizen und hat denselben Alkoholgehalt wie das Bier, aus dem es stammt.
 
 ## Welches Bier passt besser zu welchem Essen?
 
 - **Hefeweizen:** Weißwurst, Geflügel, Salate, Fisch und milder Käse
 - **Kristallweizen:** Meeresfrüchte, Fisch, Geflügel und leichte Vorspeisen
 
-Zu fettreichen Speisen wirkt ein trockenes oder herberes Bier oft erfrischend. Malzige Biere passen dagegen gut zu gebratenen und karamellisierten Aromen.
+Der Unterschied liegt im Körper, nicht im Aroma. Hefeweizens Cremigkeit trägt kräftigere Speisen, Kristallweizen bleibt schlank genug für zarte.
+
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Welches Bier sollte ich wählen?
 
-Wähle **Hefeweizen**, wenn Du ein aromatisches, naturtrübes Bier mit viel Kohlensäure und wenig Bittere bevorzugst.
-
-Wähle **Kristallweizen**, wenn Du die Fruchtigkeit und Spritzigkeit eines Weizenbiers magst, aber ein klares und weniger hefiges Bier bevorzugst.
+Hefeweizen für den vollen, cremigen Körper. Kristallweizen, wenn dieselben Fruchtnoten schlanker und klarer kommen sollen.
 
 ## Häufige Fragen
 
-### Gehören Hefeweizen und Kristallweizen zur gleichen Bierfamilie?
+### Sind Hefeweizen und Kristallweizen derselbe Stil?
 
-Hefeweizen wird als naturtrübes, obergäriges Weizenbier eingeordnet. Kristallweizen ist filtriertes, obergäriges Weizenbier. Ob beide zur gleichen großen Familie gehören, hängt vor allem von der Gärungsart und davon ab, ob einer der Begriffe ein Oberbegriff ist.
+Ja, es ist derselbe Stil. Der einzige Unterschied entsteht in der Filtration nach der Gärung.
 
-### Welches Bier hat mehr Kalorien?
+### Hat Kristallweizen weniger Kalorien?
 
-Das lässt sich nicht sicher allein am Stil erkennen. Alkohol und Restextrakt sind die wichtigsten Faktoren. Bei ähnlichem Alkoholgehalt liegen die Werte häufig nah beieinander.
+Praktisch gleich. Die Filtration entfernt Hefe und Eiweiß, nicht Alkohol oder Restzucker.
 
-### Welches Bier ist für Einsteiger leichter?
+- [Wie viele Kalorien hat Bier?](/bierwissen/wie-viele-kalorien-hat-bier/)
 
-### Kann man beide Biere aus demselben Glas trinken?
+### Welches ist das leichtere für den Anfang?
 
-Ja. Für den Alltag reicht ein sauberer Willi-Becher. Stiltypische Gläser können Aromen und Schaum aber besser präsentieren.
+Kristallweizen. Ohne Hefe wirkt es klarer und weniger ungewohnt; die cremige Trübung des Hefeweizens ist Geschmackssache.
+
+### Brauchen sie verschiedene Gläser?
+
+Ja, beide gehören ins hohe Weizenbierglas — die Schaumkrone fällt bei beiden gleich üppig aus.
+
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
 
 ## Mehr erfahren
 

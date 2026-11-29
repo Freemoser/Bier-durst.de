@@ -101,7 +101,19 @@ function styleFigures() {
 }
 
 // ------------------------------------------------------------- Biervergleich
-const DUEL_PAGES = ['pils-oder-helles', 'pils-oder-lager', 'lager-oder-helles', 'koelsch-oder-altbier', 'dunkelbier-oder-schwarzbier'];
+// Diese Seiten haben weiter unten eine eigene, von Hand gebaute Grafik. Wuerde
+// der Duell-Katalog sie ebenfalls erzeugen, truege dieselbe Seite zwei
+// Eintraege, und der spaetere ueberschriebe den frueheren stillschweigend.
+const EIGENE_GRAFIK = new Set(['alkoholfrei-oder-null-komma-null', 'radler-oder-alsterwasser']);
+
+// Wie bei den Sortenseiten aus dem Ordner gelesen statt von Hand gepflegt:
+// Auch hier stand eine Liste mit genau den damals veroeffentlichten Seiten,
+// und die dreizehn neuen waeren ohne Grafik live gegangen. duelProfile()
+// ueberspringt, was keine zweispaltige Vergleichstabelle hat.
+const DUEL_PAGES = readdirSync('content/biervergleich', { withFileTypes: true })
+  .filter((entry) => entry.isDirectory() && !EIGENE_GRAFIK.has(entry.name))
+  .map((entry) => entry.name)
+  .sort();
 
 function duelFigures() {
   const out = [];
@@ -112,10 +124,47 @@ function duelFigures() {
     const prep = (side) => ({ ...side, colorRange: colorRangeFromWords(side.colorWords) });
     const left = prep(duel.left);
     const right = prep(duel.right);
+    // Eine Vergleichsgrafik lohnt nur, wenn es etwas zu vergleichen gibt.
+    // /biervergleich/porter-oder-stout/ fuehrt weder Bitterkeit noch
+    // Trinktemperatur in seiner Tabelle; dort haetten zwei der drei Balken
+    // "ohne Angabe" getragen.
+    const vollstaendig = ['alcohol', 'bitterness', 'temperature']
+      .filter((feld) => left[feld] && right[feld]).length;
+    if (vollstaendig < 3) continue;
+    // Die Achsen standen fest auf 3,5 bis 6,5 % und 2 bis 14 °C. Fuer die
+    // damals fuenf Vergleichsseiten passte das; Bockbier gegen Doppelbock
+    // reicht aber bis 10 % vol, und dort waere der Balken aus dem Bild
+    // gelaufen. Jetzt richtet sich die Achse nach den Werten des Paares.
+    // Der Schritt wird aus einer Liste runder Werte gewaehlt, damit an der
+    // Achse 7 und 8 stehen und nicht 7,2 und 8,8.
+    const achse = (spannen, puffer, schritte) => {
+      const werte = spannen.filter(Boolean);
+      if (!werte.length) return { min: 0, max: 10, ticks: [0, 5, 10] };
+      const unten = Math.min(...werte.map((s) => s[0])) - puffer;
+      const oben = Math.max(...werte.map((s) => s[1])) + puffer;
+      for (const schritt of schritte) {
+        const lo = Math.floor(unten / schritt) * schritt;
+        const hi = Math.ceil(oben / schritt) * schritt;
+        const n = Math.round((hi - lo) / schritt);
+        if (n >= 3 && n <= 6) {
+          return {
+            min: lo,
+            max: hi,
+            ticks: Array.from({ length: n + 1 }, (_, i) => Math.round((lo + i * schritt) * 10) / 10)
+          };
+        }
+      }
+      const lo = Math.floor(unten);
+      const hi = Math.ceil(oben);
+      return { min: lo, max: hi, ticks: [lo, Math.round((lo + hi) / 2), hi] };
+    };
+    const alkoholAchse = achse([left.alcohol, right.alcohol], 0.4, [0.5, 1, 2]);
+    const tempAchse = achse([left.temperature, right.temperature], 1, [1, 2, 5]);
+
     const metrics = [
       {
         label: 'Alkoholgehalt in Prozent',
-        min: 3.5, max: 6.5, ticks: [3.5, 4.5, 5.5, 6.5], suffix: ' %',
+        ...alkoholAchse, suffix: ' %',
         values: [left, right].map((side) => ({ range: side.alcohol, label: side.alcohol ? `${pct(side.alcohol[0], side.alcohol[1])} vol` : 'ohne Angabe' }))
       },
       {
@@ -125,7 +174,7 @@ function duelFigures() {
       },
       {
         label: 'Trinktemperatur in Grad',
-        min: 2, max: 14, ticks: [2, 6, 10, 14], suffix: ' °',
+        ...tempAchse, suffix: ' °',
         values: [left, right].map((side) => ({ range: side.temperature, label: side.temperature ? `${dec(side.temperature[0])} bis ${dec(side.temperature[1])} °C` : 'ohne Angabe' }))
       }
     ];

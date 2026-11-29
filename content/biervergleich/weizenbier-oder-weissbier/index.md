@@ -18,7 +18,7 @@ article_id: 36
 page_type: comparison
 cluster: biervergleich
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: comparison
 review_cycle: 12 months
@@ -47,11 +47,6 @@ Typische Aromen erinnern an Banane, Nelke, Zitrus, Vanille oder reife Früchte. 
 ## Gibt es regionale Unterschiede?
 
 In Bayern steht auf Flaschen und Speisekarten sehr oft „Weißbier“. In Nord- und Westdeutschland ist „Weizen“ oder „Weizenbier“ üblicher. Die Wortwahl allein sagt jedoch nichts über Qualität, Farbe oder Alkoholgehalt aus.
-
-
-## Warum es zwei Wörter gibt
-
-In Bayern und Teilen Süddeutschlands ist „Weißbier“ die traditionelle Bezeichnung. In anderen Regionen wird häufiger „Weizenbier“ gesagt. Beide Begriffe beschreiben im normalen Sprachgebrauch dieselbe Bierfamilie. „Kristallweizen“, „Hefeweizen“ und „dunkles Weizen“ sind Unterarten.
 
 ## Häufige Fragen
 

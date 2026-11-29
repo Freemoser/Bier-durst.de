@@ -28,7 +28,7 @@ index: true
 
 # Pils oder Helles: Was ist der Unterschied?
 
-**Kurz gesagt:** Pils und Helles unterscheiden sich vor allem bei Einordnung, Geschmack und regionaler Tradition. Pils ist untergäriges Vollbier und schmeckt typischerweise schlank, trocken, spritzig und hopfenbetont; häufig mit kräuterigen oder fein würzigen Noten. Helles ist untergäriges helles Lagerbier und wirkt eher weich, rund und ausgewogen mit einer leichten Malzsüße und zurückhaltender Hopfenbittere.
+**Kurz gesagt:** Pils und Helles unterscheiden sich fast ausschließlich in der Hopfengabe — in der Farbe kaum. Pils ist untergäriges Vollbier und schmeckt typischerweise schlank, trocken, spritzig und hopfenbetont; häufig mit kräuterigen oder fein würzigen Noten. Helles ist untergäriges helles Lagerbier und wirkt eher weich, rund und ausgewogen mit einer leichten Malzsüße und zurückhaltender Hopfenbittere.
 
 ## Pils und Helles im direkten Vergleich
 
@@ -44,42 +44,50 @@ index: true
 
 ## Was schmeckt herber?
 
-Bei der wahrgenommenen Bitterkeit kommt es nicht nur auf die Hopfenmenge an. Malzsüße, Kohlensäure, Alkohol und der Vergärungsgrad beeinflussen den Gesamteindruck. Typischerweise gilt: Pils ist **deutlich bis kräftig hopfenherb**, während Helles **mild bis moderat** wirkt.
+Pils, und darin liegt der ganze Unterschied: 25 bis 45 IBU gegenüber 16 bis 22 beim Hellen. In der Farbe sind beide mit 4 bis 12 EBC kaum zu trennen.
+
+Typischerweise gilt: Pils ist **deutlich bis kräftig hopfenherb**, während Helles **mild bis moderat** wirkt.
+
+- [IBU beim Bier](/bierwissen/ibu-beim-bier/)
 
 ## Was ist stärker?
 
-Pils liegt typischerweise bei **meist etwa 4,4 bis 5,2 % vol**. Helles liegt meist bei **meist etwa 4,7 bis 5,4 % vol**. Die Bereiche können sich überschneiden. Der konkrete Alkoholgehalt auf dem Etikett ist deshalb aussagekräftiger als der Stilname allein.
+Helles liegt mit **4,7 bis 5,4 % vol** knapp über Pils mit **4,4 bis 5,2 % vol**. Der Unterschied ist minimal und praktisch bedeutungslos — beide sind Alltagsbiere derselben Stärke.
 
 ## Welches Bier passt besser zu welchem Essen?
 
 - **Pils:** Fisch, Meeresfrüchte, Geflügel, leichte Brotzeiten und nicht zu süße Snacks
 - **Helles:** Brotzeit, Hendl, mildem Käse, Geflügel, Brezn und vielen Alltagsgerichten
 
-Zu fettreichen Speisen wirkt ein trockenes oder herberes Bier oft erfrischend. Malzige Biere passen dagegen gut zu gebratenen und karamellisierten Aromen.
+Pils räumt über die Bittere auf und passt zu Fettigem. Helles drängt sich nicht vor und ist die Wahl, wenn das Essen die Hauptrolle spielen soll.
+
+- [Wie Bier und Essen zusammenfinden](/bierwissen/bier-und-essen/)
 
 ## Welches Bier sollte ich wählen?
 
-Wähle **Pils**, wenn Du gern ein trockenes, erfrischendes und deutlich hopfenbetontes Bier trinkst.
-
-Wähle **Helles**, wenn Du ein mildes, rundes und sehr zugängliches Bier ohne starke Bittere bevorzugst.
+Helles, wenn das Bier zurücktreten soll. Pils, wenn es die Hauptrolle spielen darf.
 
 ## Häufige Fragen
 
-### Gehören Pils und Helles zur gleichen Bierfamilie?
+### Sind Pils und Helles derselbe Bierstil?
 
-Pils wird als untergäriges Vollbier eingeordnet. Helles ist untergäriges helles Lagerbier. Ob beide zur gleichen großen Familie gehören, hängt vor allem von der Gärungsart und davon ab, ob einer der Begriffe ein Oberbegriff ist.
+Ja, beide sind helle untergärige Lagerbiere. Getrennt werden sie allein durch die Hopfengabe.
 
-### Welches Bier hat mehr Kalorien?
+### Welches hat mehr Kalorien?
 
-Das lässt sich nicht sicher allein am Stil erkennen. Alkohol und Restextrakt sind die wichtigsten Faktoren. Bei ähnlichem Alkoholgehalt liegen die Werte häufig nah beieinander.
+Helles knapp. Die etwas höhere Stammwürze von 11 bis 13 °P gegenüber 11 bis 12,5 °P macht den kleinen Unterschied.
 
-### Welches Bier ist für Einsteiger leichter?
+- [Wie viele Kalorien hat Bier?](/bierwissen/wie-viele-kalorien-hat-bier/)
 
-Meist Helles. Es wirkt mild bis moderat, weich und rund, mit leichter Malzsüße und zurückhaltender Hopfenbittere. Pils ist dagegen deutlich bis kräftig hopfenherb und damit geschmacklich fordernder. Der Alkoholgehalt unterscheidet sich kaum — „leichter" bezieht sich hier allein auf den Geschmack, nicht auf die Stärke. Wie herb ein Bier wahrgenommen wird, ist am Ende individuell.
+### Welches trinkt man als Erstes?
 
-### Kann man beide Biere aus demselben Glas trinken?
+Helles, eindeutig. Es ist das übliche erste Bier für alle, denen Pils zu herb ist.
 
-Ja. Für den Alltag reicht ein sauberer Willi-Becher. Stiltypische Gläser können Aromen und Schaum aber besser präsentieren.
+### Braucht Pils wirklich die Tulpe?
+
+Ja. Die Pilstulpe hält den Schaum länger, was bei einem bitteren Bier mehr ausmacht als beim Hellen.
+
+- [Welches Bierglas passt](/bierwissen/welches-bierglas/)
 
 ## Mehr erfahren
 

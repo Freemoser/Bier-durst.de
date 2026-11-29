@@ -16,7 +16,12 @@
 
 import { readdir, readFile } from 'node:fs/promises';
 
-const ORDNER = 'content/biersorten';
+// Beide Seitentypen entstanden aus derselben Vorlage und zeigten dasselbe
+// Bild: die Sortenseiten mit 49 Prozent gleichem Text, die Vergleichsseiten
+// mit 45 Prozent. Geprueft werden sie getrennt -- ein Satz auf allen
+// Sortenseiten ist ein Muster, derselbe Satz auf einer Sorten- und einer
+// Vergleichsseite kann ein berechtigter Querverweis sein.
+const ORDNER = ['content/biersorten', 'content/biervergleich'];
 
 // Ab wie vielen Seiten ein Satz als Vorlage gilt. Drei Seiten koennen
 // zufaellig denselben kurzen Satz treffen; ab der vierten ist es ein Muster.
@@ -42,13 +47,18 @@ function koerper(raw) {
 /** Ein Listenpunkt, der nur aus einem Link besteht, traegt keinen Satz. */
 const nurLink = (zeile) => /^\s*[-*+]\s*\[[^\]]+\]\([^)]*\)\s*:?\s*$/.test(zeile);
 
+// "- **Pils:** Fisch, Meeresfruechte, Gefluegel" ist eine Tabellenzeile in
+// Listenform, kein Satz. Dass dieselbe Speiseliste auf jeder Vergleichsseite
+// steht, auf der Pils vorkommt, ist richtig so -- es ist Pils' Liste.
+const datenzeile = (zeile) => /^\s*[-*+]\s*\*\*[^*]+:\*\*/.test(zeile);
+
 function saetze(text) {
   const out = [];
   for (const block of text.split(/\n{2,}/)) {
     const b = block.trim();
     if (!b || /^#{1,6}\s/.test(b)) continue;
     for (const zeile of b.split('\n')) {
-      if (nurLink(zeile)) continue;
+      if (nurLink(zeile) || datenzeile(zeile)) continue;
       const sauber = zeile
         .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
         .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
@@ -85,22 +95,28 @@ try {
   /* Der Pruefer laeuft auch ohne die Datei, dann nur mit den Slug-Teilen. */
 }
 
-const ordner = (await readdir(ORDNER, { withFileTypes: true }))
-  .filter((d) => d.isDirectory())
-  .map((d) => d.name);
+const dateien = [];
+for (const dir of ORDNER) {
+  for (const eintrag of await readdir(dir, { withFileTypes: true })) {
+    if (eintrag.isDirectory()) dateien.push({ dir, slug: eintrag.name });
+  }
+}
 
 const seiten = [];
-for (const slug of ordner) {
+for (const { dir, slug } of dateien) {
   let raw;
   try {
-    raw = await readFile(`${ORDNER}/${slug}/index.md`, 'utf8');
+    raw = await readFile(`${dir}/${slug}/index.md`, 'utf8');
   } catch {
     continue;
   }
   // Alles, was diesen Stil benennt: Slug-Teile und die Namen aus den Daten.
+  // Bei einer Vergleichsseite sind das die Namen beider verglichener Stile.
   const kennungen = [
     ...slug.split('-'),
-    ...stile.filter((s) => s.page === slug).flatMap((s) => [s.name, s.slug].filter(Boolean))
+    ...stile
+      .filter((s) => s.page === slug || slug.includes(s.page ?? '\u0000'))
+      .flatMap((s) => [s.name, s.slug].filter(Boolean))
   ]
     .map((k) => String(k).toLowerCase())
     .filter((k) => k.length >= 4 && !FUELLWORTER.has(k))
@@ -116,6 +132,7 @@ for (const slug of ordner) {
   const fragen = [...faqTeil.matchAll(/^### (.+)$/gm)].map((m) => m[1].trim());
 
   seiten.push({
+    dir,
     slug,
     saetze: liste,
     norm: liste.map((s) => normalisieren(s, kennungen)),
@@ -124,12 +141,13 @@ for (const slug of ordner) {
   });
 }
 
-// Je Satzgeruest: auf welchen Seiten steht es?
+// Je Satzgeruest: auf welchen Seiten desselben Ordners steht es?
 const vorkommen = new Map();
 for (const seite of seiten) {
   for (const n of new Set(seite.norm)) {
-    if (!vorkommen.has(n)) vorkommen.set(n, []);
-    vorkommen.get(n).push(seite.slug);
+    const schluessel = `${seite.dir}\u0000${n}`;
+    if (!vorkommen.has(schluessel)) vorkommen.set(schluessel, []);
+    vorkommen.get(schluessel).push(seite.slug);
   }
 }
 
@@ -137,8 +155,9 @@ const vorlagen = [...vorkommen.entries()]
   .filter(([, s]) => s.length > GRENZE)
   .sort((a, b) => b[1].length - a[1].length);
 
-const beispiel = (norm) => {
-  const s = seiten.find((p) => p.norm.includes(norm));
+const beispiel = (schluessel) => {
+  const [dir, norm] = schluessel.split('\u0000');
+  const s = seiten.find((p) => p.dir === dir && p.norm.includes(norm));
   return s.saetze[s.norm.indexOf(norm)];
 };
 
@@ -150,16 +169,18 @@ const FRAGEN_GRENZE = 4;
 const fragenVorkommen = new Map();
 for (const seite of seiten) {
   for (const n of new Set(seite.fragenNorm)) {
-    if (!fragenVorkommen.has(n)) fragenVorkommen.set(n, []);
-    fragenVorkommen.get(n).push(seite.slug);
+    const schluessel = `${seite.dir}\u0000${n}`;
+    if (!fragenVorkommen.has(schluessel)) fragenVorkommen.set(schluessel, []);
+    fragenVorkommen.get(schluessel).push(seite.slug);
   }
 }
 const fragenVorlagen = [...fragenVorkommen.entries()]
   .filter(([, s]) => s.length > FRAGEN_GRENZE)
   .sort((a, b) => b[1].length - a[1].length);
 
-const frageBeispiel = (norm) => {
-  const s = seiten.find((p) => p.fragenNorm.includes(norm));
+const frageBeispiel = (schluessel) => {
+  const [dir, norm] = schluessel.split('\u0000');
+  const s = seiten.find((p) => p.dir === dir && p.fragenNorm.includes(norm));
   return s.fragen[s.fragenNorm.indexOf(norm)];
 };
 
@@ -188,7 +209,7 @@ const fragenGerueste = new Set(seiten.flatMap((s) => s.fragenNorm)).size;
 
 if (!vorlagen.length && !fragenVorlagen.length) {
   console.log(
-    `Textbausteine: keine. Kein Satz steht auf mehr als ${GRENZE} der ${seiten.length} Sortenseiten.`
+    `Textbausteine: keine. Kein Satz steht auf mehr als ${GRENZE} der ${seiten.length} Sorten- und Vergleichsseiten.`
   );
   console.log(
     `FAQ-Fragen: ${fragenGesamt} auf ${seiten.length} Seiten, ${fragenGerueste} verschieden formuliert.`
@@ -198,7 +219,7 @@ if (!vorlagen.length && !fragenVorlagen.length) {
 
 if (vorlagen.length) {
   console.error(
-    `\nTextbausteine auf den Sortenseiten: ${vorlagen.length} Satz/Saetze stehen auf mehr als ${GRENZE} von ${seiten.length} Seiten.\n`
+    `\nTextbausteine: ${vorlagen.length} Satz/Saetze stehen auf mehr als ${GRENZE} Seiten desselben Typs.\n`
   );
   for (const [norm, slugs] of vorlagen) {
     console.error(`  ${String(slugs.length).padStart(2)} Seiten: "${beispiel(norm).slice(0, 120)}"`);
@@ -221,7 +242,7 @@ if (fragenVorlagen.length) {
 }
 
 console.error(
-  'Ein Satz, der auf vielen Sortenseiten gleich steht, gehoert auf eine eigene Seite,\n' +
-    'die von den Sortenseiten verlinkt wird -- nicht als Kopie auf jede davon.\n'
+  'Ein Satz, der auf vielen gleichartigen Seiten steht, gehoert auf eine eigene Seite,\n' +
+    'die von ihnen verlinkt wird -- nicht als Kopie auf jede davon.\n'
 );
 process.exit(1);

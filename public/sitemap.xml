@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bierdurst.org/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/bestenlisten/</loc>
@@ -181,16 +181,60 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://bierdurst.org/biervergleich/altbier-oder-pils/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/biervergleich/bockbier-oder-doppelbock/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/biervergleich/bockbier-oder-weizenbock/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://bierdurst.org/biervergleich/dunkelbier-oder-schwarzbier/</loc>
     <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/biervergleich/hefeweizen-oder-kristallweizen/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/biervergleich/helles-oder-export/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/biervergleich/helles-oder-weizenbier/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/biervergleich/ipa-oder-pils/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/biervergleich/kellerbier-oder-zwickelbier/</loc>
+    <lastmod>2026-11-17</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/koelsch-oder-altbier/</loc>
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
+    <loc>https://bierdurst.org/biervergleich/koelsch-oder-pils/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
     <loc>https://bierdurst.org/biervergleich/lager-oder-helles/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-11-25</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/biervergleich/maerzen-oder-festbier/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/biervergleich/pils-oder-export/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/pils-oder-helles/</loc>
@@ -201,8 +245,16 @@
     <lastmod>2026-11-28</lastmod>
   </url>
   <url>
+    <loc>https://bierdurst.org/biervergleich/porter-oder-stout/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
     <loc>https://bierdurst.org/biervergleich/radler-oder-alsterwasser/</loc>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/biervergleich/weizenbier-oder-weissbier/</loc>
+    <lastmod>2026-08-23</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/bierwissen/</loc>
@@ -278,7 +330,7 @@
   </url>
   <url>
     <loc>https://bierdurst.org/bierwissen/wie-viel-alkohol-hat-bier/</loc>
-    <lastmod>2026-08-23</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/bierwissen/wie-viel-bier-pro-person/</loc>
