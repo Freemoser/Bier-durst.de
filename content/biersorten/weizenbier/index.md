@@ -42,6 +42,17 @@ index: true
 | Passendes Glas | hohes, geschwungenes Weizenbierglas |
 | Region | besonders stark mit Bayern verbunden; heute in ganz Deutschland und international verbreitet |
 
+## Heißt Weißbier dasselbe wie Weizenbier?
+
+Ja. Im deutschen Sprachgebrauch meinen beide Wörter denselben Bierstil. „Weißbier“ ist vor allem in Bayern gebräuchlich, in Nord- und Westdeutschland wird häufiger „Weizen“ oder „Weizenbier“ gesagt. Der Name verweist nicht auf die Farbe: Ein Weißbier kann hell, bernsteinfarben oder dunkel sein.
+
+Innerhalb des Stils gibt es mehrere Varianten:
+
+- [Hefeweizen](/biersorten/hefeweizen/): bleibt naturtrüb und enthält noch Hefe.
+- [Kristallweizen](/biersorten/kristallweizen/): wird filtriert und ist klar.
+- [Dunkles Weizenbier](/biersorten/dunkles-weizenbier/): malziger und karamelliger.
+- [Weizenbock](/biersorten/weizenbock/): stärker und kräftiger.
+
 ## Wie schmeckt Weizenbier?
 
 Spritzig und fruchtig, häufig mit Aromen von Banane, Nelke, Zitrus oder reifem Obst. Ob ein konkretes Bier eher trocken oder süß, leicht oder vollmundig wirkt, hängt von Malz, Hopfen, Hefe, Wasser und Vergärung ab. Auch Frische, Lagerung und Trinktemperatur verändern den Eindruck deutlich.

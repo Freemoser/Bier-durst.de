@@ -5,22 +5,70 @@ import { unified } from '@astrojs/markdown-remark';
 const manifest = JSON.parse(readFileSync(new URL('./data/url-manifest.json', import.meta.url), 'utf8'));
 const published = new Set(manifest.filter((page) => page.launch_status === 'publish').map((page) => page.slug));
 
+// Links auf noch nicht freigeschaltete Seiten.
+//
+// Vorher zeigten sie auf den Bereichs-Hub. Das las sich wie ein Ziel, war
+// aber keins: Auf /biersorten/weizenbier/ trugen vier Eintraege der Liste
+// "Passende Artikel" vier verschiedene Namen und fuehrten alle auf
+// /biersorten/. Ueber die ganze Seite waren es 55 solcher Links auf 24
+// Seiten. Jetzt verschwindet der Link: Steht er allein in einem
+// Listenpunkt, faellt der Punkt weg, und mit der leeren Liste auch ihre
+// Ueberschrift. Steht er im Fliesstext, bleibt der Text ohne Verweis.
 function launchLinksOnly() {
-  return (tree) => {
+  const istTot = (href) => {
+    if (typeof href !== 'string' || !href.startsWith('/') || href.startsWith('//')) return false;
+    const path = href.split('#')[0].split('?')[0];
+    return Boolean(path) && !published.has(path) && !path.includes('.');
+  };
+  const textOf = (node) => node.type === 'text' ? node.value : (node.children ?? []).map(textOf).join('');
+  const inhalt = (node) => (node.children ?? []).filter((k) => k.type === 'element' || (k.type === 'text' && k.value.trim()));
+  const jeder = (tree, fn) => {
     const walk = (node) => {
-      if (node?.type === 'element' && node.tagName === 'a') {
-        const href = node.properties?.href;
-        if (typeof href === 'string' && href.startsWith('/') && !href.startsWith('//')) {
-          const path = href.split('#')[0].split('?')[0];
-          if (path && !published.has(path) && !path.includes('.')) {
-            const section = `/${path.split('/').filter(Boolean)[0]}/`;
-            node.properties.href = published.has(section) ? section : '/';
-          }
-        }
-      }
-      if (Array.isArray(node?.children)) node.children.forEach(walk);
+      if (!Array.isArray(node?.children)) return;
+      fn(node);
+      node.children.forEach(walk);
     };
     walk(tree);
+  };
+
+  return (tree) => {
+    // Erstens: Listenpunkte, die nur aus einem toten Link bestehen, fallen
+    // ganz weg. Das muss vor dem Entlinken geschehen -- sonst steht dort kein
+    // Link mehr, an dem man es erkennen koennte.
+    jeder(tree, (node) => {
+      if (node.type !== 'element' || !['ul', 'ol'].includes(node.tagName)) return;
+      node.children = node.children.filter((kind) => {
+        if (kind.type !== 'element' || kind.tagName !== 'li') return true;
+        const k = inhalt(kind);
+        return !(k.length === 1 && k[0].tagName === 'a' && istTot(k[0].properties?.href));
+      });
+    });
+
+    // Zweitens: Was im Fliesstext uebrig bleibt, verliert den Verweis und
+    // behaelt den Text.
+    jeder(tree, (node) => {
+      node.children = node.children.map((kind) =>
+        kind.type === 'element' && kind.tagName === 'a' && istTot(kind.properties?.href)
+          ? { type: 'text', value: textOf(kind) }
+          : kind);
+    });
+
+    // Drittens: Eine dabei leer gewordene Liste und die Ueberschrift
+    // unmittelbar davor verschwinden mit.
+    jeder(tree, (node) => {
+      const raus = new Set();
+      node.children.forEach((kind, index) => {
+        if (kind.type !== 'element' || !['ul', 'ol'].includes(kind.tagName) || inhalt(kind).length) return;
+        raus.add(index);
+        for (let davor = index - 1; davor >= 0; davor -= 1) {
+          const vorher = node.children[davor];
+          if (vorher.type === 'text' && !vorher.value.trim()) { raus.add(davor); continue; }
+          if (vorher.type === 'element' && /^h[1-6]$/.test(vorher.tagName)) raus.add(davor);
+          break;
+        }
+      });
+      if (raus.size) node.children = node.children.filter((_, index) => !raus.has(index));
+    });
   };
 }
 
