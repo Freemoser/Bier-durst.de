@@ -20,7 +20,7 @@ article_id: 5
 page_type: article
 cluster: biersorten
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: informational
 review_cycle: 18 months
@@ -29,7 +29,7 @@ index: true
 
 # Was ist Exportbier?
 
-**Kurz gesagt:** Exportbier ist untergäriges Vollbier. Typisch sind goldgelb bis bernsteinfarben, typisch etwa 4,8 bis 6,0 % vol und ein Geschmacksbild, das sich als würzig, rund und malzbetont mit angenehmer Süße und zurückhaltender Hopfennote beschreiben lässt.
+**Kurz gesagt:** Exportbier ist untergäriges Vollbier. Typisch sind goldgelb bis bernsteinfarben, typisch etwa 4,8 bis 6 % vol und ein Geschmacksbild, das sich als würzig, rund und malzbetont mit angenehmer Süße und zurückhaltender Hopfennote beschreiben lässt.
 
 ## Exportbier im Überblick
 
@@ -37,7 +37,7 @@ index: true
 |---|---|
 | Einordnung | untergäriges Vollbier |
 | Farbe | goldgelb bis bernsteinfarben |
-| Alkohol | typisch etwa 4,8 bis 6,0 % vol |
+| Alkohol | typisch etwa 4,8 bis 6 % vol |
 | Bitterkeit | dezent bis moderat |
 | Trinktemperatur | etwa 7 °C |
 | Passendes Glas | Willi-Becher oder Seidel |
@@ -83,7 +83,7 @@ Rund 7 °C treffen es. Das Dortmunder Vorbild entstand mit hartem, sulfatreichem
 
 ### Ist Export stärker als Pils?
 
-Ja, spürbar: 4,8 bis 6,0 % vol gegenüber 4,4 bis 5,2 % beim Pils. Das folgt direkt aus der höheren Stammwürze.
+Ja, spürbar: 4,8 bis 6 % vol gegenüber 4,4 bis 5,2 % beim Pils. Das folgt direkt aus der höheren Stammwürze.
 
 ### Ist Export herber als ein Helles?
 

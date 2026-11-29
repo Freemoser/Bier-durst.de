@@ -53,12 +53,19 @@ function num(value) {
 }
 
 // "meist etwa 4,7 bis 5,4 % vol" -> [4.7, 5.4]; "etwa 7 °C" -> [7, 7]
+//
+// Gelesen wird die kleinste und die groesste Zahl der Zelle, nicht das erste
+// Zahlenpaar. Zwei Seiten decken mehrere Stile ab, und dort stand sonst
+// Falsches im Bild: "Pale Ale haeufig 4,5 bis 6,2 % vol, IPA oft 5,5 bis
+// 7,5 %" ergab 4,5 bis 6,2 -- die IPA-Spanne fiel weg. "von etwa 4 % vol bei
+// leichten Varianten bis 12 % vol bei Imperial Stout" ergab sogar 4 bis 4,
+// weil zwischen Zahl und "bis" Text steht: Die Grafik zeigte eine Familie,
+// die bis 12 % reicht, als Punktwert von 4 %.
 export function range(value) {
   if (!value) return null;
-  const span = String(value).match(new RegExp(`${NUM}\\s*(?:bis|–|—|-)\\s*${NUM}`));
-  if (span) return [num(span[1]), num(span[2])];
-  const single = String(value).match(new RegExp(NUM));
-  return single ? [num(single[1]), num(single[1])] : null;
+  const zahlen = [...String(value).matchAll(new RegExp(NUM, 'g'))].map((m) => num(m[1]));
+  if (!zahlen.length) return null;
+  return [Math.min(...zahlen), Math.max(...zahlen)];
 }
 
 // Bitterkeit steht auf den Seiten in Worten. Die Grafik zeigt sie als Spanne

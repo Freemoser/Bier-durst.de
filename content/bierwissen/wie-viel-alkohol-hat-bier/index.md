@@ -34,10 +34,10 @@ index: true
 
 | Bierart | Häufiger Bereich |
 |---|---:|
-| Pils, Helles, Kölsch, Alt | etwa 4,4 bis 5,4 % vol |
+| Pils, Helles, Kölsch, Alt | etwa 4,3 bis 5,5 % vol |
 | Weizenbier | etwa 4,8 bis 5,6 % vol |
-| Export | etwa 5,0 bis 6,0 % vol |
-| Festbier und Märzen | etwa 5,5 bis 6,3 % vol |
+| Export | etwa 4,8 bis 6 % vol |
+| Festbier und Märzen | etwa 5,6 bis 6,3 % vol |
 | Bockbier | etwa 6,3 bis 7,5 % vol |
 | Doppelbock und Eisbock | häufig 7 bis über 10 % vol |
 | Radler | häufig etwa 2 bis 3 % vol |

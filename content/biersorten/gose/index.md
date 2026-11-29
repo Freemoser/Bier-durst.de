@@ -20,7 +20,7 @@ article_id: 22
 page_type: article
 cluster: biersorten
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: informational
 review_cycle: 18 months

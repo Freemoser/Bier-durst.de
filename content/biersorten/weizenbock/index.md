@@ -20,7 +20,7 @@ article_id: 19
 page_type: article
 cluster: biersorten
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: informational
 review_cycle: 18 months
@@ -37,7 +37,7 @@ index: true
 |---|---|
 | Einordnung | obergäriges Weizen-Starkbier |
 | Farbe | hellgold bis dunkelbraun und häufig trüb |
-| Alkohol | typisch etwa 6,5 bis 9,0 % vol |
+| Alkohol | typisch etwa 6,5 bis 9 % vol |
 | Bitterkeit | niedrig bis moderat |
 | Trinktemperatur | etwa 9 °C |
 | Passendes Glas | Weizenbockglas oder kleiner Weizenpokal |

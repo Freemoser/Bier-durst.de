@@ -3,7 +3,7 @@
 // damit Bild und Text dieselben Zahlen zeigen. Alles Uebrige ist hier
 // ausgeschrieben und nennt seine Quelle.
 
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { styleProfile, duelProfile, publishedSlugs, pageFile, readBody, tables } from './content.mjs';
 import { colorRangeFromWords, ebcColor as ebcColorOf, T } from './svg.mjs';
 
@@ -25,10 +25,16 @@ function bitterLabel(score) {
 }
 
 // --------------------------------------------------------------- Biersorten
-const STYLE_PAGES = [
-  'pils', 'helles', 'weizenbier', 'dunkelbier', 'schwarzbier', 'koelsch',
-  'altbier', 'lagerbier', 'kellerbier-zwickelbier', 'festbier-oktoberfestbier', 'alkoholfreies-bier'
-];
+// Jede Sortenseite, die es gibt. Frueher stand hier eine Liste mit elf
+// Namen -- genau die damals veroeffentlichten Seiten. Als die uebrigen
+// achtzehn freigeschaltet wurden, gingen sie ohne Grafik live, weil niemand
+// die Liste nachgezogen hatte. Aus dem Ordner gelesen kann das nicht
+// passieren. Was davon erscheint, entscheidet weiterhin publishedSlugs()
+// am Ende dieser Datei; styleProfile() ueberspringt Seiten ohne Steckbrief.
+const STYLE_PAGES = readdirSync('content/biersorten', { withFileTypes: true })
+  .filter((entry) => entry.isDirectory())
+  .map((entry) => entry.name)
+  .sort();
 
 function styleFigures() {
   const out = [];
@@ -41,12 +47,19 @@ function styleFigures() {
     const alcohol = alcoholFree ? [0, 0.5] : profile.alcohol;
     const alcoholValue = alcoholFree ? '0,0 bis 0,5 % vol' : (profile.alcohol ? `${pct(profile.alcohol[0], profile.alcohol[1])} vol` : 'ohne Angabe');
 
+    // Die Achse endete immer bei 10 %. Fuer die weit ueberwiegende Mehrheit
+    // passt das, aber Eisbock reicht bis 14 und Imperial Stout bis 12: Dort
+    // lief der Balken bis zum Rand und blieb dort stehen, waehrend daneben
+    // "4 bis 12 % vol" stand. Wer nur auf den Balken sieht, liest 10.
+    const alcoholMax = alcohol && alcohol[1] > 10 ? 15 : 10;
+    const alcoholTicks = alcoholMax === 15 ? [0, 5, 10, 15] : [0, 2.5, 5, 7.5, 10];
+
     const metrics = [
       {
         label: 'Alkoholgehalt',
         value: alcoholValue,
         range: alcohol,
-        min: 0, max: 10, ticks: [0, 2.5, 5, 7.5, 10], suffix: ' %'
+        min: 0, max: alcoholMax, ticks: alcoholTicks, suffix: ' %'
       },
       {
         label: 'Bitterkeit laut Steckbrief',
@@ -461,15 +474,15 @@ function manualFigures() {
         bands: [
           { value: 'bis 0,5 %', label: 'alkoholfrei', fill: '#cfe6ef', examples: '0,0 % wird gesondert gekennzeichnet' },
           { value: '2 – 3 %', label: 'Radler', fill: '#fdf0c8', examples: 'und leichte Sauerbiere' },
-          { value: '4,4 – 5,4 %', label: 'Pils, Helles, Kölsch, Alt', fill: '#f3a712', weight: 1.5, examples: 'Weizenbier 4,8 bis 5,6 %' },
-          { value: '5,0 – 6,0 %', label: 'Export', fill: '#e09a10', examples: 'würzig und malzbetont' },
-          { value: '5,5 – 6,3 %', label: 'Festbier und Märzen', fill: '#c77700', dark: true, examples: 'auch Oktoberfestbier' },
+          { value: '4,3 – 5,5 %', label: 'Pils, Helles, Kölsch, Alt', fill: '#f3a712', weight: 1.5, examples: 'Weizenbier 4,8 bis 5,6 %' },
+          { value: '4,8 – 6 %', label: 'Export', fill: '#e09a10', examples: 'würzig und malzbetont' },
+          { value: '5,6 – 6,3 %', label: 'Festbier und Märzen', fill: '#c77700', dark: true, examples: 'auch Oktoberfestbier' },
           { value: '6,3 – 7,5 %', label: 'Bockbier', fill: '#21493e', dark: true, examples: 'Doppelbock und Eisbock 7 bis über 10 %' }
         ],
         source: 'Bereiche aus der Tabelle dieser Seite. Der konkrete Wert auf dem Etikett ist verbindlich.'
       },
-      alt: 'Skala des Alkoholgehalts von Bier nach der Tabelle der Seite: bis 0,5 Prozent alkoholfrei, 2 bis 3 Prozent Radler, 4,4 bis 5,4 Prozent Pils, Helles, Kölsch und Alt, 5,0 bis 6,0 Prozent Export, 5,5 bis 6,3 Prozent Festbier und Märzen sowie 6,3 bis 7,5 Prozent Bockbier.',
-      caption: 'Der größte Teil des deutschen Biermarkts liegt zwischen 4,4 und 5,4 Prozent. Doppelbock und Eisbock reichen bis über 10 Prozent.'
+      alt: 'Skala des Alkoholgehalts von Bier nach der Tabelle der Seite: bis 0,5 Prozent alkoholfrei, 2 bis 3 Prozent Radler, 4,3 bis 5,5 Prozent Pils, Helles, Kölsch und Alt, 4,8 bis 6 Prozent Export, 5,6 bis 6,3 Prozent Festbier und Märzen sowie 6,3 bis 7,5 Prozent Bockbier.',
+      caption: 'Der größte Teil des deutschen Biermarkts liegt zwischen 4,3 und 5,5 Prozent. Doppelbock und Eisbock reichen bis über 10 Prozent.'
     },
     {
       slug: '/bierwissen/wie-lange-ist-bier-haltbar/',

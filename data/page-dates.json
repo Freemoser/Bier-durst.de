@@ -69,12 +69,52 @@
     "edited": "2026-11-29",
     "published": "2026-08-23"
   },
+  "/biersorten/berliner-weisse/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/bockbier/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/doppelbock/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
   "/biersorten/dunkelbier/": {
     "modified": "2026-11-29",
     "edited": "2026-11-29",
     "published": "2026-08-23"
   },
+  "/biersorten/dunkles-weizenbier/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/eisbock/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/exportbier/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
   "/biersorten/festbier-oktoberfestbier/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/gose/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/hefeweizen/": {
     "modified": "2026-11-29",
     "edited": "2026-11-29",
     "published": "2026-08-23"
@@ -89,6 +129,11 @@
     "edited": "2026-11-29",
     "published": "2026-08-23"
   },
+  "/biersorten/ipa-und-pale-ale/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
   "/biersorten/kellerbier-zwickelbier/": {
     "modified": "2026-11-29",
     "edited": "2026-11-29",
@@ -99,12 +144,47 @@
     "edited": "2026-11-29",
     "published": "2026-08-23"
   },
+  "/biersorten/kristallweizen/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
   "/biersorten/lagerbier/": {
     "modified": "2026-11-29",
     "edited": "2026-11-29",
     "published": "2026-08-23"
   },
+  "/biersorten/landbier/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/maerzenbier/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
   "/biersorten/pils/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/porter-und-stout/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/radler-biermischgetraenke/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/rauchbier/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/roggenbier/": {
     "modified": "2026-11-29",
     "edited": "2026-11-29",
     "published": "2026-08-23"
@@ -115,6 +195,16 @@
     "published": "2026-08-23"
   },
   "/biersorten/weizenbier/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/weizenbock/": {
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
+    "published": "2026-08-23"
+  },
+  "/biersorten/zoiglbier/": {
     "modified": "2026-11-29",
     "edited": "2026-11-29",
     "published": "2026-08-23"
@@ -250,7 +340,7 @@
     "published": "2026-08-23"
   },
   "/bierwissen/wie-viel-alkohol-hat-bier/": {
-    "modified": "2026-11-26",
+    "modified": "2026-08-23",
     "edited": "2026-08-23",
     "published": "2026-08-23"
   },

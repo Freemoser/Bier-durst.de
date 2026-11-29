@@ -36,7 +36,7 @@ index: true
 |---|---|---|
 | Einordnung | untergäriges helles Lagerbier | untergäriges Vollbier |
 | Farbe | strohgelb bis goldgelb | goldgelb bis bernsteinfarben |
-| Alkohol | meist etwa 4,7 bis 5,4 % vol | typisch etwa 4,8 bis 6,0 % vol |
+| Alkohol | meist etwa 4,7 bis 5,4 % vol | typisch etwa 4,8 bis 6 % vol |
 | Bitterkeit | mild bis moderat | dezent bis moderat |
 | Geschmack | weich, rund und ausgewogen mit einer leichten Malzsüße und zurückhaltender Hopfenbittere | würzig, rund und malzbetont mit angenehmer Süße und zurückhaltender Hopfennote |
 | Typische Region | besonders mit Bayern und München verbunden, inzwischen bundesweit beliebt | in ganz Deutschland bekannt, traditionell besonders stark in Dortmund und Teilen Baden-Württembergs |
@@ -48,7 +48,7 @@ Bei der wahrgenommenen Bitterkeit kommt es nicht nur auf die Hopfenmenge an. Mal
 
 ## Was ist stärker?
 
-Helles liegt typischerweise bei **meist etwa 4,7 bis 5,4 % vol**. Exportbier liegt meist bei **typisch etwa 5,0 bis 6,0 % vol**. Die Bereiche können sich überschneiden. Der konkrete Alkoholgehalt auf dem Etikett ist deshalb aussagekräftiger als der Stilname allein.
+Helles liegt typischerweise bei **meist etwa 4,7 bis 5,4 % vol**. Exportbier liegt meist bei **typisch etwa 4,8 bis 6 % vol**. Die Bereiche können sich überschneiden. Der konkrete Alkoholgehalt auf dem Etikett ist deshalb aussagekräftiger als der Stilname allein.
 
 ## Welches Bier passt besser zu welchem Essen?
 

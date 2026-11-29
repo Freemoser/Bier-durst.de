@@ -39,7 +39,7 @@ Der Begriff **Biersorte** wird im Alltag oft für drei verschiedene Dinge benutz
 | [Pils](/biersorten/pils/) | untergäriges Vollbier | meist etwa 4,4 bis 5,2 % vol | schlank, trocken, spritzig und hopfenbetont |
 | [Helles](/biersorten/helles/) | untergäriges helles Lagerbier | meist etwa 4,7 bis 5,4 % vol | weich, rund und ausgewogen mit einer leichten Malzsüße und zurückhaltender Hopfenbittere |
 | [Lagerbier](/biersorten/lagerbier/) | Sammelbegriff für untergärige, kühl vergorene Biere | häufig etwa 4,5 bis 5,5 % vol | sauber vergoren, klar und je nach Unterstil malzbetont, ausgewogen oder hopfenherb |
-| [Exportbier](/biersorten/exportbier/) | untergäriges Vollbier | typisch etwa 4,8 bis 6,0 % vol | würzig, rund und malzbetont mit angenehmer Süße und zurückhaltender Hopfennote |
+| [Exportbier](/biersorten/exportbier/) | untergäriges Vollbier | typisch etwa 4,8 bis 6 % vol | würzig, rund und malzbetont mit angenehmer Süße und zurückhaltender Hopfennote |
 | [Weizenbier](/biersorten/weizenbier/) | obergäriges Vollbier mit hohem Anteil Weizenmalz | meist etwa 4,8 bis 5,6 % vol | spritzig und fruchtig, häufig mit Aromen von Banane, Nelke, Zitrus oder reifem Obst |
 | [Hefeweizen](/biersorten/hefeweizen/) | naturtrübes, obergäriges Weizenbier | meist etwa 4,3 bis 5,6 % vol | fruchtig, hefig und spritzig |
 | [Kristallweizen](/biersorten/kristallweizen/) | filtriertes, obergäriges Weizenbier | meist etwa 4,3 bis 5,6 % vol | spritzig, klar und fruchtig, aber meist weniger hefig und cremig als Hefeweizen |
@@ -53,7 +53,7 @@ Der Begriff **Biersorte** wird im Alltag oft für drei verschiedene Dinge benutz
 | [Festbier und Oktoberfestbier](/biersorten/festbier-oktoberfestbier/) | untergäriges, stärker eingebrautes Festlager | häufig etwa 5,8 bis 6,3 % vol | vollmundig, weich, malzig und trotzdem auf hohe Trinkbarkeit ausgelegt |
 | [Bockbier](/biersorten/bockbier/) | meist untergäriges Starkbier | häufig etwa 6,3 bis 7,5 % vol | kräftig und malzbetont mit Brot, Karamell, Dörrobst und bei dunklen Varianten leichten Röstaromen |
 | [Doppelbock](/biersorten/doppelbock/) | starkes, meist untergäriges Bockbier | häufig etwa 7 bis 10 % vol, teils darüber | sehr vollmundig und malzbetont mit Karamell, Brot, Trockenfrüchten und wärmendem Alkohol |
-| [Weizenbock](/biersorten/weizenbock/) | obergäriges Weizen-Starkbier | typisch etwa 6,5 bis 9,0 % vol | kräftig, fruchtig und würzig |
+| [Weizenbock](/biersorten/weizenbock/) | obergäriges Weizen-Starkbier | typisch etwa 6,5 bis 9 % vol | kräftig, fruchtig und würzig |
 | [Eisbock](/biersorten/eisbock/) | durch Gefrierkonzentration verstärktes Bockbier | häufig etwa 9 bis 14 % vol, je nach Produkt | sehr konzentriert, malzig und wärmend mit Trockenfrüchten, Karamell, dunklem Brot und alkoholischen Noten |
 | [Berliner Weisse](/biersorten/berliner-weisse/) | obergäriges, säuerliches Schankbier | häufig etwa 2,8 bis 3,8 % vol | leicht, prickelnd und deutlich säuerlich mit Zitrus- und Getreidenoten |
 | [Gose](/biersorten/gose/) | obergäriges, säuerliches Weizenbier mit Gewürztradition | meist etwa 4,2 bis 4,8 % vol | säuerlich, spritzig und leicht salzig |
