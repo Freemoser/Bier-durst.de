@@ -18,7 +18,7 @@ article_id: 120
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: utility
 review_cycle: 12 months
@@ -27,7 +27,7 @@ index: true
 
 # Wie viel Zucker ist im Bier?
 
-Der Zuckergehalt hängt stark von Bierstil und Herstellungsverfahren ab. Bei vielen durchgegorenen Bieren ist der als Zucker ausgewiesene Anteil niedrig, obwohl weitere Kohlenhydrate enthalten sind. Biermischgetränke und einige alkoholfreie Produkte können deutlich mehr Zucker besitzen.
+**Kurz gesagt:** Der Zuckergehalt hängt stark von Bierstil und Herstellungsverfahren ab. Bei vielen durchgegorenen Bieren ist der als Zucker ausgewiesene Anteil niedrig, obwohl weitere Kohlenhydrate enthalten sind. Biermischgetränke und einige alkoholfreie Produkte können deutlich mehr Zucker besitzen.
 
 ## Etikett lesen
 
@@ -40,6 +40,20 @@ Alkoholfreies Bier kann durch gestoppte Gärung oder nachträgliche Entalkoholis
 ## Radler und Biermischgetränke
 
 Limonade bringt häufig zusätzlichen Zucker mit. Alkoholfreies Radler kann daher trotz fehlendem Alkohol mehr Zucker enthalten als ein klassisches herbes Bier.
+
+## Häufige Fragen
+
+### Ist Bier zuckerfrei?
+
+Meist nicht ganz, aber durchgegorene Biere enthalten wenig. Der als Zucker ausgewiesene Anteil liegt dort häufig unter einem Gramm je 100 Milliliter.
+
+### Warum hat alkoholfreies Bier oft mehr Zucker?
+
+Wird die Gärung gestoppt, bleibt ein Teil des Malzzuckers unvergoren im Bier. Entalkoholisierte Produkte liegen dagegen näher am Ausgangsbier.
+
+### Wie viel Zucker steckt in einem Radler?
+
+Deutlich mehr als im Bier allein, weil die Limonade Zucker mitbringt. Der genaue Wert steht in der Nährwerttabelle des Produkts.
 
 ## Das könnte dich auch interessieren
 

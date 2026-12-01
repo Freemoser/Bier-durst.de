@@ -18,7 +18,7 @@ article_id: 116
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: utility
 review_cycle: 12 months
@@ -27,7 +27,7 @@ index: true
 
 # Wie lange hält ein geöffnetes 5-Liter-Partyfass?
 
-Die Haltbarkeit hängt stark vom System ab. Ein einfaches Partyfass, bei dem beim Zapfen Luft nachströmt, verliert schneller Kohlensäure und Frische. Es sollte möglichst am selben Tag oder innerhalb kurzer Zeit verbraucht werden. Systeme mit CO₂-Druck können das Bier länger schützen. Maßgeblich sind die Herstellerhinweise.
+**Kurz gesagt:** Die Haltbarkeit hängt stark vom System ab. Ein einfaches Partyfass, bei dem beim Zapfen Luft nachströmt, verliert schneller Kohlensäure und Frische. Es sollte möglichst am selben Tag oder innerhalb kurzer Zeit verbraucht werden. Systeme mit CO₂-Druck können das Bier länger schützen. Maßgeblich sind die Herstellerhinweise.
 
 ## Drei entscheidende Faktoren
 
@@ -42,6 +42,20 @@ Fass sofort wieder kühlen, Zapfstelle reinigen und die Anleitung prüfen. Wenn 
 ## Planung
 
 Ein 5-Liter-Fass ergibt theoretisch zehn Halblitergläser. Plane einen kleinen Ausschankverlust ein. Für andere Größen hilft der [Fassbier-Rechner](/bier-rechner/fassbier/).
+
+## Häufige Fragen
+
+### Wie lange hält ein angestochenes Fass ohne CO₂?
+
+Meist nur Stunden. Strömt beim Zapfen Luft nach, verliert das Bier rasch Kohlensäure, und der Sauerstoff verändert den Geschmack.
+
+### Wie viele Gläser ergibt ein 5-Liter-Fass?
+
+Theoretisch zehn Halbe. Durch Schaum und Restmenge im Fass bleiben praktisch meist acht bis neun übrig.
+
+### Muss ein Partyfass vor dem Anstechen ruhen?
+
+Ja, nach dem Transport sollte es einige Stunden kühl und aufrecht stehen. Sonst schäumt es beim Zapfen stark über.
 
 ## Das könnte dich auch interessieren
 

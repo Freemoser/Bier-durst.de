@@ -18,7 +18,7 @@ article_id: 115
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: utility
 review_cycle: 12 months
@@ -27,7 +27,7 @@ index: true
 
 # Wie lange ist geöffnetes Bier haltbar?
 
-Geöffnetes Bier ist vor allem ein Qualitätsproblem: Kohlensäure entweicht, Sauerstoff verändert das Aroma und Fremdgerüche können aufgenommen werden. Im Kühlschrank und gut verschlossen ist es häufig noch bis zum nächsten Tag verwendbar, schmeckt aber meist deutlich weniger frisch.
+**Kurz gesagt:** Geöffnetes Bier ist vor allem ein Qualitätsproblem: Kohlensäure entweicht, Sauerstoff verändert das Aroma und Fremdgerüche können aufgenommen werden. Im Kühlschrank und gut verschlossen ist es häufig noch bis zum nächsten Tag verwendbar, schmeckt aber meist deutlich weniger frisch.
 
 ## Flasche oder Dose verschließen
 
@@ -40,6 +40,20 @@ Bei ungewöhnlichem Geruch, sichtbarer Verunreinigung oder wenn längere Zeit di
 ## Verwendung in der Küche
 
 Schales, aber unauffälliges Bier kann je nach Rezept zum Kochen oder Backen verwendet werden. Ein verdorben wirkendes Bier wird dadurch nicht wieder geeignet.
+
+## Häufige Fragen
+
+### Wie lange hält angebrochenes Bier im Kühlschrank?
+
+Gut verschlossen und kalt meist bis zum nächsten Tag. Trinkbar bleibt es länger, frisch schmeckt es dann aber nicht mehr.
+
+### Hilft ein Löffel im Flaschenhals gegen schales Bier?
+
+Nein. Die Vorstellung ist verbreitet, aber es gibt keinen Mechanismus, durch den ein Löffel Kohlensäure im Bier hielte. Ein dichter Verschluss wirkt.
+
+### Kann man aus der Flasche getrunkenes Bier aufheben?
+
+Besser nicht. Durch den Mundkontakt gelangen Keime hinein, die sich bei Raumtemperatur vermehren können.
 
 ## Das könnte dich auch interessieren
 

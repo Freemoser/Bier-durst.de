@@ -18,7 +18,7 @@ article_id: 104
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: utility
 review_cycle: 12 months
@@ -55,6 +55,14 @@ Das Format ist handlich und international verbreitet.
 ### Gibt es Ein-Liter-Bierflaschen?
 
 Ja, allerdings eher als Sonderformat, Bügelflasche oder regionales Produkt.
+
+### Warum unterscheiden sich Mehrwegflaschen in der Form?
+
+Jeder Flaschenpool hat eigene Maße, damit Kästen und Abfüllanlagen zusammenpassen. Longneck, Euro- und NRW-Flasche gehören zu verschiedenen Pools und werden getrennt sortiert.
+
+### Welche Flaschengröße ist umweltfreundlicher?
+
+Entscheidend ist der Mehrwegkreislauf, nicht die Größe. Eine Mehrwegflasche, die oft wiederbefüllt wird, schneidet unabhängig vom Volumen besser ab als eine Einwegflasche.
 
 ## Das könnte dich auch interessieren
 

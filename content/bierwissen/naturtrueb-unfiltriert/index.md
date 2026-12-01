@@ -17,7 +17,7 @@ article_id: 124
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: utility
 review_cycle: 12 months
@@ -26,7 +26,7 @@ index: true
 
 # Was bedeutet naturtrüb oder unfiltriert beim Bier?
 
-Naturtrübes oder unfiltriertes Bier wurde nicht vollständig von Hefe und weiteren Trubstoffen befreit. Es kann deshalb wolkig aussehen und Bodensatz bilden. Das ist bei entsprechend gekennzeichneten Bieren normal und kein Zeichen für Verderb.
+**Kurz gesagt:** Naturtrübes oder unfiltriertes Bier wurde nicht vollständig von Hefe und weiteren Trubstoffen befreit. Es kann deshalb wolkig aussehen und Bodensatz bilden. Das ist bei entsprechend gekennzeichneten Bieren normal und kein Zeichen für Verderb.
 
 ## Geschmack und Mundgefühl
 
@@ -39,6 +39,20 @@ Bei Hefeweizen wird der Bodensatz häufig bewusst aufgeschwenkt. Bei Kellerbier 
 ## Lagerung
 
 Naturtrübe Biere können empfindlicher auf lange und warme Lagerung reagieren. Kühl, dunkel und aufrecht lagern und möglichst frisch trinken.
+
+## Häufige Fragen
+
+### Ist naturtrübes Bier gesünder?
+
+Dafür gibt es keinen belastbaren Beleg. Die Hefe bringt zwar B-Vitamine mit, die Mengen in einem Glas Bier sind ernährungsphysiologisch jedoch gering.
+
+### Ist Bodensatz ein Zeichen für Verderb?
+
+Bei entsprechend gekennzeichneten Bieren nicht. Hefe und Eiweiß setzen sich mit der Zeit ab; das ist bei unfiltrierten Bieren normal.
+
+### Hält naturtrübes Bier kürzer?
+
+In der Regel ja. Die verbliebene Hefe arbeitet langsam weiter, weshalb solche Biere frisch und kühl gelagert am besten schmecken.
 
 ## Das könnte dich auch interessieren
 

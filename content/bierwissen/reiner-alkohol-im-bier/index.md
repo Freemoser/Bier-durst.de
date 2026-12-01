@@ -18,7 +18,7 @@ article_id: 121
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: utility
 review_cycle: 12 months
@@ -27,7 +27,7 @@ index: true
 
 # Wie viel reiner Alkohol steckt in Bier?
 
-Die Grammmenge reinen Alkohols lässt sich aus Volumen und Alkoholgehalt näherungsweise berechnen. Ein halber Liter Bier mit 5 Prozent Volumenalkohol enthält rund **20 Gramm reinen Alkohol**.
+**Kurz gesagt:** Die Grammmenge reinen Alkohols lässt sich aus Volumen und Alkoholgehalt näherungsweise berechnen. Ein halber Liter Bier mit 5 Prozent Volumenalkohol enthält rund **20 Gramm reinen Alkohol**.
 
 ## Formel
 
@@ -49,6 +49,20 @@ Die Grammmenge reinen Alkohols lässt sich aus Volumen und Alkoholgehalt näheru
 Die Rechnung sagt nichts darüber aus, wie hoch eine Blutalkoholkonzentration ausfällt. Das hängt unter anderem von Körper, Zeit, Essen und weiteren Faktoren ab. Nach Alkoholkonsum sollte nicht gefahren werden.
 
 Für eine schnelle Mengenrechnung gibt es den [Alkoholmengen-Rechner](/bier-rechner/alkoholmenge/).
+
+## Häufige Fragen
+
+### Warum rechnet man mit 0,789 Gramm je Milliliter?
+
+Das ist die ungefähre Dichte von Ethanol bei Raumtemperatur. Volumenprozent geben einen Volumenanteil an, für Gramm braucht es diesen Umrechnungsfaktor.
+
+### Wie viel reiner Alkohol steckt in einer Maß?
+
+Bei einem Liter mit 6 % vol sind es rund 47 Gramm — etwa so viel wie in zweieinhalb Halben mit 5 % vol.
+
+### Lässt sich daraus der Promillewert ableiten?
+
+Nein. Die Blutalkoholkonzentration hängt von Körpergewicht, Körperwasseranteil, Trinkdauer und Mageninhalt ab. Nach Alkoholkonsum gehört niemand ans Steuer.
 
 ## Das könnte dich auch interessieren
 

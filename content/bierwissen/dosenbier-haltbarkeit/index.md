@@ -18,7 +18,7 @@ article_id: 117
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: utility
 review_cycle: 12 months
@@ -27,7 +27,7 @@ index: true
 
 # Wie lange ist Dosenbier haltbar?
 
-Ungeöffnetes Dosenbier orientiert sich am aufgedruckten Mindesthaltbarkeitsdatum. Die Dose schützt den Inhalt vollständig vor Licht und sehr gut vor Sauerstoff. Wärme und lange Lagerung können den Geschmack trotzdem verändern.
+**Kurz gesagt:** Ungeöffnetes Dosenbier orientiert sich am aufgedruckten Mindesthaltbarkeitsdatum. Die Dose schützt den Inhalt vollständig vor Licht und sehr gut vor Sauerstoff. Wärme und lange Lagerung können den Geschmack trotzdem verändern.
 
 ## Dose prüfen
 
@@ -40,6 +40,20 @@ Das Mindesthaltbarkeitsdatum ist kein Verbrauchsdatum. Bei unbeschädigter Dose 
 ## Nach dem Öffnen
 
 Dosenbier verliert rasch Kohlensäure und lässt sich schlecht wiederverschließen. Reste sollten sofort gekühlt und möglichst kurzfristig verbraucht werden.
+
+## Häufige Fragen
+
+### Hält Dosenbier länger als Flaschenbier?
+
+Tendenziell ja, weil die Dose Licht vollständig abschirmt und meist weniger Sauerstoff durchlässt. Das aufgedruckte Mindesthaltbarkeitsdatum ist dennoch die Bezugsgröße.
+
+### Ist eine aufgeblähte Dose gefährlich?
+
+Sie gehört ungeöffnet entsorgt. Eine Wölbung deutet auf Gasbildung im Inneren hin, und beim Öffnen kann der Inhalt herausschießen.
+
+### Kann man Dosenbier einfrieren, um es zu kühlen?
+
+Besser nicht länger als wenige Minuten. Gefrorenes Bier dehnt sich aus und kann die Dose aufreißen.
 
 ## Das könnte dich auch interessieren
 

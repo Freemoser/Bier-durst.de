@@ -18,7 +18,7 @@ article_id: 110
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: utility
 review_cycle: 12 months
@@ -27,7 +27,7 @@ index: true
 
 # Wie viel ist eine Maß Bier?
 
-**Eine Maß entspricht einem Liter.** Das Wort bezeichnet die Volumenmenge und im Alltag auch den großen Maßkrug. Auf dem Oktoberfest wird Bier in Ein-Liter-Krügen ausgeschenkt.
+**Kurz gesagt:** Eine Maß entspricht **einem Liter**. Das Wort bezeichnet die Volumenmenge und im Alltag auch den großen Maßkrug. Auf dem Oktoberfest wird Bier in Ein-Liter-Krügen ausgeschenkt.
 
 ## Umrechnung
 
@@ -43,6 +43,20 @@ Entscheidend ist der Eich- beziehungsweise Füllstrich am Glas. Schaum gehört z
 ## Alkohol und Kalorien
 
 Eine Maß enthält doppelt so viel Bier wie ein 0,5-Liter-Glas. Entsprechend verdoppeln sich auch Alkohol- und Kalorienmenge gegenüber derselben Biersorte in einer Halben.
+
+## Häufige Fragen
+
+### Heißt es die Maß oder das Maß?
+
+Die Maß, mit kurzem a gesprochen. Gemeint ist der Liter Bier; „das Maß“ wäre die Maßeinheit allgemein.
+
+### Wie viel Schaum darf in einer Maß sein?
+
+Entscheidend ist der Eichstrich: Nach kurzem Setzen soll die Flüssigkeit ihn erreichen. Schaum darüber gehört dazu.
+
+### Wie viele Kalorien hat eine Maß?
+
+Etwa doppelt so viele wie eine Halbe desselben Biers. Bei einem Festbier mit rund 6 % vol sind das grob 500 Kilokalorien.
 
 ## Passende Oktoberfestseiten
 

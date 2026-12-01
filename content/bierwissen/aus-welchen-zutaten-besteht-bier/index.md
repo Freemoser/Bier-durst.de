@@ -19,7 +19,7 @@ article_id: 53
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: informational
 review_cycle: 12 months

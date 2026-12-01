@@ -17,7 +17,7 @@ article_id: 114
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: utility
 review_cycle: 12 months
@@ -26,7 +26,7 @@ index: true
 
 # Bier warm geworden und wieder gekühlt: Ist das schlimm?
 
-Ein einmal warm gewordenes, ungeöffnetes Bier wird durch erneutes Kühlen nicht automatisch schlecht. Für die Qualität sind jedoch längere Wärme, Licht und häufige Temperaturschwankungen ungünstig. Besonders hopfenaromatische Biere können schneller frisch wirkende Aromen verlieren.
+**Kurz gesagt:** Ein einmal warm gewordenes, ungeöffnetes Bier wird durch erneutes Kühlen nicht automatisch schlecht. Für die Qualität sind jedoch längere Wärme, Licht und häufige Temperaturschwankungen ungünstig. Besonders hopfenaromatische Biere können schneller frisch wirkende Aromen verlieren.
 
 ## Entscheidend ist die Dauer
 
@@ -42,6 +42,20 @@ Ein Kasten, der für einige Stunden bei normaler Raumtemperatur stand, lässt si
 ## Beste Lagerung
 
 Dunkel, möglichst konstant und eher kühl. Für baldigen Konsum reicht der Kühlschrank. Für längere Lagerung gelten je nach Spezialbier andere Bedingungen.
+
+## Häufige Fragen
+
+### Wird warmes Bier gesundheitsschädlich?
+
+Nein. Wärme beschleunigt Alterungsreaktionen und verändert den Geschmack, macht ungeöffnetes Bier aber nicht unsicher. Entscheidend sind Verpackung und Geruch.
+
+### Wie schnell leidet Bier im Auto?
+
+Ein geschlossenes Auto erreicht im Sommer leicht über 50 °C. Dort verliert Bier schon innerhalb weniger Stunden spürbar an Frische.
+
+### Woran erkennt man gealtertes Bier?
+
+Häufig an einem pappigen, leicht süßlichen oder sherryartigen Eindruck und an nachlassender Kohlensäure. Die Hopfenaromen verschwinden dabei zuerst.
 
 ## Das könnte dich auch interessieren
 

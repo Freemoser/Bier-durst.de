@@ -18,7 +18,7 @@ article_id: 105
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: utility
 review_cycle: 12 months
@@ -27,7 +27,7 @@ index: true
 
 # Bierkasten-Größen und typische Gebinde
 
-Bierkästen sind nicht einheitlich genormt. Häufig sind 20 × 0,5 Liter und 24 × 0,33 Liter, daneben existieren halbe Kästen, 11er-Kästen, 30er-Kästen und gemischte Probierkästen.
+**Kurz gesagt:** Bierkästen sind nicht einheitlich genormt. Häufig sind 20 × 0,5 Liter und 24 × 0,33 Liter, daneben existieren halbe Kästen, 11er-Kästen, 30er-Kästen und gemischte Probierkästen.
 
 ## Worauf du beim Vergleich achten solltest
 
@@ -42,6 +42,20 @@ Ein kompakter 11er-Kasten kann leichter zu tragen sein, enthält aber meist deut
 ## Maße
 
 Die Außenmaße hängen vom Flaschenpool ab. Deshalb sollte für Regale, Kühlschränke oder Transportboxen immer der konkrete Kasten gemessen werden. Eine pauschale Zentimeterangabe wäre unzuverlässig.
+
+## Häufige Fragen
+
+### Welcher Kasten ist der häufigste?
+
+In Deutschland sind 20 × 0,5 Liter und 24 × 0,33 Liter die verbreitetsten Gebinde. Beide ergeben rund 10 beziehungsweise 8 Liter Bier.
+
+### Lohnt sich ein 11er-Kasten?
+
+Er ist leichter zu tragen und passt in kleine Kofferräume, enthält aber nur rund die Hälfte. Pro Liter ist er selten günstiger.
+
+### Passt jeder Kasten in jedes Regal?
+
+Nein, die Außenmaße hängen vom Flaschenpool ab. Vor dem Kauf für ein bestimmtes Fach sollte der konkrete Kasten gemessen werden.
 
 ## Verwandte Artikel
 

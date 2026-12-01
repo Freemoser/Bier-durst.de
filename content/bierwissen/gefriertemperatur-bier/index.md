@@ -18,7 +18,7 @@ article_id: 113
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: utility
 review_cycle: 12 months
@@ -27,7 +27,7 @@ index: true
 
 # Bei welcher Temperatur gefriert Bier?
 
-Normales Bier gefriert nicht exakt bei 0 °C, weil Alkohol und gelöste Stoffe den Gefrierpunkt senken. Viele Vollbiere beginnen grob im Bereich von **etwa −2 bis −3 °C** zu gefrieren. Starkbier kann etwas niedrigere Temperaturen vertragen, alkoholfreies Bier oft weniger. Das sind Näherungswerte, keine Garantie für ein konkretes Produkt.
+**Kurz gesagt:** Normales Bier gefriert nicht exakt bei 0 °C, weil Alkohol und gelöste Stoffe den Gefrierpunkt senken. Viele Vollbiere beginnen grob im Bereich von **etwa −2 bis −3 °C** zu gefrieren. Starkbier kann etwas niedrigere Temperaturen vertragen, alkoholfreies Bier oft weniger. Das sind Näherungswerte, keine Garantie für ein konkretes Produkt.
 
 ## Warum das Gefrierfach gefährlich ist
 
@@ -36,6 +36,20 @@ Haushaltsgefriergeräte arbeiten typischerweise deutlich unter dem Gefrierpunkt 
 ## Teilweise gefrorenes Bier
 
 Nicht sofort öffnen. Stelle das Gebinde aufrecht in eine Schüssel und lasse es langsam im Kühlschrank auftauen. Bei Rissen, Undichtigkeiten oder Verformungen sollte es entsorgt werden. Nach dem Auftauen können Kohlensäure und Geschmack verändert sein.
+
+## Häufige Fragen
+
+### Warum gefriert Bier nicht bei 0 °C?
+
+Alkohol und gelöste Stoffe senken den Gefrierpunkt. Bei typischen Vollbieren liegt er deshalb grob bei −2 bis −3 °C.
+
+### Ist gefrorenes Bier noch trinkbar?
+
+Wenn die Verpackung unbeschädigt ist, meist ja. Kohlensäure und Geschmack können nach dem Auftauen aber verändert sein.
+
+### Welches Bier gefriert am ehesten?
+
+Alkoholfreies Bier, weil ihm der gefrierpunktsenkende Alkohol weitgehend fehlt. Starkbier hält tiefere Temperaturen aus.
 
 ## Verwandte Artikel
 

@@ -182,11 +182,11 @@
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/altbier-oder-pils/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/bockbier-oder-doppelbock/</loc>
-    <lastmod>2026-08-23</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/bockbier-oder-weizenbock/</loc>
@@ -194,11 +194,11 @@
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/dunkelbier-oder-schwarzbier/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/hefeweizen-oder-kristallweizen/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/helles-oder-export/</loc>
@@ -206,31 +206,31 @@
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/helles-oder-weizenbier/</loc>
-    <lastmod>2026-08-23</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/ipa-oder-pils/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/kellerbier-oder-zwickelbier/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/koelsch-oder-altbier/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/koelsch-oder-pils/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/lager-oder-helles/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/maerzen-oder-festbier/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/pils-oder-export/</loc>
@@ -238,15 +238,15 @@
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/pils-oder-helles/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/pils-oder-lager/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/porter-oder-stout/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/radler-oder-alsterwasser/</loc>
@@ -254,7 +254,7 @@
   </url>
   <url>
     <loc>https://bierdurst.org/biervergleich/weizenbier-oder-weissbier/</loc>
-    <lastmod>2026-08-23</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/bierwissen/</loc>
@@ -263,6 +263,10 @@
   <url>
     <loc>https://bierdurst.org/bierwissen/abgelaufenes-bier-trinken/</loc>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/aus-welchen-zutaten-besteht-bier/</loc>
+    <lastmod>2026-08-23</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/bierwissen/bier-einfrieren/</loc>
@@ -285,20 +289,60 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://bierdurst.org/bierwissen/bier-schnell-kuehlen/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
     <loc>https://bierdurst.org/bierwissen/bier-und-essen/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/bier-warm-und-wieder-kalt/</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/bieretikett-lesen/</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/bierflaschen-groessen/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/bierkasten-groessen/</loc>
+    <lastmod>2026-08-23</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/bierwissen/deutsches-reinheitsgebot/</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://bierdurst.org/bierwissen/dosenbier-haltbarkeit/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
     <loc>https://bierdurst.org/bierwissen/ebc-beim-bier/</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://bierdurst.org/bierwissen/gefriertemperatur-bier/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/geoeffnetes-bier-haltbar/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
     <loc>https://bierdurst.org/bierwissen/ibu-beim-bier/</loc>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/kohlenhydrate-bier/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/naturtrueb-unfiltriert/</loc>
+    <lastmod>2026-11-17</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/bierwissen/obergaerig-oder-untergaerig/</loc>
@@ -309,8 +353,20 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://bierdurst.org/bierwissen/partyfass-haltbarkeit/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/reiner-alkohol-im-bier/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
     <loc>https://bierdurst.org/bierwissen/stammwuerze-beim-bier/</loc>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/warum-bierflaschen-braun-gruen/</loc>
+    <lastmod>2026-08-23</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/bierwissen/was-ist-bier/</loc>
@@ -335,6 +391,10 @@
   <url>
     <loc>https://bierdurst.org/bierwissen/wie-viel-bier-pro-person/</loc>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/wie-viel-ist-eine-mass/</loc>
+    <lastmod>2026-08-23</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/bierwissen/wie-viele-biermarken-gibt-es/</loc>
@@ -367,6 +427,10 @@
   <url>
     <loc>https://bierdurst.org/bierwissen/wie-wird-bier-gebraut/</loc>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/zucker-im-bier/</loc>
+    <lastmod>2026-08-23</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/datenschutz/</loc>

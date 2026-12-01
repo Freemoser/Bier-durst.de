@@ -18,7 +18,7 @@ article_id: 112
 page_type: article
 cluster: bierwissen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: utility
 review_cycle: 12 months
@@ -27,7 +27,7 @@ index: true
 
 # Bier schnell kühlen: sichere Methoden
 
-Am schnellsten kühlt Bier, wenn die Verpackung engen Kontakt mit einer kalten Flüssigkeit hat. Ein Behälter mit Wasser, Eis und etwas Salz ist deshalb meist wirksamer als kalte Luft allein. Drehe Flaschen oder Dosen vorsichtig, damit sich die Temperatur gleichmäßiger verteilt.
+**Kurz gesagt:** Am schnellsten kühlt Bier, wenn die Verpackung engen Kontakt mit einer kalten Flüssigkeit hat. Ein Behälter mit Wasser, Eis und etwas Salz ist deshalb meist wirksamer als kalte Luft allein. Drehe Flaschen oder Dosen vorsichtig, damit sich die Temperatur gleichmäßiger verteilt.
 
 ## Methoden im Vergleich
 
@@ -46,6 +46,20 @@ Flaschen und Dosen dürfen nicht vergessen werden. Das Bier kann gefrieren, sich
 ## Geschmack
 
 Sehr kaltes Bier wirkt milder und weniger aromatisch. Nach dem schnellen Kühlen lohnt es sich, das Bier je nach Stil einige Minuten im Glas wärmer werden zu lassen.
+
+## Häufige Fragen
+
+### Wie lange dauert das Kühlen im Eiswasser?
+
+Eine 0,33-Liter-Flasche ist in Eiswasser mit Salz meist nach 5 bis 10 Minuten trinkfertig, eine 0,5-Liter-Flasche braucht etwas länger. Im Kühlschrank dauert dasselbe mehrere Stunden.
+
+### Warum beschleunigt Salz das Kühlen?
+
+Salz senkt den Schmelzpunkt des Eises, sodass das Wasser unter 0 °C kalt wird. Die größere Temperaturdifferenz zieht die Wärme schneller aus der Flasche.
+
+### Kühlt eine Dose schneller als eine Flasche?
+
+Ja. Aluminium leitet Wärme besser als Glas, und die Dosenwand ist dünner. Bei gleichem Inhalt macht das einige Minuten aus.
 
 ## Das könnte dich auch interessieren
 

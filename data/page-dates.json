@@ -215,13 +215,13 @@
     "published": "2026-08-23"
   },
   "/biervergleich/altbier-oder-pils/": {
-    "modified": "2026-11-28",
-    "edited": "2026-11-28",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/bockbier-oder-doppelbock/": {
-    "modified": "2026-08-23",
-    "edited": "2026-08-23",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/bockbier-oder-weizenbock/": {
@@ -230,13 +230,13 @@
     "published": "2026-08-23"
   },
   "/biervergleich/dunkelbier-oder-schwarzbier/": {
-    "modified": "2026-11-28",
-    "edited": "2026-11-28",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/hefeweizen-oder-kristallweizen/": {
-    "modified": "2026-11-28",
-    "edited": "2026-11-28",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/helles-oder-export/": {
@@ -245,8 +245,8 @@
     "published": "2026-08-23"
   },
   "/biervergleich/helles-oder-weizenbier/": {
-    "modified": "2026-08-23",
-    "edited": "2026-08-23",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/": {
@@ -255,33 +255,33 @@
     "published": "2026-08-23"
   },
   "/biervergleich/ipa-oder-pils/": {
-    "modified": "2026-11-28",
-    "edited": "2026-11-28",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/kellerbier-oder-zwickelbier/": {
-    "modified": "2026-11-17",
-    "edited": "2026-11-17",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/koelsch-oder-altbier/": {
-    "modified": "2026-11-28",
-    "edited": "2026-11-28",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/koelsch-oder-pils/": {
-    "modified": "2026-11-28",
-    "edited": "2026-11-28",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/lager-oder-helles/": {
-    "modified": "2026-11-25",
-    "edited": "2026-11-25",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/maerzen-oder-festbier/": {
-    "modified": "2026-11-28",
-    "edited": "2026-11-28",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/pils-oder-export/": {
@@ -290,18 +290,18 @@
     "published": "2026-08-23"
   },
   "/biervergleich/pils-oder-helles/": {
-    "modified": "2026-11-28",
-    "edited": "2026-11-28",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/pils-oder-lager/": {
-    "modified": "2026-11-28",
-    "edited": "2026-11-28",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/porter-oder-stout/": {
-    "modified": "2026-11-28",
-    "edited": "2026-11-28",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/biervergleich/radler-oder-alsterwasser/": {
@@ -310,12 +310,17 @@
     "published": "2026-08-23"
   },
   "/biervergleich/weizenbier-oder-weissbier/": {
-    "modified": "2026-08-23",
-    "edited": "2026-08-23",
+    "modified": "2026-11-29",
+    "edited": "2026-11-29",
     "published": "2026-08-23"
   },
   "/bierwissen/abgelaufenes-bier-trinken/": {
     "modified": "2026-11-26",
+    "edited": "2026-08-23",
+    "published": "2026-08-23"
+  },
+  "/bierwissen/aus-welchen-zutaten-besteht-bier/": {
+    "modified": "2026-08-23",
     "edited": "2026-08-23",
     "published": "2026-08-23"
   },
@@ -344,18 +349,58 @@
     "edited": "2026-11-17",
     "published": "2026-08-23"
   },
+  "/bierwissen/bier-schnell-kuehlen/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
+    "published": "2026-08-23"
+  },
   "/bierwissen/bier-und-essen/": {
     "modified": "2026-11-29",
     "edited": "2026-11-29",
     "published": "2026-11-29"
+  },
+  "/bierwissen/bier-warm-und-wieder-kalt/": {
+    "modified": "2026-11-17",
+    "edited": "2026-11-17",
+    "published": "2026-08-23"
+  },
+  "/bierwissen/bieretikett-lesen/": {
+    "modified": "2026-11-17",
+    "edited": "2026-11-17",
+    "published": "2026-08-23"
+  },
+  "/bierwissen/bierflaschen-groessen/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
+    "published": "2026-08-23"
+  },
+  "/bierwissen/bierkasten-groessen/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
+    "published": "2026-08-23"
   },
   "/bierwissen/deutsches-reinheitsgebot/": {
     "modified": "2026-11-26",
     "edited": "2026-11-17",
     "published": "2026-08-23"
   },
+  "/bierwissen/dosenbier-haltbarkeit/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
+    "published": "2026-08-23"
+  },
   "/bierwissen/ebc-beim-bier/": {
     "modified": "2026-11-26",
+    "edited": "2026-08-23",
+    "published": "2026-08-23"
+  },
+  "/bierwissen/gefriertemperatur-bier/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
+    "published": "2026-08-23"
+  },
+  "/bierwissen/geoeffnetes-bier-haltbar/": {
+    "modified": "2026-08-23",
     "edited": "2026-08-23",
     "published": "2026-08-23"
   },
@@ -369,6 +414,16 @@
     "edited": "2026-08-23",
     "published": "2026-08-23"
   },
+  "/bierwissen/kohlenhydrate-bier/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
+    "published": "2026-08-23"
+  },
+  "/bierwissen/naturtrueb-unfiltriert/": {
+    "modified": "2026-11-17",
+    "edited": "2026-11-17",
+    "published": "2026-08-23"
+  },
   "/bierwissen/obergaerig-oder-untergaerig/": {
     "modified": "2026-11-26",
     "edited": "2026-11-17",
@@ -379,8 +434,23 @@
     "edited": "2026-11-26",
     "published": "2026-08-23"
   },
+  "/bierwissen/partyfass-haltbarkeit/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
+    "published": "2026-08-23"
+  },
+  "/bierwissen/reiner-alkohol-im-bier/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
+    "published": "2026-08-23"
+  },
   "/bierwissen/stammwuerze-beim-bier/": {
     "modified": "2026-11-26",
+    "edited": "2026-08-23",
+    "published": "2026-08-23"
+  },
+  "/bierwissen/warum-bierflaschen-braun-gruen/": {
+    "modified": "2026-08-23",
     "edited": "2026-08-23",
     "published": "2026-08-23"
   },
@@ -412,6 +482,11 @@
   "/bierwissen/wie-viel-bier-pro-person/": {
     "modified": "2026-11-26",
     "edited": "2026-11-17",
+    "published": "2026-08-23"
+  },
+  "/bierwissen/wie-viel-ist-eine-mass/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
     "published": "2026-08-23"
   },
   "/bierwissen/wie-viele-biermarken-gibt-es/": {
@@ -452,6 +527,11 @@
   "/bierwissen/wie-wird-bier-gebraut/": {
     "modified": "2026-11-26",
     "edited": "2026-11-17",
+    "published": "2026-08-23"
+  },
+  "/bierwissen/zucker-im-bier/": {
+    "modified": "2026-08-23",
+    "edited": "2026-08-23",
     "published": "2026-08-23"
   },
   "/datenschutz/": {
