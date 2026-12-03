@@ -1435,9 +1435,431 @@ function waveTwoFigures() {
   ];
 }
 
+// -------------------------------------------------- Dritte Welle: Bierwissen
+// Die sechzehn Seiten, die am 3. Dezember 2026 freigeschaltet wurden. Sie
+// waren die einzigen Bierwissen-Seiten ohne Abbildung.
+function waveThreeFigures() {
+  return [
+    {
+      slug: '/bierwissen/aus-welchen-zutaten-besteht-bier/',
+      file: 'bierwissen-zutaten',
+      template: 'ablauf',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Vier Zutaten, vier Aufgaben',
+        subtitle: 'Wasser, Malz, Hopfen und Hefe. Jede Zutat erfüllt mehrere Aufgaben zugleich und prägt das fertige Bier stärker, als die kurze Liste vermuten lässt.',
+        steps: [
+          { title: 'Wasser', body: 'Macht den größten Teil des Bieres aus. Mineralgehalt und Härte beeinflussen Maische, Gärung und Geschmack.' },
+          { title: 'Malz', body: 'Gekeimtes und gedarrtes Getreide. Helle Malze schmecken brotig, dunkle bringen Karamell, Kaffee oder Kakao.' },
+          { title: 'Hopfen', body: 'Liefert Bitterkeit und Aroma, trägt zur mikrobiologischen Stabilität bei und stützt den Schaum.' },
+          { title: 'Hefe', body: 'Macht aus Würze Bier. Neben Alkohol und Kohlensäure erzeugt sie die Aromastoffe des Gärcharakters.' }
+        ],
+        source: 'Zusammenstellung aus dem Text dieser Seite.'
+      },
+      alt: 'Die vier Grundzutaten des Bieres und ihre Aufgaben: Wasser prägt Maische, Gärung und Geschmack, Malz liefert Farbe und Getreidearomen, Hopfen Bitterkeit, Aroma und Stabilität, Hefe Alkohol, Kohlensäure und Gäraromen.',
+      caption: 'Wasser, Malz, Hopfen und Hefe im Überblick. Welche weiteren Zutaten erlaubt sind, hängt von Bierart und Herstellungsort ab.'
+    },
+    {
+      slug: '/bierwissen/bier-schnell-kuehlen/',
+      file: 'bierwissen-schnell-kuehlen',
+      template: 'kennzahlen',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Wie lange das Kühlen dauert',
+        subtitle: 'Am schnellsten kühlt Bier, wenn die Verpackung engen Kontakt mit einer kalten Flüssigkeit hat. Kalte Luft allein braucht ein Vielfaches der Zeit.',
+        tiles: [
+          { value: '5 – 10 Min.', unit: 'EISWASSER MIT SALZ', label: 'für eine 0,33-Liter-Flasche; eine 0,5-Liter-Flasche braucht etwas länger' },
+          { value: 'Stunden', unit: 'KÜHLSCHRANK', label: 'langsam, dafür ohne jedes Risiko für die Verpackung' },
+          { value: 'Minuten', unit: 'GEFRIERFACH', label: 'schnell, aber nur mit Timer — vergessenes Bier gefriert und sprengt die Verpackung' }
+        ],
+        note: 'Salz senkt den Schmelzpunkt des Eises, sodass das Wasser unter 0 °C kalt wird. Die größere Temperaturdifferenz zieht die Wärme schneller aus der Flasche.',
+        source: 'Angaben aus dem Text dieser Seite.'
+      },
+      alt: 'Kühldauer im Vergleich: In Eiswasser mit Salz ist eine 0,33-Liter-Flasche nach 5 bis 10 Minuten trinkfertig, im Kühlschrank dauert es Stunden, im Gefrierfach wenige Minuten, dort aber nur mit Timer.',
+      caption: 'Eiswasser mit Salz ist die schnellste sichere Methode. Das Gefrierfach geht ebenfalls schnell, verzeiht aber kein Vergessen.'
+    },
+    {
+      slug: '/bierwissen/bier-warm-und-wieder-kalt/',
+      file: 'bierwissen-warm-wieder-kalt',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Kurz warm oder lange heiß?',
+        subtitle: 'Erneutes Kühlen macht ein ungeöffnetes Bier nicht schlecht. Entscheidend ist, wie lange und wie warm es stand.',
+        columns: [
+          {
+            title: 'Unproblematisch',
+            rows: [
+              ['DAUER', 'einige Stunden bei normaler Raumtemperatur'],
+              ['ORT', 'Wohnung, schattiger Kofferraum, kurzer Transport'],
+              ['FOLGE', 'wieder kühlen und trinken'],
+              ['GESCHMACK', 'in der Regel unverändert']
+            ]
+          },
+          {
+            title: 'Heikel',
+            rows: [
+              ['DAUER', 'tagelang in direkter Sonne oder im heißen Auto'],
+              ['ORT', 'geschlossenes Auto im Sommer, Fensterbank, Heizungsnähe'],
+              ['FOLGE', 'Alterungsreaktionen laufen beschleunigt ab'],
+              ['GESCHMACK', 'pappig, leicht süßlich; Hopfenaromen verschwinden zuerst']
+            ]
+          }
+        ],
+        note: 'Warmes Bier wird nicht gesundheitsschädlich. Geprüft werden sollten Verpackung, Mindesthaltbarkeitsdatum, Geruch und ungewöhnliche Trübung.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Zwei Fälle im Vergleich: Einige Stunden bei Raumtemperatur sind unproblematisch, das Bier kann wieder gekühlt und getrunken werden. Tagelange Hitze im Auto oder in der Sonne beschleunigt Alterungsreaktionen, das Bier schmeckt dann pappig und verliert zuerst die Hopfenaromen.',
+      caption: 'Nicht die Temperaturschwankung allein zählt, sondern Dauer und Höhe der Wärme.'
+    },
+    {
+      slug: '/bierwissen/bieretikett-lesen/',
+      file: 'bierwissen-etikett',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Was auf dem Etikett stehen muss',
+        subtitle: 'Ein Bieretikett verrät mehr als Marke und Sorte. Manche Angaben sind vorgeschrieben, andere gibt die Brauerei freiwillig dazu.',
+        columns: [
+          {
+            title: 'Vorgeschrieben',
+            rows: [
+              ['ALKOHOL', 'in Volumenprozent, bei Getränken über 1,2 % vol'],
+              ['FÜLLMENGE', 'Inhalt der Flasche oder Dose'],
+              ['ZUTATEN', 'in absteigender Reihenfolge, Allergene hervorgehoben'],
+              ['MHD UND LOS', 'Mindesthaltbarkeit und Zuordnung zur Charge']
+            ]
+          },
+          {
+            title: 'Oft freiwillig',
+            rows: [
+              ['NÄHRWERTE', 'Energie, Kohlenhydrate, Zucker und weitere Werte'],
+              ['STAMMWÜRZE', 'auf deutschen Standardbieren nicht immer zu finden'],
+              ['IBU', 'die analytische Bittere, häufiger bei Craftbrauereien'],
+              ['BRAUART', 'Hinweise wie naturtrüb, unfiltriert oder kaltgehopft']
+            ]
+          }
+        ],
+        note: 'Getreide wie Gerste oder Weizen enthält Gluten und wird in der Zutatenliste hervorgehoben. Der Stilname allein ist dafür keine verlässliche Auskunft.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Pflichtangaben auf dem Bieretikett sind Alkoholgehalt in Volumenprozent bei über 1,2 Prozent, Füllmenge, Zutaten mit hervorgehobenen Allergenen sowie Mindesthaltbarkeitsdatum und Loskennzeichnung. Freiwillig sind meist Nährwerte, Stammwürze, IBU und Hinweise zur Brauart.',
+      caption: 'Pflicht und Kür auf dem Etikett. Nährwerte sind bei Bier über 1,2 Prozent nicht im gleichen Umfang verpflichtend wie bei Lebensmitteln.'
+    },
+    {
+      slug: '/bierwissen/bierflaschen-groessen/',
+      file: 'bierwissen-flaschengroessen',
+      template: 'balken',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Bierflaschen-Größen in Deutschland',
+        subtitle: 'Zwei Größen decken den größten Teil des Marktes ab. Daneben gibt es kleine Portionsflaschen und große Spezialformate.',
+        unit: 'INHALT IN LITERN',
+        items: [
+          { label: '0,5 Liter', sublabel: 'Helles, Weizen, Export, viele Mehrwegbiere', value: 0.5, valueLabel: '0,5 l' },
+          { label: '0,33 Liter', sublabel: 'Pils, Craftbier, Longneck und Steinie', value: 0.33, valueLabel: '0,33 l' },
+          { label: '0,25 Liter', sublabel: 'kleine Portionen, einzelne regionale Produkte', value: 0.25, valueLabel: '0,25 l', fill: T.green },
+          { label: '0,75 Liter', sublabel: 'Spezialbiere und Flaschenreifung', value: 0.75, valueLabel: '0,75 l', fill: T.green }
+        ],
+        note: 'Longneck, NRW-Flasche, Euroflasche und Steinie beschreiben Formen, nicht Inhalte. Mehrere Formen können dieselbe Füllmenge haben.',
+        source: 'Zusammenstellung aus der Tabelle dieser Seite.'
+      },
+      alt: 'Die verbreiteten Bierflaschengrößen in Deutschland: 0,5 Liter für Helles, Weizen und Export, 0,33 Liter für Pils und Craftbier, dazu 0,25 Liter für kleine Portionen und 0,75 Liter für Spezialbiere.',
+      caption: 'Vier gängige Füllmengen. Für den Mengen- und Preisvergleich zählt die Volumenangabe, nicht die Flaschenform.'
+    },
+    {
+      slug: '/bierwissen/bierkasten-groessen/',
+      file: 'bierwissen-kastengroessen',
+      template: 'kennzahlen',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Die verbreiteten Kastengrößen',
+        subtitle: 'Bierkästen sind nicht einheitlich genormt. Zwei Gebinde decken den Alltag ab, daneben gibt es halbe, kompakte und gemischte Kästen.',
+        tiles: [
+          { value: '20 × 0,5 l', unit: 'KLASSISCHER VOLLKASTEN', label: 'ergibt rund 10 Liter Bier' },
+          { value: '24 × 0,33 l', unit: 'DER ZWEITE STANDARD', label: 'ergibt rund 8 Liter Bier' },
+          { value: '11er-Kasten', unit: 'KOMPAKT', label: 'leichter zu tragen, enthält aber nur rund die Hälfte' }
+        ],
+        note: 'Die Außenmaße hängen vom Flaschenpool ab. Für Regale, Kühlschränke oder Transportboxen sollte immer der konkrete Kasten gemessen werden.',
+        source: 'Zusammenstellung aus dem Text dieser Seite.'
+      },
+      alt: 'Die verbreiteten Bierkästen: 20 Flaschen à 0,5 Liter ergeben rund 10 Liter, 24 Flaschen à 0,33 Liter rund 8 Liter. Ein kompakter 11er-Kasten ist leichter zu tragen, enthält aber nur rund die Hälfte.',
+      caption: 'Für den Preisvergleich zählt die Gesamtmenge in Litern, nicht die Zahl der Flaschen.'
+    },
+    {
+      slug: '/bierwissen/dosenbier-haltbarkeit/',
+      file: 'bierwissen-dosenhaltbarkeit',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Dose prüfen: trinken oder entsorgen?',
+        subtitle: 'Die Dose schützt den Inhalt vollständig vor Licht und sehr gut vor Sauerstoff. Entscheidend ist ihr Zustand, nicht allein das aufgedruckte Datum.',
+        columns: [
+          {
+            title: 'Unbedenklich',
+            rows: [
+              ['DOSE', 'dicht, Naht und Deckel unbeschädigt'],
+              ['DELLE', 'kleine äußere Delle ohne Beschädigung der Naht'],
+              ['MHD', 'überschritten, Dose aber unversehrt'],
+              ['PRÜFUNG', 'Augen, Nase und ein kleiner Probeschluck']
+            ]
+          },
+          {
+            title: 'Nicht mehr trinken',
+            rows: [
+              ['DOSE', 'undicht oder stark aufgebläht'],
+              ['NAHT', 'korrodiert oder tief beschädigt'],
+              ['WÖLBUNG', 'deutet auf Gasbildung hin — ungeöffnet entsorgen'],
+              ['GERUCH', 'ungewöhnlich oder auffällig beim Öffnen']
+            ]
+          }
+        ],
+        note: 'Das Mindesthaltbarkeitsdatum ist kein Verbrauchsdatum. Die ursprüngliche Frische ist danach allerdings nicht mehr garantiert.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Dosenbier prüfen: Eine dichte Dose mit unbeschädigter Naht ist auch nach dem Mindesthaltbarkeitsdatum unbedenklich, eine kleine Delle ebenfalls. Undichte, stark aufgeblähte oder an der Naht korrodierte Dosen gehören ungeöffnet entsorgt.',
+      caption: 'Der Zustand der Dose sagt mehr als das aufgedruckte Datum.'
+    },
+    {
+      slug: '/bierwissen/gefriertemperatur-bier/',
+      file: 'bierwissen-gefrierpunkt',
+      template: 'kennzahlen',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Wann Bier gefriert',
+        subtitle: 'Bier gefriert nicht bei 0 °C. Alkohol und gelöste Stoffe senken den Gefrierpunkt, und zwar je nach Stärke unterschiedlich weit.',
+        tiles: [
+          { value: '−2 bis −3 °C', unit: 'VIELE VOLLBIERE', label: 'grober Bereich, in dem sich die ersten Eiskristalle bilden' },
+          { value: 'früher', unit: 'ALKOHOLFREIES BIER', label: 'ihm fehlt der gefrierpunktsenkende Alkohol weitgehend' },
+          { value: 'später', unit: 'STARKBIER', label: 'verträgt etwas niedrigere Temperaturen' }
+        ],
+        note: 'Haushaltsgefriergeräte arbeiten deutlich unter diesen Werten. Bleibt eine Flasche lange genug darin, dehnt sich der Inhalt aus und kann Glas oder Dose beschädigen.',
+        source: 'Näherungswerte aus dem Text dieser Seite, keine Garantie für ein konkretes Produkt.'
+      },
+      alt: 'Gefrierpunkte von Bier: Viele Vollbiere beginnen grob bei minus 2 bis minus 3 Grad zu gefrieren. Alkoholfreies Bier gefriert früher, weil ihm der Alkohol fehlt, Starkbier verträgt etwas niedrigere Temperaturen.',
+      caption: 'Der Gefrierpunkt hängt am Alkoholgehalt. Das Gefrierfach liegt bei jedem Bier deutlich darunter.'
+    },
+    {
+      slug: '/bierwissen/geoeffnetes-bier-haltbar/',
+      file: 'bierwissen-geoeffnet',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Angebrochenes Bier: aufheben oder weg?',
+        subtitle: 'Geöffnetes Bier ist vor allem ein Qualitätsproblem. Kohlensäure entweicht, Sauerstoff verändert das Aroma, und Fremdgerüche werden aufgenommen.',
+        columns: [
+          {
+            title: 'Noch verwendbar',
+            rows: [
+              ['ZUSTAND', 'gut verschlossen und durchgehend kalt gestellt'],
+              ['ZEIT', 'meist bis zum nächsten Tag'],
+              ['GESCHMACK', 'trinkbar, aber deutlich weniger frisch'],
+              ['SONST', 'schales, unauffälliges Bier passt je nach Rezept zum Kochen']
+            ]
+          },
+          {
+            title: 'Besser entsorgen',
+            rows: [
+              ['GERUCH', 'ungewöhnlich oder auffällig'],
+              ['TRINKEN', 'direkt aus der Flasche getrunken und danach warm gelagert'],
+              ['SICHTBAR', 'Verunreinigung im Gebinde'],
+              ['PERSONEN', 'für empfindliche Personen gar nicht erst aufbewahren']
+            ]
+          }
+        ],
+        note: 'Ein verdorben wirkendes Bier wird auch durch Kochen oder Backen nicht wieder geeignet.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Angebrochenes Bier ist gut verschlossen und kalt meist bis zum nächsten Tag verwendbar, schmeckt dann aber weniger frisch. Entsorgt werden sollte es bei ungewöhnlichem Geruch, sichtbarer Verunreinigung oder wenn direkt aus der Flasche getrunken und danach warm gelagert wurde.',
+      caption: 'Ein dichter Verschluss und Kälte entscheiden, nicht die verstrichene Zeit allein.'
+    },
+    {
+      slug: '/bierwissen/kohlenhydrate-bier/',
+      file: 'bierwissen-kohlenhydrate',
+      template: 'kennzahlen',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Vom Etikett zur Flasche rechnen',
+        subtitle: 'Nährwerte stehen je 100 Milliliter. Für das ganze Gebinde wird der Wert mit dem passenden Faktor multipliziert.',
+        tiles: [
+          { value: '× 3,3', unit: '0,33-LITER-FLASCHE', label: 'Wert je 100 Milliliter mal 3,3' },
+          { value: '× 5', unit: '0,5-LITER-FLASCHE', label: 'Beispiel: 3 Gramm je 100 Milliliter ergeben 15 Gramm' },
+          { value: '× 10', unit: 'EINE MASS', label: 'Wert je 100 Milliliter mal 10' }
+        ],
+        note: 'Die Angabe „Kohlenhydrate“ umfasst mehr als Zucker. Zwei Produkte können denselben Zuckergehalt, aber unterschiedliche Gesamtkohlenhydrate haben.',
+        source: 'Rechenweg aus dem Text dieser Seite.'
+      },
+      alt: 'Umrechnung der Nährwerte vom Etikett: Der Wert je 100 Milliliter wird für eine 0,33-Liter-Flasche mit 3,3 multipliziert, für eine 0,5-Liter-Flasche mit 5 und für eine Maß mit 10. Beispiel: 3 Gramm je 100 Milliliter ergeben 15 Gramm in 0,5 Litern.',
+      caption: 'Für verlässliche Werte zählt die Nährwerttabelle des konkreten Produkts, nicht der Bierstil.'
+    },
+    {
+      slug: '/bierwissen/naturtrueb-unfiltriert/',
+      file: 'bierwissen-naturtrueb',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Naturtrüb oder filtriert',
+        subtitle: 'Naturtrübes Bier wurde nicht vollständig von Hefe und Trubstoffen befreit. Das ist bei entsprechend gekennzeichneten Bieren normal und kein Zeichen für Verderb.',
+        columns: [
+          {
+            title: 'Naturtrüb',
+            rows: [
+              ['AUSSEHEN', 'wolkig, bildet mit der Zeit Bodensatz'],
+              ['MUNDGEFÜHL', 'oft voller und weicher durch die Trubstoffe'],
+              ['LAGERUNG', 'empfindlicher gegen lange und warme Lagerung'],
+              ['EINSCHENKEN', 'beim Hefeweizen wird der Satz bewusst aufgeschwenkt']
+            ]
+          },
+          {
+            title: 'Filtriert',
+            rows: [
+              ['AUSSEHEN', 'klar, ohne Bodensatz'],
+              ['MUNDGEFÜHL', 'schlanker, wirkt häufig trockener'],
+              ['LAGERUNG', 'etwas unempfindlicher'],
+              ['EINSCHENKEN', 'ohne Rücksicht auf einen Satz']
+            ]
+          }
+        ],
+        note: 'Der Geschmack hängt weiterhin vom Grundbier ab: Ein naturtrübes Pils bleibt hopfenbetont, ein Kellerbier eher malzig und hefig.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Naturtrübes Bier sieht wolkig aus, bildet Bodensatz, wirkt voller und weicher und reagiert empfindlicher auf warme Lagerung. Filtriertes Bier ist klar, wirkt schlanker und trockener und ist etwas unempfindlicher.',
+      caption: 'Die Trübung verändert Aussehen und Mundgefühl, nicht den Charakter des Grundbiers.'
+    },
+    {
+      slug: '/bierwissen/partyfass-haltbarkeit/',
+      file: 'bierwissen-partyfass',
+      template: 'kennzahlen',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Das 5-Liter-Fass in Zahlen',
+        subtitle: 'Wie lange ein angestochenes Fass hält, entscheidet das System. Strömt beim Zapfen Luft nach, verliert das Bier schnell Kohlensäure und Frische.',
+        tiles: [
+          { value: '10', unit: 'HALBE, THEORETISCH', label: 'fünf Liter geteilt durch 0,5 Liter' },
+          { value: '8 – 9', unit: 'HALBE, PRAKTISCH', label: 'durch Schaum und Restmenge im Fass' },
+          { value: 'Stunden', unit: 'OHNE CO₂-DRUCK', label: 'möglichst am selben Tag verbrauchen; Systeme mit Druck schützen länger' }
+        ],
+        note: 'Nach dem Transport sollte das Fass einige Stunden kühl und aufrecht stehen, sonst schäumt es beim Zapfen stark über.',
+        source: 'Angaben aus dem Text dieser Seite. Maßgeblich sind die Herstellerhinweise.'
+      },
+      alt: 'Ein 5-Liter-Partyfass ergibt theoretisch zehn Halbe, praktisch meist acht bis neun. Ohne CO₂-Druck hält ein angestochenes Fass nur Stunden und sollte am selben Tag verbraucht werden.',
+      caption: 'Theorie und Praxis liegen beim Partyfass rund ein bis zwei Gläser auseinander.'
+    },
+    {
+      slug: '/bierwissen/reiner-alkohol-im-bier/',
+      file: 'bierwissen-reiner-alkohol',
+      template: 'balken',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Reiner Alkohol je Gebinde',
+        subtitle: 'Die Grammmenge folgt aus Volumen und Alkoholgehalt. Ein halber Liter mit 5 Prozent enthält rund 20 Gramm reinen Alkohol.',
+        unit: 'REINER ALKOHOL IN GRAMM',
+        items: [
+          { label: '0,5 l mit 0,5 % vol', sublabel: 'alkoholfreies Bier', value: 2, valueLabel: '2 g', fill: T.green },
+          { label: '0,33 l mit 5 % vol', sublabel: 'kleine Flasche', value: 13, valueLabel: '13 g' },
+          { label: '0,5 l mit 5 % vol', sublabel: 'die Halbe', value: 20, valueLabel: '20 g' },
+          { label: '1,0 l mit 6 % vol', sublabel: 'eine Maß Festbier', value: 47, valueLabel: '47 g' }
+        ],
+        note: 'Die Rechnung sagt nichts über die Blutalkoholkonzentration aus. Diese hängt von Körper, Zeit, Essen und weiteren Faktoren ab.',
+        source: 'Werte aus der Tabelle dieser Seite, gerechnet mit 0,789 Gramm je Milliliter Ethanol.'
+      },
+      alt: 'Reiner Alkohol je Gebinde: 0,5 Liter alkoholfreies Bier mit 0,5 Prozent enthalten 2 Gramm, 0,33 Liter mit 5 Prozent 13 Gramm, 0,5 Liter mit 5 Prozent 20 Gramm und ein Liter mit 6 Prozent 47 Gramm.',
+      caption: 'Dieselbe Menge, andere Stärke: Zwischen 2 und 47 Gramm liegt der Unterschied zwischen alkoholfrei und einer Maß Festbier.'
+    },
+    {
+      slug: '/bierwissen/warum-bierflaschen-braun-gruen/',
+      file: 'bierwissen-flaschenfarbe',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Braunes und grünes Glas im Vergleich',
+        subtitle: 'Licht reagiert mit Hopfenbestandteilen und erzeugt einen unangenehmen, oft als „skunkig“ beschriebenen Geruch. Die Glasfarbe entscheidet, wie viel davon durchkommt.',
+        columns: [
+          {
+            title: 'Braunglas',
+            rows: [
+              ['LICHTSCHUTZ', 'filtert den kritischen blauen Lichtanteil am besten'],
+              ['VERBREITUNG', 'Standard für lichtempfindliche Biere'],
+              ['LAGERUNG', 'verzeiht helle Standorte eher'],
+              ['TRADITION', 'rein funktional gewählt']
+            ]
+          },
+          {
+            title: 'Grünglas',
+            rows: [
+              ['LICHTSCHUTZ', 'lässt mehr vom kritischen Lichtanteil durch'],
+              ['VERBREITUNG', 'bei einzelnen Marken Teil der Gestaltung'],
+              ['LAGERUNG', 'auf Karton und dunkle Lagerung angewiesen'],
+              ['TRADITION', 'gewachsene Markenoptik, teils mit stabileren Hopfenextrakten']
+            ]
+          }
+        ],
+        note: 'Eine Dose schirmt den Inhalt vollständig ab. Das bedeutet nicht automatisch besseren Geschmack — Rezeptur, Frische, Lagerung und sauberer Ausschank bleiben entscheidend.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Braunes Glas filtert den kritischen blauen Lichtanteil am besten und ist Standard für lichtempfindliche Biere. Grünes Glas lässt mehr Licht durch und ist auf Karton und dunkle Lagerung angewiesen, wird aber von einzelnen Marken aus Tradition verwendet.',
+      caption: 'Unabhängig von der Farbe gilt: Bierflaschen gehören dunkel. Direkte Sonne ist für jede Flasche ungünstig.'
+    },
+    {
+      slug: '/bierwissen/wie-viel-ist-eine-mass/',
+      file: 'bierwissen-mass',
+      template: 'kennzahlen',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Eine Maß in anderen Maßen',
+        subtitle: 'Eine Maß entspricht einem Liter. Das Wort bezeichnet die Volumenmenge und im Alltag auch den großen Krug, in dem auf dem Oktoberfest ausgeschenkt wird.',
+        tiles: [
+          { value: '1 Liter', unit: 'EINE MASS', label: 'die Volumenmenge, nicht die Krugform' },
+          { value: '2 Halbe', unit: 'ZU 0,5 LITER', label: 'entsprechend doppelter Alkohol- und Kaloriengehalt' },
+          { value: '3 Flaschen', unit: 'ZU 0,33 LITER', label: 'ungefähr; drei Flaschen ergeben nur 0,99 Liter' }
+        ],
+        note: 'Entscheidend ist der Eich- beziehungsweise Füllstrich am Glas. Schaum gehört zum Bier, darf die Flüssigkeitsmenge aber nicht dauerhaft deutlich darunter drücken.',
+        source: 'Umrechnung aus dem Text dieser Seite.'
+      },
+      alt: 'Eine Maß entspricht einem Liter, also zwei Halben zu 0,5 Liter oder ungefähr drei Flaschen zu 0,33 Liter, die zusammen allerdings nur 0,99 Liter ergeben.',
+      caption: 'Doppelte Menge heißt doppelter Alkohol und doppelte Kalorien gegenüber einer Halben desselben Biers.'
+    },
+    {
+      slug: '/bierwissen/zucker-im-bier/',
+      file: 'bierwissen-zucker',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Wo der Zucker im Bier sitzt',
+        subtitle: 'Der Zuckergehalt hängt an Bierstil und Herstellungsverfahren. Durchgegorene Biere liegen niedrig, Mischgetränke und manche alkoholfreien Produkte deutlich darüber.',
+        columns: [
+          {
+            title: 'Eher wenig',
+            rows: [
+              ['TYPISCH', 'durchgegorene Biere wie Pils oder Helles'],
+              ['GRÖSSENORDNUNG', 'häufig unter einem Gramm je 100 Milliliter'],
+              ['URSACHE', 'die Hefe hat fast den gesamten Malzzucker vergoren'],
+              ['ACHTUNG', 'wenig Zucker heißt nicht wenig Kohlenhydrate']
+            ]
+          },
+          {
+            title: 'Eher mehr',
+            rows: [
+              ['TYPISCH', 'Radler, Biermischgetränke, manche alkoholfreien Biere'],
+              ['URSACHE BEI RADLER', 'die Limonade bringt zusätzlichen Zucker mit'],
+              ['URSACHE ALKOHOLFREI', 'bei gestoppter Gärung bleibt Malzzucker unvergoren'],
+              ['ACHTUNG', 'alkoholfrei bedeutet nicht automatisch zuckerarm']
+            ]
+          }
+        ],
+        note: 'In der Nährwerttabelle steht der Wert je 100 Milliliter. Für die ganze Flasche wird er mit 3,3 oder 5 multipliziert.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Durchgegorene Biere wie Pils oder Helles enthalten häufig unter einem Gramm Zucker je 100 Milliliter, weil die Hefe fast den gesamten Malzzucker vergoren hat. Radler, Biermischgetränke und manche alkoholfreien Biere liegen deutlich darüber.',
+      caption: 'Alkoholfrei heißt nicht zuckerarm: Wird die Gärung gestoppt, bleibt Malzzucker im Bier.'
+    },
+    {
+      slug: '/bierwissen/bier-und-essen/',
+      file: 'bierwissen-bier-und-essen',
+      template: 'ablauf',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Drei Regeln, in dieser Reihenfolge',
+        subtitle: 'Entscheidend ist zuerst die Intensität — ein kräftiges Gericht übertönt ein zartes Bier und umgekehrt. Stimmt die Stärke, bleiben zwei Wege.',
+        steps: [
+          { title: 'Intensität vor Geschmack', body: 'Je länger ein Gericht gegart wurde und je dunkler es aussieht, desto kräftiger darf das Bier sein. Diese Regel schlägt die beiden folgenden.' },
+          { title: 'Verstärken', body: 'Gleiche Aromen vertiefen sich gegenseitig: Röstmalz zu Gegrilltem, Karamell zu Gebratenem, Fruchtester zu Obst.' },
+          { title: 'Ausgleichen', body: 'Gegensätze räumen auf: Bittere und Kohlensäure gegen Fett, Säure gegen Süße, Malzsüße gegen Schärfe.' }
+        ],
+        source: 'Zusammenstellung aus dem Text dieser Seite.'
+      },
+      alt: 'Drei Regeln für Bier und Essen in ihrer Reihenfolge: Erst die Intensität abgleichen, denn ein kräftiges Gericht übertönt ein zartes Bier. Dann entweder gleiche Aromen verstärken oder Gegensätze ausgleichen.',
+      caption: 'Die Intensitätsregel steht vor den beiden anderen. Ein aromatisch perfekt gewähltes Bier nützt nichts, wenn es das Essen erschlägt.'
+    }
+  ];
+}
+
 export function catalogue() {
   const published = publishedSlugs();
-  const all = [...styleFigures(), ...duelFigures(), ...manualFigures(), ...waveTwoFigures()];
+  const all = [...styleFigures(), ...duelFigures(), ...manualFigures(), ...waveTwoFigures(), ...waveThreeFigures()];
   const kept = all.filter((figure) => published.has(figure.slug));
   const dropped = all.filter((figure) => !published.has(figure.slug));
   return { figures: kept, dropped };

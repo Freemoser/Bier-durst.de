@@ -774,5 +774,141 @@
     "alt": "Drei Planungsszenarien des Biermengenrechners: knapp mit wenig Reserve, normal als ausgewogene Annahme und großzügig mit Puffer für längere Feiern.",
     "caption": "Das mittlere Szenario ist ein Einkaufsvorschlag, keine richtige Trinkmenge. Deshalb nennt der Rechner alle drei.",
     "template": "kennzahlen"
+  },
+  "/bierwissen/aus-welchen-zutaten-besteht-bier/": {
+    "src": "/grafik/bierwissen-zutaten.5cfdbb5d.png",
+    "width": 1100,
+    "height": 1623,
+    "alt": "Die vier Grundzutaten des Bieres und ihre Aufgaben: Wasser prägt Maische, Gärung und Geschmack, Malz liefert Farbe und Getreidearomen, Hopfen Bitterkeit, Aroma und Stabilität, Hefe Alkohol, Kohlensäure und Gäraromen.",
+    "caption": "Wasser, Malz, Hopfen und Hefe im Überblick. Welche weiteren Zutaten erlaubt sind, hängt von Bierart und Herstellungsort ab.",
+    "template": "ablauf"
+  },
+  "/bierwissen/bier-schnell-kuehlen/": {
+    "src": "/grafik/bierwissen-schnell-kuehlen.8962e1a1.png",
+    "width": 1100,
+    "height": 1691,
+    "alt": "Kühldauer im Vergleich: In Eiswasser mit Salz ist eine 0,33-Liter-Flasche nach 5 bis 10 Minuten trinkfertig, im Kühlschrank dauert es Stunden, im Gefrierfach wenige Minuten, dort aber nur mit Timer.",
+    "caption": "Eiswasser mit Salz ist die schnellste sichere Methode. Das Gefrierfach geht ebenfalls schnell, verzeiht aber kein Vergessen.",
+    "template": "kennzahlen"
+  },
+  "/bierwissen/bier-warm-und-wieder-kalt/": {
+    "src": "/grafik/bierwissen-warm-wieder-kalt.daac6af3.png",
+    "width": 1100,
+    "height": 2049,
+    "alt": "Zwei Fälle im Vergleich: Einige Stunden bei Raumtemperatur sind unproblematisch, das Bier kann wieder gekühlt und getrunken werden. Tagelange Hitze im Auto oder in der Sonne beschleunigt Alterungsreaktionen, das Bier schmeckt dann pappig und verliert zuerst die Hopfenaromen.",
+    "caption": "Nicht die Temperaturschwankung allein zählt, sondern Dauer und Höhe der Wärme.",
+    "template": "zweiwege"
+  },
+  "/bierwissen/bieretikett-lesen/": {
+    "src": "/grafik/bierwissen-etikett.5d9b8295.png",
+    "width": 1100,
+    "height": 2120,
+    "alt": "Pflichtangaben auf dem Bieretikett sind Alkoholgehalt in Volumenprozent bei über 1,2 Prozent, Füllmenge, Zutaten mit hervorgehobenen Allergenen sowie Mindesthaltbarkeitsdatum und Loskennzeichnung. Freiwillig sind meist Nährwerte, Stammwürze, IBU und Hinweise zur Brauart.",
+    "caption": "Pflicht und Kür auf dem Etikett. Nährwerte sind bei Bier über 1,2 Prozent nicht im gleichen Umfang verpflichtend wie bei Lebensmitteln.",
+    "template": "zweiwege"
+  },
+  "/bierwissen/bierflaschen-groessen/": {
+    "src": "/grafik/bierwissen-flaschengroessen.32b2b666.png",
+    "width": 1100,
+    "height": 1849,
+    "alt": "Die verbreiteten Bierflaschengrößen in Deutschland: 0,5 Liter für Helles, Weizen und Export, 0,33 Liter für Pils und Craftbier, dazu 0,25 Liter für kleine Portionen und 0,75 Liter für Spezialbiere.",
+    "caption": "Vier gängige Füllmengen. Für den Mengen- und Preisvergleich zählt die Volumenangabe, nicht die Flaschenform.",
+    "template": "balken"
+  },
+  "/bierwissen/bierkasten-groessen/": {
+    "src": "/grafik/bierwissen-kastengroessen.4bff50a5.png",
+    "width": 1100,
+    "height": 1621,
+    "alt": "Die verbreiteten Bierkästen: 20 Flaschen à 0,5 Liter ergeben rund 10 Liter, 24 Flaschen à 0,33 Liter rund 8 Liter. Ein kompakter 11er-Kasten ist leichter zu tragen, enthält aber nur rund die Hälfte.",
+    "caption": "Für den Preisvergleich zählt die Gesamtmenge in Litern, nicht die Zahl der Flaschen.",
+    "template": "kennzahlen"
+  },
+  "/bierwissen/dosenbier-haltbarkeit/": {
+    "src": "/grafik/bierwissen-dosenhaltbarkeit.c5047287.png",
+    "width": 1100,
+    "height": 2029,
+    "alt": "Dosenbier prüfen: Eine dichte Dose mit unbeschädigter Naht ist auch nach dem Mindesthaltbarkeitsdatum unbedenklich, eine kleine Delle ebenfalls. Undichte, stark aufgeblähte oder an der Naht korrodierte Dosen gehören ungeöffnet entsorgt.",
+    "caption": "Der Zustand der Dose sagt mehr als das aufgedruckte Datum.",
+    "template": "zweiwege"
+  },
+  "/bierwissen/gefriertemperatur-bier/": {
+    "src": "/grafik/bierwissen-gefrierpunkt.415c26ca.png",
+    "width": 1100,
+    "height": 1595,
+    "alt": "Gefrierpunkte von Bier: Viele Vollbiere beginnen grob bei minus 2 bis minus 3 Grad zu gefrieren. Alkoholfreies Bier gefriert früher, weil ihm der Alkohol fehlt, Starkbier verträgt etwas niedrigere Temperaturen.",
+    "caption": "Der Gefrierpunkt hängt am Alkoholgehalt. Das Gefrierfach liegt bei jedem Bier deutlich darunter.",
+    "template": "kennzahlen"
+  },
+  "/bierwissen/geoeffnetes-bier-haltbar/": {
+    "src": "/grafik/bierwissen-geoeffnet.f4bedf05.png",
+    "width": 1100,
+    "height": 2115,
+    "alt": "Angebrochenes Bier ist gut verschlossen und kalt meist bis zum nächsten Tag verwendbar, schmeckt dann aber weniger frisch. Entsorgt werden sollte es bei ungewöhnlichem Geruch, sichtbarer Verunreinigung oder wenn direkt aus der Flasche getrunken und danach warm gelagert wurde.",
+    "caption": "Ein dichter Verschluss und Kälte entscheiden, nicht die verstrichene Zeit allein.",
+    "template": "zweiwege"
+  },
+  "/bierwissen/kohlenhydrate-bier/": {
+    "src": "/grafik/bierwissen-kohlenhydrate.bb63650a.png",
+    "width": 1100,
+    "height": 1570,
+    "alt": "Umrechnung der Nährwerte vom Etikett: Der Wert je 100 Milliliter wird für eine 0,33-Liter-Flasche mit 3,3 multipliziert, für eine 0,5-Liter-Flasche mit 5 und für eine Maß mit 10. Beispiel: 3 Gramm je 100 Milliliter ergeben 15 Gramm in 0,5 Litern.",
+    "caption": "Für verlässliche Werte zählt die Nährwerttabelle des konkreten Produkts, nicht der Bierstil.",
+    "template": "kennzahlen"
+  },
+  "/bierwissen/naturtrueb-unfiltriert/": {
+    "src": "/grafik/bierwissen-naturtrueb.d464b376.png",
+    "width": 1100,
+    "height": 2054,
+    "alt": "Naturtrübes Bier sieht wolkig aus, bildet Bodensatz, wirkt voller und weicher und reagiert empfindlicher auf warme Lagerung. Filtriertes Bier ist klar, wirkt schlanker und trockener und ist etwas unempfindlicher.",
+    "caption": "Die Trübung verändert Aussehen und Mundgefühl, nicht den Charakter des Grundbiers.",
+    "template": "zweiwege"
+  },
+  "/bierwissen/partyfass-haltbarkeit/": {
+    "src": "/grafik/bierwissen-partyfass.7c786d67.png",
+    "width": 1100,
+    "height": 1686,
+    "alt": "Ein 5-Liter-Partyfass ergibt theoretisch zehn Halbe, praktisch meist acht bis neun. Ohne CO₂-Druck hält ein angestochenes Fass nur Stunden und sollte am selben Tag verbraucht werden.",
+    "caption": "Theorie und Praxis liegen beim Partyfass rund ein bis zwei Gläser auseinander.",
+    "template": "kennzahlen"
+  },
+  "/bierwissen/reiner-alkohol-im-bier/": {
+    "src": "/grafik/bierwissen-reiner-alkohol.0f9dbfa7.png",
+    "width": 1100,
+    "height": 1823,
+    "alt": "Reiner Alkohol je Gebinde: 0,5 Liter alkoholfreies Bier mit 0,5 Prozent enthalten 2 Gramm, 0,33 Liter mit 5 Prozent 13 Gramm, 0,5 Liter mit 5 Prozent 20 Gramm und ein Liter mit 6 Prozent 47 Gramm.",
+    "caption": "Dieselbe Menge, andere Stärke: Zwischen 2 und 47 Gramm liegt der Unterschied zwischen alkoholfrei und einer Maß Festbier.",
+    "template": "balken"
+  },
+  "/bierwissen/warum-bierflaschen-braun-gruen/": {
+    "src": "/grafik/bierwissen-flaschenfarbe.117d67f4.png",
+    "width": 1100,
+    "height": 2176,
+    "alt": "Braunes Glas filtert den kritischen blauen Lichtanteil am besten und ist Standard für lichtempfindliche Biere. Grünes Glas lässt mehr Licht durch und ist auf Karton und dunkle Lagerung angewiesen, wird aber von einzelnen Marken aus Tradition verwendet.",
+    "caption": "Unabhängig von der Farbe gilt: Bierflaschen gehören dunkel. Direkte Sonne ist für jede Flasche ungünstig.",
+    "template": "zweiwege"
+  },
+  "/bierwissen/wie-viel-ist-eine-mass/": {
+    "src": "/grafik/bierwissen-mass.c0788dbc.png",
+    "width": 1100,
+    "height": 1550,
+    "alt": "Eine Maß entspricht einem Liter, also zwei Halben zu 0,5 Liter oder ungefähr drei Flaschen zu 0,33 Liter, die zusammen allerdings nur 0,99 Liter ergeben.",
+    "caption": "Doppelte Menge heißt doppelter Alkohol und doppelte Kalorien gegenüber einer Halben desselben Biers.",
+    "template": "kennzahlen"
+  },
+  "/bierwissen/zucker-im-bier/": {
+    "src": "/grafik/bierwissen-zucker.a5dac5bb.png",
+    "width": 1100,
+    "height": 2095,
+    "alt": "Durchgegorene Biere wie Pils oder Helles enthalten häufig unter einem Gramm Zucker je 100 Milliliter, weil die Hefe fast den gesamten Malzzucker vergoren hat. Radler, Biermischgetränke und manche alkoholfreien Biere liegen deutlich darüber.",
+    "caption": "Alkoholfrei heißt nicht zuckerarm: Wird die Gärung gestoppt, bleibt Malzzucker im Bier.",
+    "template": "zweiwege"
+  },
+  "/bierwissen/bier-und-essen/": {
+    "src": "/grafik/bierwissen-bier-und-essen.b9a23d47.png",
+    "width": 1100,
+    "height": 1443,
+    "alt": "Drei Regeln für Bier und Essen in ihrer Reihenfolge: Erst die Intensität abgleichen, denn ein kräftiges Gericht übertönt ein zartes Bier. Dann entweder gleiche Aromen verstärken oder Gegensätze ausgleichen.",
+    "caption": "Die Intensitätsregel steht vor den beiden anderen. Ein aromatisch perfekt gewähltes Bier nützt nichts, wenn es das Essen erschlägt.",
+    "template": "ablauf"
   }
 }
