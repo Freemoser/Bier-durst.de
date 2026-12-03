@@ -20,7 +20,7 @@ const adsConfigured = /^ca-pub-\d{16}$/.test(publisherId) && /^https:\/\//.test(
     <meta name="description" content={description} />
     <meta name="robots" content={robots} />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com; upgrade-insecure-requests" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'; img-src 'self' data: https://www.google-analytics.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com; upgrade-insecure-requests" />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" type="application/rss+xml" title="BierDurst.org RSS" href="https://bierdurst.org/rss.xml" />
     <meta property="og:type" content={pageType === 'home' ? 'website' : 'article'} />
