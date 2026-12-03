@@ -79,4 +79,5 @@ Normales Hefeweizen sollte meist frisch getrunken werden. Starke Weizenböcke k�
 - [Bierwissen](/bierwissen/)
 - [Wie viele Kalorien hat Bier?](/bierwissen/wie-viele-kalorien-hat-bier/)
 - [Wie viel Alkohol hat Bier?](/bierwissen/wie-viel-alkohol-hat-bier/)
+- [Warum sind Bierflaschen braun oder grün?](/bierwissen/warum-bierflaschen-braun-gruen/)
 - [Bierrechner](/bier-rechner/)

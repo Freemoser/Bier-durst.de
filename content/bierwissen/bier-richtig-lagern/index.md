@@ -73,5 +73,6 @@ Für viele Alltagsbiere ist ein gleichmäßig kühler Bereich im einstelligen bi
 
 - [Bierwissen](/bierwissen/)
 - [Bier einfrieren: Was passiert im Gefrierschrank?](/bierwissen/bier-einfrieren/)
+- [Warum sind Bierflaschen braun oder grün?](/bierwissen/warum-bierflaschen-braun-gruen/)
 - [Bier richtig einschenken: So entsteht eine gute Schaumkrone](/bierwissen/bier-richtig-einschenken/)
 - [Bierrechner](/bier-rechner/)

@@ -45,6 +45,26 @@ await mkdir(OUT_DIR, { recursive: true });
 
 const { figures, dropped } = catalogue();
 const index = {};
+
+// Ersatzschreibungen von Umlauten. Eine allgemeine Regel ueber die Folgen
+// ae/oe/ue ist dafuer untauglich: "Quelle", "aktuell", "zuerst", "Steuer",
+// "Lagerfeuer" und "Goetheplatz" tragen sie alle, ohne dass ein Umlaut
+// gemeint waere. Geprueft wird deshalb gegen Wortstaemme, die im Deutschen
+// praktisch nur als ersatzweise geschriebener Umlaut vorkommen. Die Liste
+// darf wachsen; ein Treffer ist dann immer ein echter.
+const UMSCHRIFT_STAEMME = [
+  'ueber', 'uebrig', 'ueblich', 'fuer', 'fuehr', 'muess', 'koenn', 'moegl', 'moecht',
+  'waer', 'laess', 'laeuft', 'haeuf', 'haett', 'haelt', 'haeng', 'staerk', 'staemm',
+  'staett', 'kraeft', 'groess', 'maess', 'suess', 'aelt', 'koerper', 'saeure', 'kuehl',
+  'kuerz', 'gaerung', 'gaerig', 'gaerfuehr', 'oeffn', 'glaes', 'schwaech', 'naechst',
+  'naeher', 'zurueck', 'ungefaehr', 'waehrend', 'spaet', 'traeg', 'gehoer', 'zaehl',
+  'erklaer', 'verfuegbar', 'vollstaend', 'qualitaet', 'spezialitaet', 'getraenk',
+  'kaese', 'kaelte', 'waerm', 'raeuch', 'jaehr', 'taegl', 'duenn', 'laeng', 'wuerz',
+  'zerstoer', 'hoech', 'koeln', 'muenchn', 'duesseldorf', 'wuerttemberg', 'thueringen',
+  'fraenkisch', 'sueddeutsch', 'braustaett', 'malzkoerper', 'kohlensaeure'
+];
+const UMSCHRIFT = new RegExp(UMSCHRIFT_STAEMME.join('|'), 'i');
+const ersatzschreibung = [];
 // Namen dieses Laufs; alles andere im Ordner ist eine alte Fassung.
 const written = new Set();
 const report = [];
@@ -64,6 +84,14 @@ for (const figure of figures) {
     console.error(`  FEHLER  ${figure.file}: ${error.message}`);
     failed += 1;
     continue;
+  }
+  // Beim Schreiben eines Katalogeintrags ist es verfuehrerisch, Umlaute als
+  // ae/oe/ue zu tippen. Im Quelltext faellt das nicht auf, im fertigen Bild
+  // steht dann "aelteste Braustaette" -- und anders als bei Fliesstext sieht
+  // das niemand mehr, weil Grafiken selten gegengelesen werden.
+  const gezeichnet = [...rendered.svg.matchAll(/<text [^>]*>([^<]*)<\/text>/g)].map((m) => m[1]).join(' ');
+  for (const wort of `${gezeichnet} ${figure.alt ?? ''} ${figure.caption ?? ''}`.match(/[A-Za-zÄÖÜäöüß]{4,}/g) ?? []) {
+    if (UMSCHRIFT.test(wort)) ersatzschreibung.push(`${figure.slug}: "${wort}" statt Umlaut`);
   }
   const buffer = await sharp(Buffer.from(rendered.svg), { density: DENSITY })
     .png({ compressionLevel: 9, palette: true, quality: 92 })
@@ -119,7 +147,7 @@ if (failed) {
 }
 
 // Pruefungen, die ein stilles Zurueckfallen auf schlechte Alt-Texte verhindern.
-const problems = [];
+const problems = [...new Set(ersatzschreibung)];
 for (const [slug, figure] of Object.entries(index)) {
   if (!figure.alt || figure.alt.length < 60) problems.push(`${slug}: Alt-Text zu kurz (${figure.alt?.length ?? 0} Zeichen)`);
   if (figure.alt && figure.alt.length > 320) problems.push(`${slug}: Alt-Text zu lang (${figure.alt.length} Zeichen)`);
