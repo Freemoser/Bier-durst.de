@@ -770,7 +770,8 @@
     "glass": "Pokal",
     "availability": "saisonal",
     "description": "Heller Bock mit kräftigem Malzkörper und deutlicherer Hopfenkontur als dunkler Bock.",
-    "source": "https://styles.bjcp.org/bjcp-2021-beer/4/4c-helles-bock"
+    "source": "https://styles.bjcp.org/bjcp-2021-beer/4/4c-helles-bock",
+    "page": "maibock"
   },
   {
     "slug": "rauchbier",
@@ -1070,7 +1071,8 @@
     "glass": "Seidla",
     "availability": "regionale Spezialität",
     "description": "Kupferrotes fränkisches Bier mit toastigem Malz und ausgewogener Bittere.",
-    "source": "https://brauer-bund.de/biervielfalt/"
+    "source": "https://brauer-bund.de/biervielfalt/",
+    "page": "rotbier"
   },
   {
     "slug": "zoigl",
@@ -1155,7 +1157,8 @@
     "glass": "stilabhängig",
     "availability": "Nische",
     "description": "Bier mit reduziertem Alkohol und schlankem Körper; die sensorische Ausprägung hängt vom Grundstil ab.",
-    "source": "https://www.gesetze-im-internet.de/bierv/__3.html"
+    "source": "https://www.gesetze-im-internet.de/bierv/__3.html",
+    "page": "leichtbier"
   },
   {
     "slug": "alkoholfreies-bier",
@@ -1240,7 +1243,8 @@
     "glass": "Tulpe",
     "availability": "Craftbier etabliert",
     "description": "Leichteres IPA mit intensivem Hopfenaroma, trockener Basis und moderatem Alkohol.",
-    "source": "https://www.brewersassociation.org/edu/brewers-association-beer-style-guidelines/"
+    "source": "https://www.brewersassociation.org/edu/brewers-association-beer-style-guidelines/",
+    "page": "session-ipa"
   },
   {
     "slug": "india-pale-ale",

@@ -18,7 +18,7 @@ article_id: 91
 page_type: article
 cluster: bierregionen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: regional
 review_cycle: 12 months
@@ -47,7 +47,7 @@ Schwarzbier passt zu Wild, Steak, kräftigem Käse und Schokoladendesserts. Pils
 
 ## Moderne Vielfalt
 
-Neben Traditionsmarken entstehen kleine Brauereien und neue Interpretationen. Alkoholfreie Biere, IPA und regionale Spezialitäten erweitern die Auswahl. Eine regionale Übersicht sollte daher historische und aktuelle Brauorte verbinden.
+Neben Traditionsmarken entstehen kleine Brauereien und neue Interpretationen. Alkoholfreie Biere, IPA und regionale Spezialitäten erweitern die Auswahl. Historische Brauorte und neue Brauereien liegen dabei oft nur wenige Kilometer auseinander.
 
 
 ## Regionale Schwerpunkte
@@ -57,7 +57,7 @@ Neben Traditionsmarken entstehen kleine Brauereien und neue Interpretationen. Al
 | Sachsen | Gose in Leipzig, Pils und moderne Craftbrauereien |
 | Thüringen | lange Schwarzbiertradition und regionale Privatbrauereien |
 
-Die gemeinsame Seite eignet sich als Überblick. Sobald genügend eigene Informationen und Nachfrage vorhanden sind, sollten Sachsen und Thüringen in zwei eigenständige Regionalartikel aufgeteilt werden.
+Die beiden Länder teilen die untergärige dunkle Tradition, setzen aber unterschiedliche Schwerpunkte: In Thüringen ist Schwarzbier über Jahrhunderte durchgehend gebraut worden, während Leipzig seinen Ruf einem Stil verdankt, der zwischenzeitlich fast verschwunden war.
 
 ## Häufige Fragen
 

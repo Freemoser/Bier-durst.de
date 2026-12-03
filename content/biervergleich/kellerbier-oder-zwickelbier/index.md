@@ -28,6 +28,20 @@ index: true
 
 **Kurz gesagt:** Kellerbier und Zwickelbier werden heute häufig nahezu synonym verwendet. Beide Begriffe stehen meist für frische, unfiltrierte und naturtrübe Biere. Historisch ist der Zwickel jedoch die Bierprobe aus dem Lagertank, während Kellerbier das im Keller gelagerte und wenig behandelte Bier beschreibt.
 
+## Kellerbier und Zwickelbier im Vergleich
+
+| Merkmal | Kellerbier | Zwickelbier |
+|---|---|---|
+| Einordnung | untergäriges, unfiltriertes Lagerbier | untergäriges, unfiltriertes Lagerbier |
+| Farbe | strohgelb bis dunkelbraun, immer naturtrüb | strohgelb bis bernsteinfarben, immer naturtrüb |
+| Alkohol | meist etwa 4,6 bis 5,6 % vol | meist etwa 4,5 bis 5,5 % vol |
+| Bitterkeit | moderat bis deutlich | moderat bis deutlich |
+| Geschmack | weiches Mundgefühl, hefige und malzige Aromen, oft etwas voller | weiches Mundgefühl, frischer und häufig eine Spur schlanker |
+| Typische Region | Franken und Oberpfalz, inzwischen bundesweit | Franken, Oberpfalz und Bayern, inzwischen bundesweit |
+| Trinktemperatur | 7 bis 10 °C | 7 bis 10 °C |
+
+Die beiden Spalten liegen so dicht beieinander, weil die Begriffe heute kaum noch getrennt werden. Die Unterschiede in der Tabelle sind Tendenzen, keine Regeln. Wie bitter ein einzelnes Bier ausfällt, entscheidet der Grundstil, auf dem es aufbaut: Ein Zwickelpils liegt deutlich über einem malzigen fränkischen Kellerbier.
+
 ## Der historische Unterschied
 
 Der Brauer entnahm mit dem Zwickelhahn eine Probe aus dem Fass oder Tank. Diese Probe wurde „Zwickel“ genannt. Kellerbier war dagegen das fertige, traditionell im kühlen Keller gelagerte Bier, das häufig ungespundet oder nur schwach gespundet ausgeschenkt wurde.

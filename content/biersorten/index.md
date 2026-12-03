@@ -53,6 +53,7 @@ Der Begriff **Biersorte** wird im Alltag oft für drei verschiedene Dinge benutz
 | [Festbier und Oktoberfestbier](/biersorten/festbier-oktoberfestbier/) | untergäriges, stärker eingebrautes Festlager | häufig etwa 5,8 bis 6,3 % vol | vollmundig, weich, malzig und trotzdem auf hohe Trinkbarkeit ausgelegt |
 | [Bockbier](/biersorten/bockbier/) | meist untergäriges Starkbier | häufig etwa 6,3 bis 7,5 % vol | kräftig und malzbetont mit Brot, Karamell, Dörrobst und bei dunklen Varianten leichten Röstaromen |
 | [Doppelbock](/biersorten/doppelbock/) | starkes, meist untergäriges Bockbier | häufig etwa 7 bis 10 % vol, teils darüber | sehr vollmundig und malzbetont mit Karamell, Brot, Trockenfrüchten und wärmendem Alkohol |
+| [Maibock](/biersorten/maibock/) | untergäriges Starkbier, helle Bockvariante | meist etwa 6,3 bis 7,4 % vol | hell, kräftig und hopfig mit vollem, aber trockenem Malzkörper |
 | [Weizenbock](/biersorten/weizenbock/) | obergäriges Weizen-Starkbier | typisch etwa 6,5 bis 9 % vol | kräftig, fruchtig und würzig |
 | [Eisbock](/biersorten/eisbock/) | durch Gefrierkonzentration verstärktes Bockbier | häufig etwa 9 bis 14 % vol, je nach Produkt | sehr konzentriert, malzig und wärmend mit Trockenfrüchten, Karamell, dunklem Brot und alkoholischen Noten |
 | [Berliner Weisse](/biersorten/berliner-weisse/) | obergäriges, säuerliches Schankbier | häufig etwa 2,8 bis 3,8 % vol | leicht, prickelnd und deutlich säuerlich mit Zitrus- und Getreidenoten |
@@ -61,9 +62,12 @@ Der Begriff **Biersorte** wird im Alltag oft für drei verschiedene Dinge benutz
 | [Zoiglbier](/biersorten/zoiglbier/) | meist untergäriges, unfiltriertes Gemeinschaftsbraubier | häufig etwa 4,5 bis 5,5 % vol | hefefrisch, malzig und regional unterschiedlich mit spürbarer Hopfennote |
 | [Roggenbier](/biersorten/roggenbier/) | meist obergäriges Bier mit Roggenmalz | häufig etwa 4,5 bis 6 % vol | würzig, getreidig und leicht erdig mit cremigem Mundgefühl |
 | [Landbier](/biersorten/landbier/) | kein einheitlich definierter Bierstil, sondern eine traditionelle Produktbezeichnung | häufig etwa 4,5 bis 5,6 % vol | häufig malzig, ausgewogen und regional geprägt |
+| [Rotbier](/biersorten/rotbier/) | meist untergäriges Lagerbier | meist etwa 4,5 bis 5,6 % vol | karamellig, brotig und mildherb mit Noten von geröstetem Brot, Toffee und Nuss |
 | [Alkoholfreies Bier](/biersorten/alkoholfreies-bier/) | Bier mit keinem oder sehr geringem Alkoholgehalt | „alkoholfrei“ darf in Deutschland geringe Restmengen bis 0,5 % vol enthalten; 0,0-Produkte sind gesondert gekennzeichnet | von mild-malzig bis deutlich hopfenbetont |
+| [Leichtbier](/biersorten/leichtbier/) | Biergattung mit reduziertem Alkohol, Gärung variabel | etwa 2 bis 3,5 % vol | leicht, schlank und erfrischend; die genaue Ausprägung hängt vom Grundstil ab |
 | [Radler und Biermischgetränke](/biersorten/radler-biermischgetraenke/) | Mischung aus Bier und alkoholfreiem Erfrischungsgetränk | häufig etwa 2 bis 3 % vol; alkoholfreie Varianten sind verbreitet | süß-säuerlich, zitronig und erfrischend |
 | [IPA und Pale Ale](/biersorten/ipa-und-pale-ale/) | obergärige, hopfenbetonte Ale-Stile | Pale Ale häufig 4,5 bis 6,2 % vol, IPA oft 5,5 bis 7,5 % vol oder mehr | hopfenaromatisch mit Zitrus, Tropenfrucht, Harz, Kräutern oder Steinfrucht |
+| [Session IPA](/biersorten/session-ipa/) | obergäriges, stark gehopftes Ale mit reduziertem Alkohol | etwa 3 bis 5 % vol | hopfenaromatisch mit Zitrus, Tropenfrucht und Harz, dabei trocken und leicht |
 | [Porter und Stout](/biersorten/porter-und-stout/) | dunkle, meist obergärige Bierfamilien | von etwa 4 % vol bei leichten Varianten bis 12 % vol bei Imperial Stout | Kaffee, Kakao, dunkle Schokolade, geröstetes Brot, Nüsse und je nach Variante Trockenfrüchte oder Vanille |
 
 ## Die wichtigsten Bierfamilien

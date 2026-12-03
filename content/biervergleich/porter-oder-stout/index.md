@@ -33,10 +33,14 @@ index: true
 
 | Merkmal | Porter | Stout |
 |---|---|---|
+| Einordnung | obergäriges dunkles Bier | obergäriges dunkles Bier |
 | Typischer Eindruck | oft schokoladig, nussig und rund | oft röstiger, kaffeebetonter und trockener |
 | Farbe | dunkelbraun bis schwarz | dunkelbraun bis tiefschwarz |
-| Alkohol | häufig 4,5 bis 6,5 %, starke Varianten mehr | von leichten Dry Stouts bis zu sehr starken Imperial Stouts |
+| Alkohol | häufig 4,5 bis 6,5 % vol, starke Varianten mehr | meist 4 bis 7 % vol, Imperial Stouts deutlich mehr |
+| Bitterkeit | moderat bis deutlich | moderat bis kräftig |
 | Malzcharakter | Kakao, Karamell, dunkle Früchte | Kaffee, Röstmalz, Kakao, teils verbrannte Noten |
+| Typische Region | England, heute weltweit gebraut | Irland und England, heute weltweit gebraut |
+| Trinktemperatur | 9 bis 13 °C | 9 bis 13 °C |
 | Unterstile | Brown Porter, Robust Porter, Baltic Porter | Dry Stout, Sweet Stout, Oatmeal Stout, Imperial Stout |
 
 Die Tabelle beschreibt Tendenzen. Ein kräftiges Porter kann röstiger sein als ein mildes Stout.

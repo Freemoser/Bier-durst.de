@@ -18,7 +18,7 @@ article_id: 88
 page_type: article
 cluster: bierregionen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: regional
 review_cycle: 12 months
@@ -39,7 +39,7 @@ Typisch sind eine kupferrote bis dunkelbraune Farbe, ein trockener bis ausgewoge
 
 ## Ausschank im Altglas
 
-Alt wird in kleinen zylindrischen Gläsern serviert. Ähnlich wie in Köln bringt die Bedienung häufig automatisch Nachschub. Der Bierdeckel signalisiert, wenn Schluss ist.
+Alt wird in kleinen zylindrischen Gläsern serviert, meist mit 0,2 oder 0,25 Litern. Ähnlich wie in Köln bringt der Köbes häufig automatisch ein neues Glas, bis der Gast den Bierdeckel auf das Glas legt. Für Besucher ist diese Ausschankkultur mindestens so prägend wie die einzelne Marke.
 
 ## Hausbrauereien und Frische
 
@@ -49,10 +49,6 @@ In einer Hausbrauerei liegen Brauort und Ausschank nah beieinander. Das Bier wir
 
 Alt passt zu Sauerbraten, Haxe, Bratwurst, Schmorgerichten und würzigem Käse. Die Bitterkeit wirkt als Gegengewicht zu Fett, die Malznoten greifen Röstaromen auf.
 
-
-## Was einen Altbierbesuch in Düsseldorf ausmacht
-
-Altbier wird in den traditionellen Brauhäusern meist in kleinen zylindrischen Gläsern ausgeschenkt. Der Köbes bringt häufig automatisch ein neues Glas, bis der Gast den Bierdeckel auf das Glas legt. Für Besucher ist diese Ausschankkultur mindestens so wichtig wie die einzelne Marke.
 
 ## Häufige Fragen
 

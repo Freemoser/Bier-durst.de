@@ -273,6 +273,12 @@ if (problems.length) {
   process.exit(1);
 }
 console.log(`${Object.keys(pages).length} Sortenseiten und ${Object.keys(SPALTEN).length} Vergleichsseiten gegen beer-styles.json geprueft: Alkohol und Trinktemperatur stimmen ueberein.`);
-console.log(`${ohne.length} Stile ohne eigene Sortenseite (nur im Bierkompendium): ${ohne.join(', ')}`);
+// Das Bierkompendium ist noindex. Ein Stil, der nur dort steht, existiert fuer
+// die Suche nicht -- deshalb wird die Zahl gemeldet, solange sie nicht null ist.
+if (ohne.length) {
+  console.log(`${ohne.length} Stile ohne eigene Sortenseite (nur im Bierkompendium, das noindex ist): ${ohne.join(', ')}`);
+} else {
+  console.log('Jeder Stil aus beer-styles.json hat eine eigene Sortenseite.');
+}
 console.log(`${hubZeilen} Zeilen der Uebersicht auf /biersorten/ gegen die jeweilige Sortenseite geprueft.`);
 console.log(`${DACHSEITEN.size} Dachseiten ohne einzelnen Stil: ${[...DACHSEITEN].join(', ')}`);

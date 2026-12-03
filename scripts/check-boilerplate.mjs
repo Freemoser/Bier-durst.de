@@ -16,12 +16,25 @@
 
 import { readdir, readFile } from 'node:fs/promises';
 
-// Beide Seitentypen entstanden aus derselben Vorlage und zeigten dasselbe
-// Bild: die Sortenseiten mit 49 Prozent gleichem Text, die Vergleichsseiten
-// mit 45 Prozent. Geprueft werden sie getrennt -- ein Satz auf allen
-// Sortenseiten ist ein Muster, derselbe Satz auf einer Sorten- und einer
-// Vergleichsseite kann ein berechtigter Querverweis sein.
-const ORDNER = ['content/biersorten', 'content/biervergleich'];
+// Geprueft wird jeder Ordner fuer sich. Ein Satz auf allen Sortenseiten ist
+// ein Muster, derselbe Satz auf einer Sorten- und einer Vergleichsseite kann
+// ein berechtigter Querverweis sein.
+//
+// Angefangen hat der Pruefer bei den beiden Ordnern, in denen das Problem
+// gemessen wurde: Sortenseiten 49 Prozent gleicher Text, Vergleichsseiten
+// 45 Prozent. Dass er dort aufhoerte, war eine Luecke. Die Bestenlisten
+// trugen dieselbe Vorlage -- 12 Saetze auf je vier Seiten, 16 Prozent des
+// Fliesstextes --, nur sah niemand hin, weil der Ordner nicht in der Liste
+// stand. Jetzt steht jeder Ordner mit mehr als drei Seiten darin.
+const ORDNER = [
+  'content/biersorten',
+  'content/biervergleich',
+  'content/bestenlisten',
+  'content/bierregionen',
+  'content/bierwissen',
+  'content/oktoberfest',
+  'content/bier-rechner'
+];
 
 // Ab wie vielen Seiten ein Satz als Vorlage gilt. Drei Seiten koennen
 // zufaellig denselben kurzen Satz treffen; ab der vierten ist es ein Muster.
@@ -209,7 +222,7 @@ const fragenGerueste = new Set(seiten.flatMap((s) => s.fragenNorm)).size;
 
 if (!vorlagen.length && !fragenVorlagen.length) {
   console.log(
-    `Textbausteine: keine. Kein Satz steht auf mehr als ${GRENZE} der ${seiten.length} Sorten- und Vergleichsseiten.`
+    `Textbausteine: keine. Kein Satz steht auf mehr als ${GRENZE} der ${seiten.length} geprueften Seiten.`
   );
   console.log(
     `FAQ-Fragen: ${fragenGesamt} auf ${seiten.length} Seiten, ${fragenGerueste} verschieden formuliert.`
@@ -219,7 +232,7 @@ if (!vorlagen.length && !fragenVorlagen.length) {
 
 if (vorlagen.length) {
   console.error(
-    `\nTextbausteine: ${vorlagen.length} Satz/Saetze stehen auf mehr als ${GRENZE} Seiten desselben Typs.\n`
+    `\nTextbausteine: ${vorlagen.length} Satz/Saetze stehen auf mehr als ${GRENZE} Seiten desselben Ordners.\n`
   );
   for (const [norm, slugs] of vorlagen) {
     console.error(`  ${String(slugs.length).padStart(2)} Seiten: "${beispiel(norm).slice(0, 120)}"`);

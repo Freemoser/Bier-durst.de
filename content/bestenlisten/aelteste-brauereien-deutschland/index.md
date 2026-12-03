@@ -21,7 +21,7 @@ article_id: 80
 page_type: article
 cluster: bestenlisten
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: data
 review_cycle: 6 months

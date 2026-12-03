@@ -18,7 +18,7 @@ article_id: 72
 page_type: article
 cluster: bestenlisten
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: data
 review_cycle: 6 months
@@ -66,7 +66,7 @@ Krombacher bezeichnete sich auch für 2025 als Deutschlands beliebteste Biermark
 
 ## Regionale Favoriten
 
-In Bayern haben Augustiner, Tegernseer, Paulaner, Erdinger oder regionale Helle eine andere Bedeutung als in Norddeutschland. In Köln dominieren Kölschmarken, in Düsseldorf Altbiermarken. Ein gutes Ranking sollte daher immer auch regionale Unterlisten anbieten.
+In Bayern haben Augustiner, Tegernseer, Paulaner, Erdinger oder regionale Helle eine andere Bedeutung als in Norddeutschland. In Köln dominieren Kölschmarken, in Düsseldorf Altbiermarken. Eine bundesweite Liste misst deshalb vor allem Vertriebsreichweite — sie sagt wenig darüber, was in einer bestimmten Gegend tatsächlich im Glas landet.
 
 ## So bewertet BierDurst.org Marken
 

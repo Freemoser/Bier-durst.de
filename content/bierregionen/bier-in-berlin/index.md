@@ -18,7 +18,7 @@ article_id: 89
 page_type: article
 cluster: bierregionen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: regional
 review_cycle: 12 months

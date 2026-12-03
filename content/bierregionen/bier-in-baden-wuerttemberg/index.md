@@ -18,7 +18,7 @@ article_id: 90
 page_type: article
 cluster: bierregionen
 publish_phase: 2
-launch_status: queue
+launch_status: publish
 priority: medium
 search_intent: regional
 review_cycle: 12 months
@@ -43,16 +43,12 @@ Süddeutsches Pils kann etwas weicher wirken als sehr herbe norddeutsche Vertret
 
 ## Baden und Württemberg
 
-Das Bundesland ist keine einheitliche Bierregion. Baden, Württemberg, Schwarzwald, Oberschwaben und der Nordosten besitzen eigene Marken und Vorlieben. Für regionale Artikel lohnt sich deshalb später eine weitere Unterteilung.
+Das Bundesland ist keine einheitliche Bierregion. Baden, Württemberg, Schwarzwald, Oberschwaben und der Nordosten besitzen eigene Marken und Vorlieben. In Württemberg war Export lange besonders stark, im Schwarzwald und am Bodensee sind Pils und Spezialbiere verbreitet, und Kristallweizen hat seinen Schwerpunkt im Süden. Wer vom „baden-württembergischen Bier“ spricht, meint damit also je nach Gegend etwas anderes.
 
 ## Bier und regionale Küche
 
 Export passt zu schwäbischem Braten, Maultaschen und Wurstsalat. Pils begleitet Fisch und leichte Speisen. Weizen harmoniert mit Geflügel und mildem Käse. Dunklere Biere passen zu Schmorgerichten.
 
-
-## Warum die Bierlandschaft so gemischt ist
-
-Baden-Württemberg besitzt keine einzelne dominierende regionale Sorte. In Württemberg war Export lange stark, im Schwarzwald und am Bodensee sind Pils und Spezialbiere verbreitet, und Kristallweizen ist im Süden besonders bekannt. Diese Mischung eignet sich für Vergleiche zwischen traditionellen und neueren Stilen.
 
 ## Häufige Fragen
 

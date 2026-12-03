@@ -1857,9 +1857,437 @@ function waveThreeFigures() {
   ];
 }
 
+// ------------------------------------------------------------- Vierte Welle
+// Die 16 Seiten aus der Warteschlange -- neun Bestenlisten, sechs Regionen,
+// ein Rechner -- plus die neue Seite /bierwissen/bier-verkosten/, auf die die
+// vier Stil-Bestenlisten ihre Verkostungshinweise ausgelagert haben.
+function waveFourFigures() {
+  return [
+    {
+      slug: '/bestenlisten/beste-pilsbiere-deutschland/',
+      file: 'bestenliste-pils-ibu',
+      template: 'skala',
+      props: {
+        eyebrow: 'Bestenlisten', title: 'Wie weit Pils gespannt ist',
+        subtitle: 'Pils hat die weiteste Bitterkeitsspanne der hellen Lagerstile. Zwei Pilsbiere koennen weiter auseinanderliegen als ein mildes Pils und ein kraeftiges Helles.',
+        axisLabel: 'INTERNATIONAL BITTERNESS UNITS',
+        bands: [
+          { value: '8 – 15', label: 'Weißbier', fill: '#fdf0c8', examples: 'Bitterkeit spielt keine Rolle; der Geschmack entsteht bei der Gärung' },
+          { value: '16 – 22', label: 'Helles', fill: '#f8dc8a', examples: 'schmale Spanne, der Stil laesst wenig Spielraum' },
+          { value: '25 – 45', label: 'Pils', fill: '#f3a712', examples: 'vom milden sueddeutschen bis zum trockenen norddeutschen Ende' }
+        ],
+        source: 'Werte aus dem Text dieser Seite.'
+      },
+      alt: 'Bitterkeitsspannen im Vergleich: Weißbier liegt bei 8 bis 15 IBU, Helles bei 16 bis 22 IBU, Pils bei 25 bis 45 IBU und deckt damit die weiteste Spanne der hellen Lagerstile ab.',
+      caption: 'Die zehn Biere der Liste sollen diese Spanne ausmessen, vom milden bis zum trockenen Ende.'
+    },
+    {
+      slug: '/bestenlisten/beste-helle-deutschland/',
+      file: 'bestenliste-helles-spanne',
+      template: 'kennzahlen',
+      props: {
+        eyebrow: 'Bestenlisten', title: 'Ein Stil mit wenig Spielraum',
+        subtitle: 'Helles ist eng gefasst. Was die zehn unterscheidet, sind Nuancen des Malzkoerpers und der Trockenheit im Abgang, nicht die Eckwerte.',
+        tiles: [
+          { value: '16 – 22', unit: 'IBU', label: 'die schmalste Bitterkeitsspanne der verbreiteten deutschen Stile' },
+          { value: '4,7 – 5,4', unit: 'PROZENT VOL', label: 'auch bei der Staerke liegen die Vertreter dicht beieinander' }
+        ],
+        note: 'Weil der Stil so wenig Spielraum laesst, versteckt ein Helles nichts: Gaerfehler, die in einem kraeftigen Bier verschwinden, stehen hier offen im Glas.',
+        source: 'Werte aus dem Text dieser Seite.'
+      },
+      alt: 'Zwei Kennzahlen zum Hellen: 16 bis 22 IBU als schmalste Bitterkeitsspanne der verbreiteten deutschen Stile und 4,7 bis 5,4 Prozent vol als ebenso enge Spanne bei der Stärke.',
+      caption: 'Bei so engen Eckwerten entscheidet die Ausfuehrung, nicht das Rezept.'
+    },
+    {
+      slug: '/bestenlisten/beste-weizenbiere-deutschland/',
+      file: 'bestenliste-weizen-achse',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bestenlisten', title: 'Banane oder Nelke',
+        subtitle: 'Beide Aromen stammen von derselben Hefe, aber aus verschiedenen Stoffwechselwegen. Zwischen diesen Polen liegt alles, was deutsche Weizenbiere unterscheidet.',
+        columns: [
+          {
+            title: 'Richtung Banane',
+            rows: [
+              ['ENTSTEHT DURCH', 'warme Gaerfuehrung'],
+              ['AROMA', 'fruchtig, weich, oft mit spuerbarer Restsuesse'],
+              ['WIRKT', 'zugaenglich, der uebliche Einstieg in den Stil'],
+              ['IN DER LISTE', 'die Muenchner Vertreter am fruchtigen Ende']
+            ]
+          },
+          {
+            title: 'Richtung Nelke',
+            rows: [
+              ['ENTSTEHT DURCH', 'kuehlere Fuehrung und bestimmte Hefestaemme'],
+              ['AROMA', 'wuerzig, pfeffrig, trockener im Abgang'],
+              ['WIRKT', 'sperriger, naeher am historischen Weißbier'],
+              ['IN DER LISTE', 'die dunkleren und fraenkischen Vertreter']
+            ]
+          }
+        ],
+        note: 'Hopfen spielt dabei keine Rolle: 8 bis 15 IBU sind die niedrigsten Werte aller verbreiteten deutschen Stile. Serviert wird Hefeweizen bei 7 bis 9 °C, Kristallweizen bei 6 bis 8 °C, beide mit 4,3 bis 5,6 % vol.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Zwei Richtungen im Weizenbier: Warme Gärführung bringt fruchtige Bananenaromen, kühlere Führung und bestimmte Hefestämme bringen würzige Nelkennoten. Hopfen spielt mit 8 bis 15 IBU keine Rolle, Hefeweizen wird bei 7 bis 9 °C serviert, Kristallweizen bei 6 bis 8 °C, beide mit 4,3 bis 5,6 Prozent vol.',
+      caption: 'Ein gutes Weizenbier muss weder moeglichst bananig noch moeglichst wuerzig sein — Frucht, Wuerze und Spritzigkeit muessen zusammenpassen.'
+    },
+    {
+      slug: '/bestenlisten/beste-alkoholfreie-biere-deutschland/',
+      file: 'bestenliste-alkoholfrei-wege',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bestenlisten', title: 'Zwei Herstellungswege',
+        subtitle: 'Wer den Unterschied kennt, versteht die meisten Geschmacksurteile ueber alkoholfreies Bier. Es ist keine Qualitaetsfrage, sondern eine Richtungsentscheidung.',
+        columns: [
+          {
+            title: 'Gestoppte Gärung',
+            rows: [
+              ['VERFAHREN', 'die Gaerung wird abgebrochen, bevor nennenswerter Alkohol entsteht'],
+              ['FOLGE', 'unvergorener Zucker bleibt im Bier'],
+              ['GESCHMACK', 'suesslicher und wuerziger, von manchen als malzbiernah beschrieben'],
+              ['SCHWAECHE', 'trifft das Ausgangsbier nur ungefaehr']
+            ]
+          },
+          {
+            title: 'Entalkoholisierung',
+            rows: [
+              ['VERFAHREN', 'das Bier wird fertig gebraut, danach wird der Alkohol entzogen'],
+              ['FOLGE', 'fluechtige Aromastoffe gehen mit dem Alkohol verloren'],
+              ['GESCHMACK', 'naeher am Ausgangsbier, dafuer duenner im Aroma'],
+              ['SCHWAECHE', 'verliert Koerper, den der Alkohol vorher getragen hat']
+            ]
+          }
+        ],
+        note: 'Unabhaengig vom Verfahren gilt die Kennzeichnung: „alkoholfrei“ erlaubt bis zu 0,5 % vol, „0,0“ steht fuer praktisch null. Serviert werden beide bei 4 bis 7 °C.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Zwei Herstellungswege: Bei gestoppter Gärung bleibt unvergorener Zucker zurück, das Bier schmeckt süßlicher. Bei der Entalkoholisierung wird der Alkohol nach dem Brauen entzogen, wobei Aroma verloren geht. „Alkoholfrei“ erlaubt bis zu 0,5 Prozent vol, „0,0“ steht für praktisch null.',
+      caption: 'Wem gestoppt vergorene Biere zu suess sind, findet unter den entalkoholisierten eher etwas — und umgekehrt.'
+    },
+    {
+      slug: '/bestenlisten/bestes-bier-deutschland/',
+      file: 'bestenliste-einstiege',
+      template: 'ablauf',
+      props: {
+        eyebrow: 'Bestenlisten', title: 'Vier Einstiege nach Geschmack',
+        subtitle: 'Statt nach dem einen besten Bier zu suchen, ist es einfacher, von der bevorzugten Geschmacksrichtung aus zu starten.',
+        steps: [
+          { title: 'Herb: Pils', body: 'Trocken, klar und hopfenbetont. Norddeutsche Vertreter wirken oft besonders herb.' },
+          { title: 'Mild: Helles', body: 'Weich, malzig und weniger bitter. Besonders in Bayern verwurzelt, inzwischen bundesweit beliebt.' },
+          { title: 'Fruchtig: Weizenbier', body: 'Hohe Kohlensaeure mit Banane, Nelke und weiteren Hefearomen. Hefeweizen, Kristallweizen und dunkles Weizen unterscheiden sich deutlich.' },
+          { title: 'Kraeftig: Bock oder Stout', body: 'Bockbier ist malzbetont und stark, Stout bringt Kaffee- und Kakaoaromen. Beide eignen sich eher zum langsamen Genuss als zum Durstloeschen.' }
+        ],
+        source: 'Zusammenstellung aus dem Text dieser Seite.'
+      },
+      alt: 'Vier Einstiege nach Geschmacksrichtung: Pils für herb, Helles für mild, Weizenbier für fruchtig, Bock oder Stout für kräftig.',
+      caption: 'Die Frage nach dem besten Bier laesst sich nicht beantworten, die nach dem passenden Einstieg schon.'
+    },
+    {
+      slug: '/bestenlisten/aelteste-brauereien-deutschland/',
+      file: 'bestenliste-aelteste-brauereien',
+      template: 'kennzahlen',
+      props: {
+        eyebrow: 'Bestenlisten', title: 'Vier Jahreszahlen, vier Definitionen',
+        subtitle: 'Welche Brauerei „die aelteste“ ist, haengt davon ab, was gezaehlt wird: ein Braurecht, die erste Urkunde, der Standort oder eine ununterbrochene Unternehmensgeschichte.',
+        tiles: [
+          { value: '1040', unit: 'WEIHENSTEPHAN', label: 'nach eigener Darstellung aelteste noch bestehende Braustaette der Welt' },
+          { value: '1050', unit: 'WELTENBURG', label: 'nach eigener Darstellung aelteste Klosterbrauerei der Welt' },
+          { value: '1266', unit: 'BOLTEN', label: 'nach eigener Darstellung aelteste Altbierbrauerei der Welt' },
+          { value: '1328', unit: 'AUGUSTINER', label: 'aelteste noch bestehende Muenchner Brauerei' }
+        ],
+        note: 'Alle vier Angaben stammen von den Brauereien selbst. Historische Betriebe wurden zerstoert, verlegt, verstaatlicht oder zeitweise geschlossen — Superlative gehoeren deshalb immer mit ihrer Definition genannt.',
+        source: 'Jahresangaben aus der Tabelle dieser Seite.'
+      },
+      alt: 'Vier Jahreszahlen: Weihenstephan 1040 als älteste noch bestehende Braustätte, Weltenburg 1050 als älteste Klosterbrauerei, Bolten 1266 als älteste Altbierbrauerei, Augustiner 1328 als älteste noch bestehende Münchner Brauerei.',
+      caption: 'Jede der vier Zahlen steht fuer einen anderen Superlativ — vergleichbar sind sie nicht.'
+    },
+    {
+      slug: '/bestenlisten/beliebteste-biermarken-deutschland/',
+      file: 'bestenliste-markenbekanntheit',
+      template: 'balken',
+      props: {
+        eyebrow: 'Bestenlisten', title: 'Gestuetzte Markenbekanntheit 2025',
+        subtitle: 'Bekanntheit ist nur eine von mehreren Lesarten von „beliebt“. Absatz, Kaufbereitschaft und Umfragewerte ergeben jeweils andere Reihenfolgen.',
+        unit: 'ANTEIL DER BEFRAGTEN',
+        items: [
+          { label: 'Krombacher', value: 90, valueLabel: '90 %' },
+          { label: 'Bitburger', value: 87, valueLabel: '87 %' },
+          { label: 'Beck’s', value: 86, valueLabel: '86 %' }
+        ],
+        note: 'Gestuetzte Bekanntheit heisst: Die Marke wurde vorgelesen oder gezeigt und die Befragten gaben an, sie zu kennen. Das sagt nichts darueber, ob sie sie trinken.',
+        source: 'Werte aus dem Text dieser Seite.'
+      },
+      alt: 'Gestützte Markenbekanntheit 2025: Krombacher 90 Prozent, Bitburger 87 Prozent, Beck’s 86 Prozent der Befragten.',
+      caption: 'Eine bundesweite Liste misst vor allem Vertriebsreichweite — nicht, was in einer bestimmten Gegend im Glas landet.'
+    },
+    {
+      slug: '/bestenlisten/groesste-brauereien-deutschland/',
+      file: 'bestenliste-groesste-gruppen',
+      template: 'balken',
+      props: {
+        eyebrow: 'Bestenlisten', title: 'Bierausstoss der groessten Gruppen 2025',
+        subtitle: 'Die Werte beziehen sich auf Brauereigruppen, nicht auf einzelne Marken. Ein Vergleich einzelner Marken waere eine andere Rangliste.',
+        unit: 'MILLIONEN HEKTOLITER',
+        items: [
+          { label: 'Radeberger Gruppe', value: 9.95, valueLabel: '9,95' },
+          { label: 'Paulaner Gruppe', value: 7.59, valueLabel: '7,59' },
+          { label: 'TCB Beteiligungsgesellschaft', value: 7.20, valueLabel: '7,20' },
+          { label: 'Oettinger Gruppe', value: 6.74, valueLabel: '6,74' },
+          { label: 'Krombacher Gruppe', value: 5.95, valueLabel: '5,95' },
+          { label: 'Bitburger Braugruppe', value: 5.20, valueLabel: '5,20' }
+        ],
+        note: 'Ein Hektoliter entspricht 100 Litern. Internationale Branchenrankings beruhen teilweise auf Unternehmensangaben und Schaetzungen.',
+        source: 'Werte aus der Tabelle dieser Seite.'
+      },
+      alt: 'Bierausstoß 2025 der größten deutschen Brauereigruppen in Millionen Hektolitern: Radeberger 9,95, Paulaner 7,59, TCB 7,20, Oettinger 6,74, Krombacher 5,95, Bitburger 5,20.',
+      caption: 'Radeberger blieb vorne, verlor aber Ausstoss; Paulaner legte zu und stieg auf Platz zwei.'
+    },
+    {
+      slug: '/bestenlisten/meistgetrunkenes-bier-deutschland/',
+      file: 'bestenliste-meistgetrunken',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bestenlisten', title: 'Nach Sorte oder nach Marke?',
+        subtitle: 'Die Frage nach dem meistgetrunkenen Bier hat zwei Antworten, und nur eine davon laesst sich sauber belegen.',
+        columns: [
+          {
+            title: 'Nach Sorte',
+            rows: [
+              ['ANTWORT', 'Pils, mit deutlichem Abstand'],
+              ['BELEG', 'Marktanteile sind erhoben und veroeffentlicht'],
+              ['ABSTAND', 'rund viermal so hoch wie der Anteil des Hellen'],
+              ['SICHERHEIT', 'belastbar']
+            ]
+          },
+          {
+            title: 'Nach Marke',
+            rows: [
+              ['ANTWORT', 'haeufig Krombacher Pils'],
+              ['BELEG', 'Branchenmedien und Unternehmensangaben, keine amtliche Rangliste'],
+              ['ABSTAND', 'je nach Zaehlweise unterschiedlich'],
+              ['SICHERHEIT', 'eingeschraenkt']
+            ]
+          }
+        ],
+        note: 'Das Statistische Bundesamt veroeffentlicht den gesamten Bierabsatz, aber keine vollstaendige Markenrangliste. Biere mit 0,5 Prozent Alkohol oder weniger zaehlen in der Verbrauchsteuerstatistik gar nicht mit.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Zwei Antworten auf dieselbe Frage: Nach Sorte ist es Pils mit rund viermal so hohem Anteil wie Helles, belegt durch erhobene Marktanteile. Nach Marke wird häufig Krombacher Pils genannt, belegt nur durch Branchenmedien und Unternehmensangaben.',
+      caption: 'Absatz beantwortet keine Geschmacksfrage: Verfuegbarkeit, Preisaktionen und Gastronomievertraege wirken stark mit.'
+    },
+    {
+      slug: '/bierregionen/bier-in-berlin/',
+      file: 'region-berlin-weisse',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bierregionen', title: 'Berliner Weisse pur oder mit Sirup',
+        subtitle: 'Der Sirup ist Tradition, aber keine Pflicht. Wer den Stil kennenlernen will, probiert erst pur.',
+        columns: [
+          {
+            title: 'Pur',
+            rows: [
+              ['GESCHMACK', 'klare Saeure, spritzig, sehr leicht'],
+              ['FARBE', 'sehr hell'],
+              ['PASST ZU', 'Ziegenkaese, Salate, Fisch, leichte Vorspeisen'],
+              ['VORSICHT', 'sehr bittere Gerichte werden durch die Saeure unangenehm verstaerkt']
+            ]
+          },
+          {
+            title: 'Mit Sirup',
+            rows: [
+              ['GESCHMACK', 'die Saeure wird gemildert, das Getraenk wird suesser'],
+              ['FARBE', 'gruen bei Waldmeister, rot bei Himbeere'],
+              ['PASST ZU', 'fruchtige Desserts, warmes Wetter'],
+              ['VORSICHT', 'der eigentliche Bierstil tritt in den Hintergrund']
+            ]
+          }
+        ],
+        note: 'Traditionelle Varianten liegen haeufig nur bei etwa 2,5 bis 3,5 Prozent Alkohol. Im Berliner Alltag sind Pils und helle Lagerbiere allerdings deutlich verbreiteter als Sauerbier.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Berliner Weisse pur oder mit Sirup: Pur bleibt sie sehr hell mit klarer Säure und passt zu Ziegenkäse, Salaten und Fisch. Mit Waldmeister- oder Himbeersirup wird sie grün oder rot und süßer. Traditionelle Varianten liegen bei etwa 2,5 bis 3,5 Prozent Alkohol.',
+      caption: 'Die gruene Farbe kommt vom Waldmeistersirup — das Bier selbst ist sehr hell.'
+    },
+    {
+      slug: '/bierregionen/bier-in-koeln/',
+      file: 'region-koeln-ablauf',
+      template: 'ablauf',
+      props: {
+        eyebrow: 'Bierregionen', title: 'Wie der Koelsch-Ausschank funktioniert',
+        subtitle: 'Im Koelner Brauhaus muss nichts bestellt werden. Der Nachschub laeuft von allein, bis der Gast ihn stoppt.',
+        steps: [
+          { title: 'Die Stange', body: 'Koelsch kommt in einer schmalen 0,2-Liter-Stange. Das kleine Glas sorgt dafuer, dass das Bier frisch und kuehl getrunken wird.' },
+          { title: 'Der Kranz', body: 'Mehrere Stangen werden in einem runden Kranz zum Tisch getragen.' },
+          { title: 'Der Bierdeckel', body: 'Auf dem Bierdeckel markiert der Koebes jedes bestellte Glas mit einem Strich.' },
+          { title: 'Das Ende', body: 'Wer genug hat, legt den Bierdeckel auf das Glas und bittet um die Rechnung. Vorher bringt der Koebes automatisch nach.' }
+        ],
+        source: 'Ablauf aus dem Text dieser Seite.'
+      },
+      alt: 'Der Kölsch-Ausschank in vier Schritten: Kölsch kommt in der schmalen 0,2-Liter-Stange, mehrere Stangen werden im Kranz getragen, der Köbes markiert jedes Glas auf dem Bierdeckel, und wer genug hat, legt den Bierdeckel auf das Glas.',
+      caption: 'Der direkte, manchmal rau wirkende Ton des Koebes gehoert zur Inszenierung und ist kein schlechter Service.'
+    },
+    {
+      slug: '/bierregionen/bier-in-duesseldorf/',
+      file: 'region-duesseldorf-alt',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bierregionen', title: 'Was „alt“ bei Altbier bedeutet',
+        subtitle: 'Der Name wird regelmaessig missverstanden. Er beschreibt die Brauweise, nicht das Bier im Glas.',
+        columns: [
+          {
+            title: 'Was gemeint ist',
+            rows: [
+              ['BRAUWEISE', 'die aeltere obergaerige Art, die am Niederrhein erhalten blieb'],
+              ['HINTERGRUND', 'als sich untergaerige Lagerbiere verbreiteten, blieb Duesseldorf bei der Tradition'],
+              ['FARBE', 'kupferrot bis dunkelbraun'],
+              ['GESCHMACK', 'deutliche Hopfenbittere, Malznoten von Brot, Karamell oder Nuss']
+            ]
+          },
+          {
+            title: 'Was nicht gemeint ist',
+            rows: [
+              ['LAGERDAUER', 'Alt wird nicht laenger gelagert als andere Biere'],
+              ['ALTERUNG', 'es soll nicht alt schmecken, sondern frisch'],
+              ['BIERTYP', 'kein dunkles Lager — die kuehle Reifung erinnert nur daran'],
+              ['HERKUNFTSSCHUTZ', 'nicht so eng geschuetzt wie Koelsch, aber kulturell an Duesseldorf gebunden']
+            ]
+          }
+        ],
+        note: 'Ausgeschenkt wird in kleinen zylindrischen Glaesern, meist mit 0,2 oder 0,25 Litern. Wie in Koeln bringt der Koebes automatisch nach, bis der Bierdeckel auf dem Glas liegt.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Was „alt“ bei Altbier bedeutet: die ältere obergärige Brauweise, die am Niederrhein erhalten blieb, kupferrot bis dunkelbraun und deutlich hopfenbitter. Nicht gemeint sind längere Lagerung, gealterter Geschmack oder ein dunkles Lager. Ausgeschenkt wird in Gläsern mit 0,2 oder 0,25 Litern.',
+      caption: 'Der Name sagt nichts darueber, dass das Bier lange gelagert wurde oder alt schmecken soll.'
+    },
+    {
+      slug: '/bierregionen/bier-in-franken/',
+      file: 'region-franken-probe',
+      template: 'ablauf',
+      props: {
+        eyebrow: 'Bierregionen', title: 'Eine fraenkische Bierprobe',
+        subtitle: 'Franken ist weniger durch eine dominante Sorte gepraegt als durch die Vielfalt kleiner Brauereien. Diese Reihenfolge haelt den Vergleich uebersichtlich.',
+        steps: [
+          { title: 'Helles Kellerbier', body: 'Naturtrueb, oft weich und malzig. Der mildeste Einstieg und die bekannteste fraenkische Spezialitaet.' },
+          { title: 'Pils oder staerker gehopftes Lager', body: 'Klar und herber. Zeigt, wie weit der Abstand zum Kellerbier reicht.' },
+          { title: 'Dunkel oder Landbier', body: 'Malzbetont und dunkler. Der Uebergang von hell zu kraeftig.' },
+          { title: 'Rauchbier', body: 'Rauchmalz erzeugt Aromen von Lagerfeuer, Holz und geraeuchertem Speck. Bamberg ist dafuer weltweit bekannt.' },
+          { title: 'Saisonaler Bock', body: 'Zum Schluss das staerkste Bier. Davor haette es alles andere ueberdeckt.' }
+        ],
+        source: 'Reihenfolge aus dem Text dieser Seite.'
+      },
+      alt: 'Fünf Schritte einer fränkischen Bierprobe: helles Kellerbier, dann Pils oder stärker gehopftes Lager, dann Dunkel oder Landbier, dann Rauchbier, zuletzt ein saisonaler Bock.',
+      caption: 'Mit kleinen Glaesern bleibt der Vergleich uebersichtlich. Fuer Brauereitouren sind Bahn, Bus oder eine Uebernachtung sinnvoll.'
+    },
+    {
+      slug: '/bierregionen/bier-in-baden-wuerttemberg/',
+      file: 'region-bawue-stile',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bierregionen', title: 'Export und Kristallweizen',
+        subtitle: 'Baden-Wuerttemberg hat keine einzelne dominierende Sorte. Zwei Stile sind hier aber traditionell staerker vertreten als anderswo.',
+        columns: [
+          {
+            title: 'Exportbier',
+            rows: [
+              ['CHARAKTER', 'kraeftiger und malzbetonter als viele Helle'],
+              ['HERKUNFT', 'historisch fuer laengere Transportwege staerker eingebraut'],
+              ['SCHWERPUNKT', 'in Wuerttemberg lange besonders stark'],
+              ['PASST ZU', 'schwaebischer Braten, Maultaschen, Wurstsalat']
+            ]
+          },
+          {
+            title: 'Kristallweizen',
+            rows: [
+              ['CHARAKTER', 'filtriertes Weizenbier, klarer und spritziger als Hefeweizen'],
+              ['HERKUNFT', 'dieselbe Wuerze, nur die Hefe wird herausgefiltert'],
+              ['SCHWERPUNKT', 'im Sueden des Landes besonders bekannt'],
+              ['PASST ZU', 'Gefluegel und milder Kaese']
+            ]
+          }
+        ],
+        note: 'Das Bundesland ist keine einheitliche Bierregion: Baden, Wuerttemberg, Schwarzwald, Oberschwaben und der Nordosten haben eigene Marken und Vorlieben.',
+        source: 'Einordnung aus dem Text dieser Seite.'
+      },
+      alt: 'Zwei für Baden-Württemberg typische Stile: Exportbier ist kräftiger und malzbetonter als viele Helle und wurde historisch für längere Transportwege stärker eingebraut; Kristallweizen ist filtriertes Weizenbier, klarer und spritziger als Hefeweizen.',
+      caption: 'Wer vom „baden-wuerttembergischen Bier“ spricht, meint je nach Gegend etwas anderes.'
+    },
+    {
+      slug: '/bierregionen/bier-in-sachsen-und-thueringen/',
+      file: 'region-sachsen-thueringen',
+      template: 'ablauf',
+      props: {
+        eyebrow: 'Bierregionen', title: 'Drei Stile, drei Geschichten',
+        subtitle: 'Die Region verbindet dunkle Lagertradition mit einem wiederbelebten Sauerbier und einem breiten Pilsmarkt.',
+        steps: [
+          { title: 'Schwarzbier', body: 'Untergaerig, dunkel und von Roestmalz gepraegt. Typisch sind Kaffee, Kakao und dunkle Schokolade — trotz der Farbe bleibt der Stil haeufig schlank und erfrischend.' },
+          { title: 'Pils', body: 'Hat auch hier grosse Bedeutung. Bekannte regionale Marken haben das Bild des ostdeutschen Biermarkts gepraegt, die Bandbreite reicht von mild bis deutlich herb.' },
+          { title: 'Leipziger Gose', body: 'Saeuerlich, obergaerig, traditionell mit Salz und Koriander verbunden. Der Name geht auf Goslar zurueck, bekannt wurde der Stil durch Leipzig — nach starkem Niedergang wiederbelebt.' }
+        ],
+        source: 'Zusammenstellung aus dem Text dieser Seite.'
+      },
+      alt: 'Drei Stile der Region: Schwarzbier, untergärig und von Röstmalz geprägt; Pils mit großer Bedeutung und einer Bandbreite von mild bis herb; Leipziger Gose, säuerlich und traditionell mit Salz und Koriander verbunden.',
+      caption: 'Thueringen braut Schwarzbier durchgehend seit Jahrhunderten, Leipzig verdankt seinen Ruf einem Stil, der fast verschwunden war.'
+    },
+    {
+      slug: '/bier-rechner/alkoholmenge/',
+      file: 'rechner-alkoholmenge',
+      template: 'balken',
+      props: {
+        eyebrow: 'Bierrechner', title: 'Reiner Alkohol in uebliche Mengen',
+        subtitle: 'Gramm Alkohol = Milliliter mal Volumenprozent geteilt durch 100 mal 0,789. Der Faktor ist die Dichte von Ethanol.',
+        unit: 'GRAMM REINER ALKOHOL',
+        items: [
+          { label: '0,5 l mit 0,5 % vol', sublabel: 'die gesetzliche Obergrenze fuer die Angabe „alkoholfrei“', value: 2.0, valueLabel: '2,0 g' },
+          { label: '0,33 l mit 4,8 % vol', sublabel: 'eine uebliche Flasche Pils', value: 12.5, valueLabel: '12,5 g' },
+          { label: '0,5 l mit 4,8 % vol', sublabel: 'eine Halbe', value: 18.9, valueLabel: '18,9 g' },
+          { label: '0,5 l mit 5,4 % vol', sublabel: 'eine Halbe eines staerkeren Bieres', value: 21.3, valueLabel: '21,3 g' },
+          { label: '1,0 l mit 6,0 % vol', sublabel: 'eine Mass Festbier', value: 47.3, valueLabel: '47,3 g' }
+        ],
+        note: 'Die Rechnung sagt nichts ueber Promille aus. Koerpergewicht, Koerperwasseranteil, Trinkdauer und Mageninhalt gehen nicht ein — nach Alkoholkonsum gehoert niemand ans Steuer.',
+        source: 'Werte aus der Tabelle dieser Seite.'
+      },
+      alt: 'Reiner Alkohol in üblichen Mengen: 0,5 Liter mit 0,5 Prozent vol ergeben 2,0 Gramm, 0,33 Liter mit 4,8 Prozent vol 12,5 Gramm, 0,5 Liter mit 4,8 Prozent vol 18,9 Gramm, 0,5 Liter mit 5,4 Prozent vol 21,3 Gramm und 1,0 Liter mit 6,0 Prozent vol 47,3 Gramm.',
+      caption: 'Selbst bei der Obergrenze fuer „alkoholfrei“ bleibt eine messbare Menge uebrig.'
+    },
+    {
+      slug: '/bierwissen/bier-verkosten/',
+      file: 'bierwissen-verkosten',
+      template: 'zweiwege',
+      props: {
+        eyebrow: 'Bierwissen', title: 'Was den Vergleich traegt und was ihn kippt',
+        subtitle: 'Sechs Merkmale einzeln bewerten statt „lecker“ oder „nicht lecker“ — und drei Fehler vermeiden, die jeden Vergleich vorher zunichtemachen.',
+        columns: [
+          {
+            title: 'Die sechs Merkmale',
+            rows: [
+              ['AROMA', 'was aufsteigt, bevor der erste Schluck kommt'],
+              ['BITTERKEIT', 'wie stark und vor allem wie lange sie bleibt'],
+              ['MALZKOERPER UND KOHLENSAEURE', 'Gewicht im Mund, fein cremig oder grob stechend'],
+              ['NACHGESCHMACK UND TRINKBARKEIT', 'was nach zehn Sekunden bleibt, und ob man ein zweites Glas will']
+            ]
+          },
+          {
+            title: 'Die drei Fehler',
+            rows: [
+              ['UNGLEICHE TEMPERATUR', 'Kaelte unterdrueckt Aroma — dann vergleicht man die Temperaturen, nicht die Biere'],
+              ['UNGLEICHE GLAESER', 'Form und Oeffnung bestimmen, wie viel Aroma ankommt'],
+              ['SICHTBARE ETIKETTEN', 'wer sieht, was er trinkt, schmeckt den Ruf mit'],
+              ['ZU VIELE BIERE', 'der Geschmackssinn ermuedet, Bitterkeit baut sich auf']
+            ]
+          }
+        ],
+        note: '0,1 bis 0,15 Liter je Bier reichen fuer alle sechs Merkmale. Die ersten drei Schlucke zeigen das meiste, und weniger Alkohol haelt das Urteil laenger stabil.',
+        source: 'Zusammenstellung aus dem Text dieser Seite.'
+      },
+      alt: 'Was einen Biervergleich trägt: Aroma, Bitterkeit, Malzkörper, Kohlensäure, Nachgeschmack und Trinkbarkeit einzeln bewerten. Was ihn kippt: ungleiche Temperatur, ungleiche Gläser, sichtbare Etiketten und zu viele Biere. 0,1 bis 0,15 Liter je Bier reichen aus.',
+      caption: 'Drei Biere desselben Stils lassen sich noch zuverlaessig gegeneinander stellen, zehn nicht mehr.'
+    }
+  ];
+}
+
 export function catalogue() {
   const published = publishedSlugs();
-  const all = [...styleFigures(), ...duelFigures(), ...manualFigures(), ...waveTwoFigures(), ...waveThreeFigures()];
+  const all = [...styleFigures(), ...duelFigures(), ...manualFigures(), ...waveTwoFigures(), ...waveThreeFigures(), ...waveFourFigures()];
   const kept = all.filter((figure) => published.has(figure.slug));
   const dropped = all.filter((figure) => !published.has(figure.slug));
   return { figures: kept, dropped };

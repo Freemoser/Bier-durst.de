@@ -2,15 +2,51 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bierdurst.org/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-26</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/bestenlisten/</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://bierdurst.org/bestenlisten/aelteste-brauereien-deutschland/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bestenlisten/beliebteste-biermarken-deutschland/</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
     <loc>https://bierdurst.org/bestenlisten/beliebteste-biersorten-deutschland/</loc>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bestenlisten/beste-alkoholfreie-biere-deutschland/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bestenlisten/beste-helle-deutschland/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bestenlisten/beste-pilsbiere-deutschland/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bestenlisten/beste-weizenbiere-deutschland/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bestenlisten/bestes-bier-deutschland/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bestenlisten/groesste-brauereien-deutschland/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bestenlisten/meistgetrunkenes-bier-deutschland/</loc>
+    <lastmod>2026-11-17</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/bestenlisten/was-kostet-bier-in-deutschland/</loc>
@@ -23,6 +59,10 @@
   <url>
     <loc>https://bierdurst.org/bier-rechner/</loc>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bier-rechner/alkoholmenge/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/bier-rechner/bier-kuehlzeit/</loc>
@@ -45,12 +85,36 @@
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://bierdurst.org/bierregionen/bier-in-baden-wuerttemberg/</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
     <loc>https://bierdurst.org/bierregionen/bier-in-bayern/</loc>
     <lastmod>2026-11-26</lastmod>
   </url>
   <url>
+    <loc>https://bierdurst.org/bierregionen/bier-in-berlin/</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierregionen/bier-in-duesseldorf/</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierregionen/bier-in-franken/</loc>
+    <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierregionen/bier-in-koeln/</loc>
+    <lastmod>2026-08-23</lastmod>
+  </url>
+  <url>
     <loc>https://bierdurst.org/bierregionen/bier-in-muenchen/</loc>
     <lastmod>2026-11-26</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierregionen/bier-in-sachsen-und-thueringen/</loc>
+    <lastmod>2026-11-17</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biersorten/</loc>
@@ -133,8 +197,16 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://bierdurst.org/biersorten/leichtbier/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
     <loc>https://bierdurst.org/biersorten/maerzenbier/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/biersorten/maibock/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biersorten/pils/</loc>
@@ -157,8 +229,16 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://bierdurst.org/biersorten/rotbier/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
     <loc>https://bierdurst.org/biersorten/schwarzbier/</loc>
     <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/biersorten/session-ipa/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://bierdurst.org/biersorten/weizenbier/</loc>
@@ -294,6 +374,10 @@
   </url>
   <url>
     <loc>https://bierdurst.org/bierwissen/bier-und-essen/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://bierdurst.org/bierwissen/bier-verkosten/</loc>
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>

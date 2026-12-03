@@ -25,7 +25,15 @@ for (const figure of figures) {
   // Koordinaten sind lokal und hier nicht vergleichbar.
   const flat = svg.replace(/<g transform="translate[^>]*>[\s\S]*?<\/g>/g, '');
   const lines = [];
-  for (const [, attrs, content] of flat.matchAll(TEXT)) {
+  for (const [, attrs, roh] of flat.matchAll(TEXT)) {
+    // Im SVG steht die maskierte Form. Gemessen werden muss das, was der
+    // Browser zeichnet: ein Anfuehrungszeichen ist ein Zeichen breit, nicht
+    // sechs. Sonst meldet der Pruefer eine Ueberbreite, die es nicht gibt --
+    // genau das passierte bei einer Zeile mit "alt" in Anfuehrungszeichen.
+    const content = roh
+      .replaceAll('&quot;', '"').replaceAll('&apos;', "'")
+      .replaceAll('&lt;', '<').replaceAll('&gt;', '>')
+      .replaceAll('&amp;', '&');
     if (!content.trim()) continue;
     const size = Number(attr(attrs, 'font-size'));
     const weight = Number(attr(attrs, 'font-weight')) || 400;
